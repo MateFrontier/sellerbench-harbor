@@ -1,5 +1,14 @@
 # SellerBench v1 — Hard Frontier-Failure Samples (Harbor Dataset)
 
+<p align="center">
+  <img src="figures/sellerbench_banner.jpg" width="100%" alt="SellerBench v1">
+</p>
+
+<p align="center">
+  <img src="figures/hard_tasks.png" width="48%" alt="Hardened split heatmap across frontier models">
+  <img src="figures/real_records_vs_reality.png" width="50%" alt="Real store record discrepancies">
+</p>
+
 This pack contains **18 Harbor-native (`schema_version = 1.4`) SellerBench v1 environments** emphasizing the real-store and multi-table operational tasks where frontier models (`Claude Opus 5.5`, `GPT-6.2 Astra`, `Gemini 4 Neon`, and `Grok 4.20`) fail outright (`0%` solve rate across 10 of the 14 real tasks).
 
 ## Summary Table

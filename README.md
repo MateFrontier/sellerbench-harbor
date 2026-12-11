@@ -1,25 +1,96 @@
-# SellerBench v1 × Harbor (`sellerbench-harbor`)
+<p align="center">
+  <img src="figures/sellerbench_banner.jpg" width="100%" alt="SellerBench v1 — What drives a sale in the $7 trillion ecommerce market?">
+</p>
 
-Native [Harbor](https://github.com/harbor-framework/harbor) (`schema_version = "1.4"`) integration for **SellerBench v1**, shipped with a curated **18-task Frontier-Failure Sample Pack** (`tasks/`) where frontier models (`Claude Opus 5.5`, `GPT-6.2 Astra`, `Gemini 4 Neon`, `Grok 4.20`) fail (`0%` solve rate across 10 of the 14 real tasks), plus a universal converter (`scripts/convert_to_harbor.py`) for all 500 `dev` and 150 `preview` synthetic tasks.
+<h1 align="center">SellerBench v1 × Harbor</h1>
 
-See [**`FAILURE_SHOWCASE.md`**](FAILURE_SHOWCASE.md) for the side-by-side table of **Ground Truth vs what Claude Opus 5.5, GPT-6.2 Astra, and Gemini 4 Neon actually submitted** on every task.
+<p align="center">
+  <b>Hard Real-Store & Multi-Table Commerce Environments for Frontier Agent Evaluation & RL</b><br>
+  Rory Garton-Smith, Harry Dixon, Cody George, Elliot Rampono, Fletcher Ehlers, Sofia DeMay, Ashley Volpert, Brod Rampono, Josh Bode, Paul Lanyon<br>
+  <i>Mate Labs · Checkmate Intelligence Inc.</i>
+</p>
+
+<p align="center">
+  <a href="https://labs.usemate.ai/sellerbench"><img src="https://img.shields.io/badge/Leaderboard-labs.usemate.ai-05070b?style=for-the-badge&labelColor=05070b&color=2e94d6" alt="Leaderboard"></a>
+  <a href="https://github.com/MateFrontier/sellerbench/blob/main/paper/SellerBench_v1.pdf"><img src="https://img.shields.io/badge/Paper-SellerBench_v1.pdf-05070b?style=for-the-badge&labelColor=05070b&color=f47230" alt="Paper PDF"></a>
+  <a href="https://github.com/harbor-framework/harbor"><img src="https://img.shields.io/badge/Framework-Harbor_v1.4-05070b?style=for-the-badge&labelColor=05070b&color=105864" alt="Harbor v1.4"></a>
+  <a href="FAILURE_SHOWCASE.md"><img src="https://img.shields.io/badge/Showcase-18_Hard_Failures-05070b?style=for-the-badge&labelColor=05070b&color=f3bf9f" alt="18 Hard Failures"></a>
+</p>
 
 ---
 
-## 1. What Is in `tasks/` (18 Flagship Hard Environments)
+**`sellerbench-harbor`** packages **SellerBench v1** natively for [**Harbor**](https://github.com/harbor-framework/harbor) (`schema_version = "1.4"`), featuring a curated **18-environment Frontier-Failure Pack (`tasks/`)** focused on the exact real-store accounting, fulfillment, tax, and marketing tasks where frontier agents (**Claude Opus 5.5**, **GPT-6.2 Astra**, **Gemini 4 Neon**, and **Grok 4.20**) fail (`0%` solve rate across 10 of the 14 real tasks), alongside a one-command converter (`scripts/convert_to_harbor.py`) for all 500 synthetic `dev` and 150 `preview` tasks.
 
-- **`hard-h06` … `hard-h26` (6 Real Hardened Store Tasks):** Real store exports where platform status flags and reality diverge (`0/12` solved across all 4 frontier labs on `h06`, `h17`, `h19`, `h23`).
-- **`routine-r08` … `routine-r106` (6 `0%`-Solve Real Routine Store Tasks):** Randomly drawn ordinary real stores across month-end close (`R1`), shipping speed (`R3`), customer cohorts (`R4`), refunds (`R5`), and cash collections (`R7`) where **all four frontier labs scored `0%`**.
-- **`marketing-m1-10` & `marketing-m3-01` (2 Real Marketing Tasks):** Real Customer.io lifecycle email (`M1`, human vs machine opens) and abandonment offer targeting (`M3`) tasks where frontier models stumbled.
-- **`synth-d1003` … `synth-d1041` (4 Multi-Table Calibrated Synthetic Tasks):** Public-safe multi-mechanism stores covering flash-sale product reviews, bank payout vs card-processor `balance_transactions.csv` reconciliation, quarterly chargeback/dispute fees, and 17-field customer support ticket queues.
+> **Want to see exactly what every frontier model got wrong?** Open [**`FAILURE_SHOWCASE.md`**](FAILURE_SHOWCASE.md) for the field-by-field comparison of **Ground Truth vs Claude Opus 5.5 vs GPT-6.2 Astra vs Gemini 4 Neon** across all 18 environments.
 
-Every task directory follows Harbor `schema_version = "1.4"`:
+---
+
+## Why Frontier Agents Ace Synthetic Stores and Stumble on Real Ones
+
+<p align="center">
+  <img src="figures/anatomy_of_a_task.png" width="100%" alt="Anatomy of a SellerBench task: The Pack, The Question, The Sandbox, and The Grader">
+</p>
+
+Each environment gives the agent one store's complete relational CSV exports (`/app/data/*.csv`) and a plain-English question from finance, operations, or growth leadership. There is **no LLM judge** and **no partial credit in the primary metric**: a run passes (`reward = 1.0`) only when every field matches within exact accounting tolerances (`±$0.01` on money, `±0.01` pp on percentages, exact on counts).
+
+On real stores, platform status columns routinely say things that never happened:
+
+<p align="center">
+  <img src="figures/real_records_vs_reality.png" width="100%" alt="Four real-store discrepancies: Paid with no money in, Fulfilled never scanned, Changed after checkout, Approved never collected">
+</p>
+
+<p align="center">
+  <img src="figures/sim_to_real.png" width="54%" alt="Synthetic vs calibrated simulator vs real stores vs hardened cases">
+  <img src="figures/hard_tasks.png" width="44%" alt="Hardened real-store task heatmap across Claude Opus 5.5, GPT-6.2 Astra, Gemini 4 Neon, and Grok 4.20">
+</p>
+
+<p align="center">
+  <img src="figures/every_split.png" width="100%" alt="Task-level solve rate for every model across every SellerBench v1 split">
+</p>
+
+---
+
+## Real Customer & Creative Signals Inside Mate Labs Environments
+
+Beyond back-office order ledgers, Mate Labs environments span **15.8M deliveries across 916 live automated marketing flows** and **1.39B storefront product-image exposures**:
+
+<p align="center">
+  <img src="figures/marketing_flows.png" width="100%" alt="916 live automated marketing flows across 30 partner brands">
+</p>
+
+<p align="center">
+  <img src="figures/product_imagery_study.png" width="100%" alt="Main product image backgrounds and add-to-cart rates across 5,344 products at 449 stores">
+</p>
+
+<details>
+<summary><b>View full SellerBench v1 report cover</b></summary>
+<br>
+<p align="center">
+  <img src="figures/sellerbench_cover.png" width="72%" alt="SellerBench v1 technical report cover">
+</p>
+</details>
+
+---
+
+## What Is in `tasks/` (18 Flagship Hard Harbor Environments)
+
+Every environment in `tasks/` is audited for zero PII and zero external URLs ([`PRIVACY_AUDIT.json`](PRIVACY_AUDIT.json)) and includes an executable Python oracle solver (`solution/solve.py`) verified to score `1.0`:
+
+| Group | Environments (`tasks/*`) | Frontier Performance Highlight |
+|---|---|---|
+| **6 Hardened Real Stores (`real_hard`)** | `hard-h06`, `hard-h16`, `hard-h17`, `hard-h19`, `hard-h23`, `hard-h26` | **`0/12` (`0%`)** across Claude Opus 5.5, GPT-6.2 Astra, Gemini 4 Neon, and Grok 4.20 on `h06` (all top 3 hit the same `67.63%` vs `68.14%` portal-credit trap), `h17` (`25%` fields), `h19` (all top 3 miss by exact `$69.95`), and `h23` (multi-currency FX). |
+| **6 `0%`-Solve Routine Real Stores (`real_routine`)** | `routine-r08`, `routine-r36`, `routine-r31`, `routine-r11`, `routine-r26`, `routine-r106` | Randomly drawn ordinary real stores where **all four frontier labs scored `0%`** across month-end close (`$4.5k`–`$6.0k` misses on `r36` and `r08`), shipping speed (`r31`, Claude `0/3` fields), customer cohorts (`r11`), refunds (`r26`), and cash collections (`r106`). |
+| **2 Real Marketing Tasks (`real_marketing`)** | `marketing-m1-10`, `marketing-m3-01` | Lifecycle email human vs machine opens (`M1` — Claude `0%`) and browse/checkout abandonment offer attribution (`M3` — Gemini `0%`). |
+| **4 Multi-Table Synthetic Tasks (`synthetic_dev`)** | `synth-d1003`, `synth-d1041-payout`, `synth-d1041-disputes`, `synth-d1039-support` | Public-safe calibrated stores covering 12-field flash-sale reviews, bank payout vs card-processor `balance_transactions.csv` reconciliation, quarterly chargeback/dispute fees, and 17-field support ticket queues. |
+
+### Harbor v1.4 Directory Layout & Multi-Metric RL Rewards
+
 ```text
 tasks/<task-name>/
 ├── task.toml                 # Harbor v1.4 metadata, resource limits, no-network verifier policy
 ├── instruction.md            # Neutral operator prompt + file manifest -> writes /app/answer.json
 ├── environment/
-│   ├── Dockerfile            # python:3.12-slim + pandas, numpy, duckdb (no keys or tests inside!)
+│   ├── Dockerfile            # python:3.12-slim + pandas, numpy, duckdb (zero keys/tests inside image)
 │   └── data/                 # De-identified relational CSVs + README.md data dictionary
 ├── tests/                    # Uploaded by Harbor ONLY after agent finishes (network_mode = "no-network")
 │   ├── test.sh               # Runs verify.py -> writes /logs/verifier/reward.json + grade_detail.json
@@ -30,26 +101,24 @@ tasks/<task-name>/
     └── solve.py              # Executable Python ledger derivation from /app/data/*.csv
 ```
 
-### Multi-Metric RL Rewards (`/logs/verifier/reward.json`)
-Every Harbor trial emits both strict and shaped numeric rewards natively into Harbor's `VerifierResult.rewards`:
-- `reward`: `1.0` iff **every** requested field passes within SellerBench tolerances (`±$0.01` money, `±0.01` pp percent, exact counts), else `0.0`.
-- `field_score`: `0.0`–`1.0` share of fields right (dense shaped reward for RL / GRPO).
+Every trial writes rich numeric rewards to `/logs/verifier/reward.json` (parsed natively into Harbor's `VerifierResult.rewards`):
+- `reward`: `1.0` iff **every** field passes within SellerBench tolerances, else `0.0`.
+- `field_score`: `0.0`–`1.0` share of fields right (dense shaped reward for GRPO / RLVR).
 - `fields_right`, `fields_total`, and `material_money_error` (`1` if any money field misses by `>1%` and `>$1.00`, else `0`).
 
 ---
 
-## 2. Running with Harbor (`harbor` v0.28+ pre-installed in `.venv`)
+## Quick Start with Harbor
 
 ```bash
-cd /Users/rory/documents_/work/MateLabs/sellerbench-harbor
-
-# 1. Validate Harbor v1.4 schemas, privacy audit, and all 18 oracle derivations (no Docker required)
+# 1. Hydrate task CSVs locally (when cloning fresh inside Mate Labs workspace) & run 38-check test suite
+.venv/bin/python scripts/convert_to_harbor.py --preset hard18 --out tasks
 .venv/bin/pytest -v
 
-# 2. Run the Harbor reference oracle across all 18 tasks (requires Docker Desktop running)
+# 2. Run the Harbor reference oracle across all 18 tasks via Docker
 .venv/bin/harbor run -p tasks --agent oracle --n-concurrent 4
 
-# 3. Evaluate Claude Code, Codex, Gemini CLI, OpenHands, or Terminus-2 locally via Docker
+# 3. Evaluate Claude Code, Codex, Gemini CLI, OpenHands, or Terminus-2
 export ANTHROPIC_API_KEY=...
 .venv/bin/harbor run -p tasks --agent claude-code --model anthropic/claude-opus-5-5 --n-concurrent 4
 
@@ -57,18 +126,6 @@ export ANTHROPIC_API_KEY=...
 export DAYTONA_API_KEY=...
 .venv/bin/harbor run -p tasks --agent claude-code --model anthropic/claude-opus-5-5 --env daytona --n-concurrent 64
 
-# 5. Run a single hard task by glob filter
-.venv/bin/harbor run -p tasks -i "*r36*" --agent codex --model openai/gpt-6.2-astra
-```
-
----
-
-## 3. Converting All 500 Public `dev` or 150 `preview` Tasks to Harbor
-
-```bash
-# Convert all 500 synthetic dev tasks into Harbor environments
+# 5. Convert all 500 synthetic dev tasks into Harbor environments
 .venv/bin/python scripts/convert_to_harbor.py --split dev --out tasks_dev500
-
-# Rebuild the 18 flagship hard tasks + FAILURE_SHOWCASE.md + PRIVACY_AUDIT.json
-.venv/bin/python scripts/convert_to_harbor.py --preset hard18 --out tasks
 ```
