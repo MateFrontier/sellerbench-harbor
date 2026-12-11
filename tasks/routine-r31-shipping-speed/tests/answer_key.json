@@ -1,0 +1,19 @@
+{
+  "fields": [
+    {
+      "name": "taken_within_2_business_days",
+      "type": "int",
+      "truth": 3135
+    },
+    {
+      "name": "fully_sent_by_october_31",
+      "type": "int",
+      "truth": 4253
+    },
+    {
+      "name": "not_fully_sent_at_dec_1_noon_utc",
+      "type": "int",
+      "truth": 35
+    }
+  ]
+}

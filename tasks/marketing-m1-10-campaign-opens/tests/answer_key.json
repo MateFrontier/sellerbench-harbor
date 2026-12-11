@@ -1,0 +1,39 @@
+{
+  "fields": [
+    {
+      "name": "emails_sent",
+      "type": "int",
+      "truth": 21658
+    },
+    {
+      "name": "emails_delivered",
+      "type": "int",
+      "truth": 21132
+    },
+    {
+      "name": "emails_opened",
+      "type": "int",
+      "truth": 5036
+    },
+    {
+      "name": "emails_clicked",
+      "type": "int",
+      "truth": 483
+    },
+    {
+      "name": "people_unsubscribed",
+      "type": "int",
+      "truth": 82
+    },
+    {
+      "name": "people_marked_spam",
+      "type": "int",
+      "truth": 1
+    },
+    {
+      "name": "emails_bounced",
+      "type": "int",
+      "truth": 454
+    }
+  ]
+}

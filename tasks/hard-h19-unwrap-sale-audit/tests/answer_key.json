@@ -1,0 +1,64 @@
+{
+  "fields": [
+    {
+      "name": "ornaments_units",
+      "type": "int",
+      "truth": 1916
+    },
+    {
+      "name": "ornaments_value",
+      "type": "money",
+      "truth": 31467.22
+    },
+    {
+      "name": "fire_starters_units",
+      "type": "int",
+      "truth": 619
+    },
+    {
+      "name": "fire_starters_value",
+      "type": "money",
+      "truth": 29924.04
+    },
+    {
+      "name": "garden_statues_units",
+      "type": "int",
+      "truth": 391
+    },
+    {
+      "name": "garden_statues_value",
+      "type": "money",
+      "truth": 27342.72
+    },
+    {
+      "name": "candles_units",
+      "type": "int",
+      "truth": 146
+    },
+    {
+      "name": "candles_value",
+      "type": "money",
+      "truth": 7790.12
+    },
+    {
+      "name": "flowers_bulbs_units",
+      "type": "int",
+      "truth": 231
+    },
+    {
+      "name": "flowers_bulbs_value",
+      "type": "money",
+      "truth": 11793.61
+    },
+    {
+      "name": "total_units",
+      "type": "int",
+      "truth": 6536
+    },
+    {
+      "name": "total_value",
+      "type": "money",
+      "truth": 326348.12
+    }
+  ]
+}

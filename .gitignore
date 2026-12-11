@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+jobs/
+trials/
+tasks_dev*/
+
+# Held-out & synthetic store CSV payloads inside tasks/*/environment/data/ are rebuilt locally
+# by `scripts/convert_to_harbor.py` (~425 MB total) so Git stays fast and held-out CSVs stay local.
+/tasks/*/environment/data/*.csv

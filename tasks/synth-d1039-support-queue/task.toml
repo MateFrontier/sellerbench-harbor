@@ -1,0 +1,36 @@
+schema_version = "1.4"
+
+[task]
+name = "matelabs/synth-d1039-support-queue"
+version = "1.0.0"
+description = "Calibrated synthetic store 17-field customer support ticket queue audit against order, carrier-scan, and refund ledgers."
+keywords = ["sellerbench", "ecommerce", "finance", "operations", "synthetic_dev", "support_a"]
+
+[[task.authors]]
+name = "Mate Labs"
+
+[metadata]
+benchmark = "SellerBench v1"
+original_task_id = "d1039_support_a"
+split = "synthetic_dev"
+family = "support_a"
+difficulty = "hard"
+category = "ecommerce-operations"
+fields_count = 17
+oracle_type = "generator_ground_truth"
+tags = ["sellerbench", "synthetic_dev", "support_a", "tabular-audit"]
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+gpus = 0
+workdir = "/app"
+
+[verifier]
+timeout_sec = 120.0
+network_mode = "no-network"

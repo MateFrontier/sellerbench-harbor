@@ -1,0 +1,65 @@
+{
+  "fields": [
+    {
+      "name": "orders_uk",
+      "type": "int",
+      "truth": 1713
+    },
+    {
+      "name": "merchandise_sales_uk_usd",
+      "type": "money",
+      "truth": 97477.7,
+      "tol": 0.15
+    },
+    {
+      "name": "taxes_and_duties_uk_usd",
+      "type": "money",
+      "truth": 13409.71
+    },
+    {
+      "name": "orders_au",
+      "type": "int",
+      "truth": 1150
+    },
+    {
+      "name": "merchandise_sales_au_usd",
+      "type": "money",
+      "truth": 91741.82
+    },
+    {
+      "name": "taxes_and_duties_au_usd",
+      "type": "money",
+      "truth": 9275.27
+    },
+    {
+      "name": "orders_ca",
+      "type": "int",
+      "truth": 443
+    },
+    {
+      "name": "merchandise_sales_ca_usd",
+      "type": "money",
+      "truth": 36010.27
+    },
+    {
+      "name": "taxes_and_duties_ca_usd",
+      "type": "money",
+      "truth": 0.0
+    },
+    {
+      "name": "orders_row",
+      "type": "int",
+      "truth": 456
+    },
+    {
+      "name": "merchandise_sales_row_usd",
+      "type": "money",
+      "truth": 43818.41
+    },
+    {
+      "name": "taxes_and_duties_row_usd",
+      "type": "money",
+      "truth": 7606.91
+    }
+  ]
+}

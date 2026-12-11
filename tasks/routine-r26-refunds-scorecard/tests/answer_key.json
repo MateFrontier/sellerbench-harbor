@@ -1,0 +1,29 @@
+{
+  "fields": [
+    {
+      "name": "money_back_total",
+      "type": "money",
+      "truth": 20873.35
+    },
+    {
+      "name": "to_original_payment_method",
+      "type": "money",
+      "truth": 20873.35
+    },
+    {
+      "name": "as_store_credit_or_gift_card",
+      "type": "money",
+      "truth": 0.0
+    },
+    {
+      "name": "orders_with_money_back",
+      "type": "int",
+      "truth": 195
+    },
+    {
+      "name": "for_products_returned_or_never_sent",
+      "type": "money",
+      "truth": 18968.89
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "fields": [
+    {
+      "name": "ny_tax",
+      "type": "money",
+      "truth": 2941.69
+    },
+    {
+      "name": "il_tax",
+      "type": "money",
+      "truth": 1842.63
+    },
+    {
+      "name": "nj_tax",
+      "type": "money",
+      "truth": 1657.46
+    },
+    {
+      "name": "pa_tax",
+      "type": "money",
+      "truth": 1622.46
+    },
+    {
+      "name": "nc_tax",
+      "type": "money",
+      "truth": 1347.01
+    },
+    {
+      "name": "mn_tax",
+      "type": "money",
+      "truth": 1219.12
+    },
+    {
+      "name": "ga_tax",
+      "type": "money",
+      "truth": 804.56
+    },
+    {
+      "name": "co_tax",
+      "type": "money",
+      "truth": 566.17
+    },
+    {
+      "name": "wi_tax",
+      "type": "money",
+      "truth": 582.73
+    },
+    {
+      "name": "md_tax",
+      "type": "money",
+      "truth": 523.76
+    }
+  ]
+}

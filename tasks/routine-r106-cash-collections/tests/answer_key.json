@@ -1,0 +1,34 @@
+{
+  "fields": [
+    {
+      "name": "collected_total",
+      "type": "money",
+      "truth": 412661.81
+    },
+    {
+      "name": "collected_card_processor",
+      "type": "money",
+      "truth": 378011.48
+    },
+    {
+      "name": "collected_other_providers",
+      "type": "money",
+      "truth": 34650.33
+    },
+    {
+      "name": "collected_by_hand",
+      "type": "money",
+      "truth": 0.0
+    },
+    {
+      "name": "refunds_paid_back",
+      "type": "money",
+      "truth": 14044.61
+    },
+    {
+      "name": "net_collected",
+      "type": "money",
+      "truth": 398617.2
+    }
+  ]
+}

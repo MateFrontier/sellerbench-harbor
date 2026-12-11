@@ -1,0 +1,36 @@
+{
+  "fields": [
+    {
+      "name": "orders",
+      "type": "int",
+      "truth": 10743
+    },
+    {
+      "name": "sent_complete_within_2_business_days",
+      "type": "int",
+      "truth": 8962
+    },
+    {
+      "name": "not_sent_complete_by_aug_31",
+      "type": "number",
+      "truth": 698.5,
+      "tol": 2.5
+    },
+    {
+      "name": "sent_complete_by_aug_31_in_one_parcel",
+      "type": "number",
+      "truth": 10032.5,
+      "tol": 1.5
+    }
+  ],
+  "readings": [
+    {
+      "name": "reading 1",
+      "fields": {
+        "orders": 10741,
+        "sent_complete_within_2_business_days": 8960,
+        "sent_complete_by_aug_31_in_one_parcel": 10029
+      }
+    }
+  ]
+}

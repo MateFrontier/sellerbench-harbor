@@ -1,0 +1,34 @@
+{
+  "fields": [
+    {
+      "name": "emails_sent",
+      "type": "int",
+      "truth": 4604
+    },
+    {
+      "name": "shoppers_emailed",
+      "type": "int",
+      "truth": 2520
+    },
+    {
+      "name": "shoppers_clicked",
+      "type": "int",
+      "truth": 71
+    },
+    {
+      "name": "shoppers_unsubscribed",
+      "type": "int",
+      "truth": 68
+    },
+    {
+      "name": "shoppers_marked_spam",
+      "type": "int",
+      "truth": 1
+    },
+    {
+      "name": "addresses_bounced",
+      "type": "int",
+      "truth": 13
+    }
+  ]
+}

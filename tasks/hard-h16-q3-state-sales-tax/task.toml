@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+[task]
+name = "matelabs/hard-h16-q3-state-sales-tax"
+version = "1.0.0"
+description = "Q3 multi-state sales tax return reconciliation across partial refunds and channel exemptions (0% Claude Opus 5.5 & GPT-6.2 Astra)."
+keywords = ["sellerbench", "ecommerce", "finance", "operations", "real_hard", "h16"]
+
+[[task.authors]]
+name = "Mate Labs"
+
+[metadata]
+benchmark = "SellerBench v1"
+original_task_id = "h16"
+split = "real_hard"
+family = "h16"
+difficulty = "hard"
+category = "ecommerce-operations"
+fields_count = 14
+oracle_type = "executable_python_derivation"
+frontier_top3_solve_rate = 0.3333
+claude_opus_5_5_solve_rate = 0.0
+gpt_6_2_astra_solve_rate = 0.0
+gemini_4_neon_solve_rate = 1.0
+grok_4_20_reasoning_solve_rate = 0.0
+tags = ["sellerbench", "real_hard", "h16", "tabular-audit"]
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+gpus = 0
+workdir = "/app"
+
+[verifier]
+timeout_sec = 120.0
+network_mode = "no-network"

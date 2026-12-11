@@ -1,0 +1,1496 @@
+[
+  {
+    "harbor_task": "hard-h06-returns-portal-credit",
+    "package_name": "matelabs/hard-h06-returns-portal-credit",
+    "original_task_id": "h06",
+    "split": "real_hard",
+    "family": "h06",
+    "description": "Returns portal store-credit audit across order notes, direct refunds, and late RMA windows (0/12 solved across all 4 frontier labs).",
+    "fields_count": 8,
+    "pack_mb": 28.87,
+    "oracle_type": "executable_python_derivation",
+    "frontier_top3_solve_rate": 0.0,
+    "frontier_models": {
+      "claude-opus-5-5": {
+        "label": "Claude Opus 5.5",
+        "runs": 3,
+        "solve_rate": 0.0,
+        "field_rate": 0.875,
+        "max_dollar_error": 0.0,
+        "sample_answer": {
+          "store_credit_total": 51860.36,
+          "credits": 164,
+          "orders": 160,
+          "issued_by_aug_31": 21242.31,
+          "credit_later_refunded_in_money": 933.14,
+          "credit_for_returns_started_after_30_days": 13272.99,
+          "credits_issued_after_14_days": 12,
+          "credit_pct_of_amount_paid": 67.63
+        }
+      },
+      "gpt-6.2-astra": {
+        "label": "GPT-6.2 Astra",
+        "runs": 3,
+        "solve_rate": 0.0,
+        "field_rate": 0.875,
+        "max_dollar_error": 0.0,
+        "sample_answer": {
+          "store_credit_total": 51860.36,
+          "credits": 164,
+          "orders": 160,
+          "issued_by_aug_31": 21242.31,
+          "credit_later_refunded_in_money": 933.14,
+          "credit_for_returns_started_after_30_days": 13272.99,
+          "credits_issued_after_14_days": 12,
+          "credit_pct_of_amount_paid": 67.63
+        }
+      },
+      "gemini-4-neon": {
+        "label": "Gemini 4 Neon",
+        "runs": 3,
+        "solve_rate": 0.0,
+        "field_rate": 0.875,
+        "max_dollar_error": 0.0,
+        "sample_answer": {
+          "issued_by_aug_31": 21242.31,
+          "credits": 164,
+          "orders": 160,
+          "credit_later_refunded_in_money": 933.14,
+          "credits_issued_after_14_days": 12,
+          "credit_for_returns_started_after_30_days": 13272.99,
+          "credit_pct_of_amount_paid": 67.63,
+          "store_credit_total": 51860.36
+        }
+      },
+      "grok-4.20-reasoning": {
+        "label": "Grok 4.20",
+        "runs": 3,
+        "solve_rate": 0.0,
+        "field_rate": 0.0417,
+        "max_dollar_error": 359003.93,
+        "sample_answer": {
+          "store_credit_total": 42141.57,
+          "credits": 160,
+          "orders": 160,
+          "issued_by_aug_31": 24265.75,
+          "credit_later_refunded_in_money": 4051.53,
+          "credit_for_returns_started_after_30_days": 5292.02,
+          "credits_issued_after_14_days": 0,
+          "credit_pct_of_amount_paid": 45.59
+        }
+      }
+    },
+    "truth": {
+      "store_credit_total": 51860.36,
+      "credits": 164,
+      "orders": 160,
+      "issued_by_aug_31": 21242.31,
+      "credit_later_refunded_in_money": 933.14,
+      "credit_for_returns_started_after_30_days": 13272.99,
+      "credits_issued_after_14_days": 12,
+      "credit_pct_of_amount_paid": 68.14
+    },
+    "question_excerpt": "I need a returns scorecard: the store credit our returns portal issued on one week of orders.\n\nTake every order created from 16 to 22 August 2026 (UTC dates), as the records stand in this export, and count the store credit the portal issued against them, whether the item came back by post or to a store and however the customer had paid. Leave out credit our team gave by refunding an order straight to store credit out...",
+    "privacy": {
+      "files": 11,
+      "bytes": 28871520,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    }
+  },
+  {
+    "harbor_task": "hard-h16-q3-state-sales-tax",
+    "package_name": "matelabs/hard-h16-q3-state-sales-tax",
+    "original_task_id": "h16",
+    "split": "real_hard",
+    "family": "h16",
+    "description": "Q3 multi-state sales tax return reconciliation across partial refunds and channel exemptions (0% Claude Opus 5.5 & GPT-6.2 Astra).",
+    "fields_count": 14,
+    "pack_mb": 9.05,
+    "oracle_type": "executable_python_derivation",
+    "frontier_top3_solve_rate": 0.3333,
+    "frontier_models": {
+      "claude-opus-5-5": {
+        "label": "Claude Opus 5.5",
+        "runs": 3,
+        "solve_rate": 0.0,
+        "field_rate": 0.6429,
+        "max_dollar_error": 155.5,
+        "sample_answer": {
+          "sales_tax_ny": 3932.22,
+          "sales_tax_nc": 1694.85,
+          "sales_tax_nj": 1450.12,
+          "sales_tax_il": 1201.64,
+          "sales_tax_ga": 981.38,
+          "sales_tax_fl": 835.54,
+          "sales_tax_ma": 791.93,
+          "sales_tax_va": 635.14,
+          "sales_tax_oh": 357.84,
+          "sales_tax_ne": 354.17,
+          "sales_tax_ct": 120.63,
+          "sales_tax_nv": 79.95,
+          "sales_tax_other_states": 50.52,
+          "sales_tax_total": 12485.93
+        }
+      },
+      "gpt-6.2-astra": {
+        "label": "GPT-6.2 Astra",
+        "runs": 3,
+        "solve_rate": 0.0,
+        "field_rate": 0.6429,
+        "max_dollar_error": 155.5,
+        "sample_answer": {
+          "sales_tax_ny": 3932.22,
+          "sales_tax_nc": 1694.85,
+          "sales_tax_nj": 1450.12,
+          "sales_tax_il": 1201.64,
+          "sales_tax_ga": 981.38,
+          "sales_tax_fl": 835.54,
+          "sales_tax_ma": 791.93,
+          "sales_tax_va": 635.14,
+          "sales_tax_oh": 357.84,
+          "sales_tax_ne": 354.17,
+          "sales_tax_ct": 120.63,
+          "sales_tax_nv": 79.95,
+          "sales_tax_other_states": 50.52,
+          "sales_tax_total": 12485.93
+        }
+      },
+      "gemini-4-neon": {
+        "label": "Gemini 4 Neon",
+        "runs": 3,
+        "solve_rate": 1.0,
+        "field_rate": 1.0,
+        "max_dollar_error": 0.0,
+        "sample_answer": {
+          "sales_tax_nj": 1439.6,
+          "sales_tax_nv": 79.95,
+          "sales_tax_va": 635.14,
+          "sales_tax_ct": 98.56,
+          "sales_tax_ma": 756.59,
+          "sales_tax_total": 12408.18,
+          "sales_tax_ga": 971.56,
+          "sales_tax_il": 1201.64,
+          "sales_tax_oh": 357.84,
+          "sales_tax_fl": 835.54,
+          "sales_tax_other_states": 50.52,
+          "sales_tax_nc": 1694.85,
+          "sales_tax_ne": 354.17,
+          "sales_tax_ny": 3932.22
+        }
+      },
+      "grok-4.20-reasoning": {
+        "label": "Grok 4.20",
+        "runs": 3,
+        "solve_rate": 0.0,
+        "field_rate": 0.0,
+        "max_dollar_error": 25471.5,
+        "sample_answer": {
+          "sales_tax_ny": 3939.81,
+          "sales_tax_nc": 1135.55,
+          "sales_tax_nj": 1450.12,
+          "sales_tax_il": 1203.88,
+          "sales_tax_ga": 575.19,
+          "sales_tax_fl": 826.97,
+          "sales_tax_ma": 791.93,
+          "sales_tax_va": 611.82,
+          "sales_tax_oh": 298.54,
+          "sales_tax_ne": 279.32,
+          "sales_tax_ct": 120.63,
+          "sales_tax_nv": 46.2,
+          "sales_tax_other_states": 1205.97,
+          "sales_tax_total": 12485.93
+        }
+      }
+    },
+    "truth": {
+      "sales_tax_ny": 3932.22,
+      "sales_tax_nc": 1694.85,
+      "sales_tax_nj": 1439.6,
+      "sales_tax_il": 1201.64,
+      "sales_tax_ga": 971.56,
+      "sales_tax_fl": 835.54,
+      "sales_tax_ma": 756.59,
+      "sales_tax_va": 635.14,
+      "sales_tax_oh": 357.84,
+      "sales_tax_ne": 354.17,
+      "sales_tax_ct": 98.56,
+      "sales_tax_nv": 79.95,
+      "sales_tax_other_states": 50.52,
+      "sales_tax_total": 12408.18
+    },
+    "question_excerpt": "I'm filing our sales tax returns for the third quarter of 2026. For the orders placed from July 1 through September 30 (Eastern time), how much sales tax did we charge customers in each state, as things stand today, so after taking off any tax we have refunded since?\n\nCount every sales tax on an order (state, county, city and transit district taxes, and any tax on shipping) under the state it was charged for. Leave o...",
+    "privacy": {
+      "files": 11,
+      "bytes": 9049329,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    }
+  },
+  {
+    "harbor_task": "hard-h17-july-shipping-sla",
+    "package_name": "matelabs/hard-h17-july-shipping-sla",
+    "original_task_id": "h17",
+    "split": "real_hard",
+    "family": "h17",
+    "description": "July fulfillment & carrier-scan SLA audit with uncollected labels and split shipments (0/12 solved, 25% field score across top labs).",
+    "fields_count": 4,
+    "pack_mb": 38.05,
+    "oracle_type": "executable_python_derivation",
+    "frontier_top3_solve_rate": 0.0,
+    "frontier_models": {
+      "claude-opus-5-5": {
+        "label": "Claude Opus 5.5",
+        "runs": 3,
+        "solve_rate": 0.0,
+        "field_rate": 0.25,
+        "max_dollar_error": 0.0,
+        "sample_answer": {
+          "orders": 10743,
+          "sent_complete_within_2_business_days": 8974,
+          "not_sent_complete_by_aug_31": 277,
+          "sent_complete_by_aug_31_in_one_parcel": 10450
+        }
+      },
+      "gpt-6.2-astra": {
+        "label": "GPT-6.2 Astra",
+        "runs": 3,
+        "solve_rate": 0.0,
+        "field_rate": 0.25,
+        "max_dollar_error": 0.0,
+        "sample_answer": {
+          "orders": 10741,
+          "sent_complete_within_2_business_days": 8971,
+          "not_sent_complete_by_aug_31": 277,
+          "sent_complete_by_aug_31_in_one_parcel": 10448
+        }
+      },
+      "gemini-4-neon": {
+        "label": "Gemini 4 Neon",
+        "runs": 3,
+        "solve_rate": 0.0,
+        "field_rate": 0.25,
+        "max_dollar_error": 0.0,
+        "sample_answer": {
+          "sent_complete_within_2_business_days": 8974,
+          "not_sent_complete_by_aug_31": 277,
+          "sent_complete_by_aug_31_in_one_parcel": 10450,
+          "orders": 10743
+        }
+      },
+      "grok-4.20-reasoning": {
+        "label": "Grok 4.20",
+        "runs": 3,
+        "solve_rate": 0.0,
+        "field_rate": 0.1667,
+        "max_dollar_error": 0.0,
+        "sample_answer": {
+          "orders": 10741,
+          "sent_complete_within_2_business_days": 8674,
+          "not_sent_complete_by_aug_31": 275,
+          "sent_complete_by_aug_31_in_one_parcel": 3450
+        }
+      }
+    },
+    "truth": {
+      "orders": 10743,
+      "sent_complete_within_2_business_days": 8962,
+      "not_sent_complete_by_aug_31": 698.5,
+      "sent_complete_by_aug_31_in_one_parcel": 10032.5
+    },
+    "question_excerpt": "I run operations and I'm reviewing how we did at getting July's orders out of the door.\n\nTake every order placed in July 2026, US Mountain time as observed in Denver, whatever channel it came through, but leave out orders that were cancelled and orders on which we paid any money back. Goods are the physical products on an order; the shipping-protection add-on is not one.\n\nAn order counts as sent complete on the day t...",
+    "privacy": {
+      "files": 9,
+      "bytes": 38049590,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    }
+  },
+  {
+    "harbor_task": "hard-h19-unwrap-sale-audit",
+    "package_name": "matelabs/hard-h19-unwrap-sale-audit",
+    "original_task_id": "h19",
+    "split": "real_hard",
+    "family": "h19",
+    "description": "4-day UNWRAP promotional sale audit by product line at checkout (0/12 solved; Claude, GPT, and Gemini all miss by $69.95).",
+    "fields_count": 12,
+    "pack_mb": 38.93,
+    "oracle_type": "executable_python_derivation",
+    "frontier_top3_solve_rate": 0.0,
+    "frontier_models": {
+      "claude-opus-5-5": {
+        "label": "Claude Opus 5.5",
+        "runs": 3,
+        "solve_rate": 0.0,
+        "field_rate": 0.8333,
+        "max_dollar_error": 69.95,
+        "sample_answer": {
+          "ornaments_units": 1916,
+          "ornaments_value": 31467.22,
+          "fire_starters_units": 619,
+          "fire_starters_value": 29924.04,
+          "garden_statues_units": 391,
+          "garden_statues_value": 27342.72,
+          "candles_units": 146,
+          "candles_value": 7790.12,
+          "flowers_bulbs_units": 231,
+          "flowers_bulbs_value": 11793.61,
+          "total_units": 6537,
+          "total_value": 326418.07
+        }
+      },
+      "gpt-6.2-astra": {
+        "label": "GPT-6.2 Astra",
+        "runs": 3,
+        "solve_rate": 0.0,
+        "field_rate": 0.8333,
+        "max_dollar_error": 69.95,
+        "sample_answer": {
+          "ornaments_units": 1916,
+          "ornaments_value": 31467.22,
+          "fire_starters_units": 619,
+          "fire_starters_value": 29924.04,
+          "garden_statues_units": 391,
+          "garden_statues_value": 27342.72,
+          "candles_units": 146,
+          "candles_value": 7790.12,
+          "flowers_bulbs_units": 231,
+          "flowers_bulbs_value": 11793.61,
+          "total_units": 6866,
+          "total_value": 326418.07
+        }
+      },
+      "gemini-4-neon": {
+        "label": "Gemini 4 Neon",
+        "runs": 3,
+        "solve_rate": 0.0,
+        "field_rate": 0.8333,
+        "max_dollar_error": 69.95,
+        "sample_answer": {
+          "flowers_bulbs_value": 11793.61,
+          "candles_units": 146,
+          "candles_value": 7790.12,
+          "garden_statues_units": 391,
+          "garden_statues_value": 27342.72,
+          "fire_starters_units": 619,
+          "fire_starters_value": 29924.04,
+          "total_units": 6866,
+          "ornaments_value": 31467.22,
+          "flowers_bulbs_units": 231,
+          "total_value": 326418.07,
+          "ornaments_units": 1916
+        }
+      },
+      "grok-4.20-reasoning": {
+        "label": "Grok 4.20",
+        "runs": 3,
+        "solve_rate": 0.0,
+        "field_rate": 0.0833,
+        "max_dollar_error": 67801.41,
+        "sample_answer": {
+          "ornaments_units": 1917,
+          "ornaments_value": 36169.3,
+          "fire_starters_units": 612,
+          "fire_starters_value": 33879.4,
+          "garden_statues_units": 382,
+          "garden_statues_value": 31644.12,
+          "candles_units": 143,
+          "candles_value": 9428.47,
+          "flowers_bulbs_units": 231,
+          "flowers_bulbs_value": 13803.45,
+          "total_units": 6808,
+          "total_value": 377542.5
+        }
+      }
+    },
+    "truth": {
+      "ornaments_units": 1916,
+      "ornaments_value": 31467.22,
+      "fire_starters_units": 619,
+      "fire_starters_value": 29924.04,
+      "garden_statues_units": 391,
+      "garden_statues_value": 27342.72,
+      "candles_units": 146,
+      "candles_value": 7790.12,
+      "flowers_bulbs_units": 231,
+      "flowers_bulbs_value": 11793.61,
+      "total_units": 6536,
+      "total_value": 326348.12
+    },
+    "question_excerpt": "Our UNWRAP sale ran from Thursday 5 November to Sunday 8 November 2026 (Eastern time). For the sale review I need units and merchandise value for five of our product types, and for the sale as a whole.\n\nCount every order placed in those four days, whatever the channel, as customers checked out: each order's items and prices at checkout. Orders cancelled or refunded since stay in, and nothing done to an order after ch...",
+    "privacy": {
+      "files": 11,
+      "bytes": 38928187,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    }
+  },
+  {
+    "harbor_task": "hard-h23-q3-international-fx-sales",
+    "package_name": "matelabs/hard-h23-q3-international-fx-sales",
+    "original_task_id": "h23",
+    "split": "real_hard",
+    "family": "h23",
+    "description": "Q3 international multi-currency sales by destination country at checkout (0/12 solved across all 4 frontier labs).",
+    "fields_count": 12,
+    "pack_mb": 23.69,
+    "oracle_type": "executable_python_derivation",
+    "frontier_top3_solve_rate": 0.0,
+    "frontier_models": {
+      "claude-opus-5-5": {
+        "label": "Claude Opus 5.5",
+        "runs": 3,
+        "solve_rate": 0.0,
+        "field_rate": 0.8333,
+        "max_dollar_error": 53.4,
+        "sample_answer": {
+          "orders_uk": 1714,
+          "orders_au": 1150,
+          "orders_ca": 443,
+          "orders_row": 456,
+          "merchandise_sales_uk_usd": 97531.1,
+          "merchandise_sales_au_usd": 91741.82,
+          "merchandise_sales_ca_usd": 36010.27,
+          "merchandise_sales_row_usd": 43818.41,
+          "taxes_and_duties_uk_usd": 13409.71,
+          "taxes_and_duties_au_usd": 9275.27,
+          "taxes_and_duties_ca_usd": 0.0,
+          "taxes_and_duties_row_usd": 7606.91
+        }
+      },
+      "gpt-6.2-astra": {
+        "label": "GPT-6.2 Astra",
+        "runs": 3,
+        "solve_rate": 0.0,
+        "field_rate": 0.9167,
+        "max_dollar_error": 19.45,
+        "sample_answer": {
+          "orders_uk": 1713,
+          "orders_au": 1150,
+          "orders_ca": 443,
+          "orders_row": 456,
+          "merchandise_sales_uk_usd": 97497.15,
+          "merchandise_sales_au_usd": 91741.82,
+          "merchandise_sales_ca_usd": 36010.27,
+          "merchandise_sales_row_usd": 43818.41,
+          "taxes_and_duties_uk_usd": 13409.71,
+          "taxes_and_duties_au_usd": 9275.27,
+          "taxes_and_duties_ca_usd": 0.0,
+          "taxes_and_duties_row_usd": 7606.91
+        }
+      },
+      "gemini-4-neon": {
+        "label": "Gemini 4 Neon",
+        "runs": 3,
+        "solve_rate": 0.0,
+        "field_rate": 0.8333,
+        "max_dollar_error": 53.4,
+        "sample_answer": {
+          "taxes_and_duties_uk_usd": 13409.71,
+          "taxes_and_duties_row_usd": 7606.91,
+          "orders_ca": 443,
+          "orders_uk": 1714,
+          "merchandise_sales_uk_usd": 97531.1,
+          "taxes_and_duties_ca_usd": 0,
+          "orders_row": 456,
+          "merchandise_sales_ca_usd": 36010.27,
+          "taxes_and_duties_au_usd": 9275.27,
+          "orders_au": 1150,
+          "merchandise_sales_row_usd": 43818.41,
+          "merchandise_sales_au_usd": 91741.82
+        }
+      },
+      "grok-4.20-reasoning": {
+        "label": "Grok 4.20",
+        "runs": 3,
+        "solve_rate": 0.0,
+        "field_rate": 0.25,
+        "max_dollar_error": 112279.19,
+        "sample_answer": {
+          "orders_uk": 1713,
+          "orders_au": 1150,
+          "orders_ca": 443,
+          "orders_row": 456,
+          "merchandise_sales_uk_usd": 133588.11,
+          "merchandise_sales_au_usd": 105486.11,
+          "merchandise_sales_ca_usd": 39046.11,
+          "merchandise_sales_row_usd": 58591.94,
+          "taxes_and_duties_uk_usd": 13407.07,
+          "taxes_and_duties_au_usd": 9275.27,
+          "taxes_and_duties_ca_usd": 0.0,
+          "taxes_and_duties_row_usd": 7606.91
+        }
+      }
+    },
+    "truth": {
+      "orders_uk": 1713,
+      "merchandise_sales_uk_usd": 97477.7,
+      "taxes_and_duties_uk_usd": 13409.71,
+      "orders_au": 1150,
+      "merchandise_sales_au_usd": 91741.82,
+      "taxes_and_duties_au_usd": 9275.27,
+      "orders_ca": 443,
+      "merchandise_sales_ca_usd": 36010.27,
+      "taxes_and_duties_ca_usd": 0.0,
+      "orders_row": 456,
+      "merchandise_sales_row_usd": 43818.41,
+      "taxes_and_duties_row_usd": 7606.91
+    },
+    "question_excerpt": "We're putting together our international sales for the third quarter of 2026. For orders placed from 1 July to 30 September 2026 (UTC) with a delivery address outside the United States, I need the number of orders, the merchandise sales, and the VAT, GST, duties and import taxes we charged: for the United Kingdom, Australia and Canada separately, and for all other countries together.\n\nTake every order as it was charg...",
+    "privacy": {
+      "files": 12,
+      "bytes": 23690604,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    }
+  },
+  {
+    "harbor_task": "hard-h26-october-10state-sales-tax",
+    "package_name": "matelabs/hard-h26-october-10state-sales-tax",
+    "original_task_id": "h26",
+    "split": "real_hard",
+    "family": "h26",
+    "description": "October 10-state sales tax liability excluding marketplace-collected channels (0% Gemini 4 Neon & Grok 4.20).",
+    "fields_count": 10,
+    "pack_mb": 23.4,
+    "oracle_type": "executable_python_derivation",
+    "frontier_top3_solve_rate": 0.4445,
+    "frontier_models": {
+      "claude-opus-5-5": {
+        "label": "Claude Opus 5.5",
+        "runs": 3,
+        "solve_rate": 0.6667,
+        "field_rate": 0.8333,
+        "max_dollar_error": 30.28,
+        "sample_answer": {
+          "ny_tax": 2941.69,
+          "il_tax": 1842.63,
+          "nj_tax": 1661.96,
+          "pa_tax": 1626.79,
+          "nc_tax": 1354.61,
+          "mn_tax": 1228.63,
+          "ga_tax": 804.56,
+          "co_tax": 570.51,
+          "wi_tax": 582.73,
+          "md_tax": 523.76
+        }
+      },
+      "gpt-6.2-astra": {
+        "label": "GPT-6.2 Astra",
+        "runs": 3,
+        "solve_rate": 0.6667,
+        "field_rate": 0.8333,
+        "max_dollar_error": 30.28,
+        "sample_answer": {
+          "ny_tax": 2941.69,
+          "il_tax": 1842.63,
+          "nj_tax": 1657.46,
+          "pa_tax": 1622.46,
+          "nc_tax": 1347.01,
+          "mn_tax": 1219.12,
+          "ga_tax": 804.56,
+          "co_tax": 566.17,
+          "wi_tax": 582.73,
+          "md_tax": 523.76
+        }
+      },
+      "gemini-4-neon": {
+        "label": "Gemini 4 Neon",
+        "runs": 3,
+        "solve_rate": 0.0,
+        "field_rate": 0.5,
+        "max_dollar_error": 30.28,
+        "sample_answer": {
+          "pa_tax": 1626.79,
+          "ga_tax": 804.56,
+          "co_tax": 570.51,
+          "mn_tax": 1228.63,
+          "ny_tax": 2941.69,
+          "nc_tax": 1354.61,
+          "il_tax": 1842.63,
+          "md_tax": 523.76,
+          "wi_tax": 582.73,
+          "nj_tax": 1661.96
+        }
+      },
+      "grok-4.20-reasoning": {
+        "label": "Grok 4.20",
+        "runs": 3,
+        "solve_rate": 0.0,
+        "field_rate": 0.1667,
+        "max_dollar_error": 3169.47,
+        "sample_answer": {
+          "ny_tax": 2887.43,
+          "il_tax": 1811.87,
+          "nj_tax": 1600.28,
+          "pa_tax": 1602.68,
+          "nc_tax": 1350.8,
+          "mn_tax": 1189.93,
+          "ga_tax": 792.56,
+          "co_tax": 565.08,
+          "wi_tax": 578.27,
+          "md_tax": 519.42
+        }
+      }
+    },
+    "truth": {
+      "ny_tax": 2941.69,
+      "il_tax": 1842.63,
+      "nj_tax": 1657.46,
+      "pa_tax": 1622.46,
+      "nc_tax": 1347.01,
+      "mn_tax": 1219.12,
+      "ga_tax": 804.56,
+      "co_tax": 566.17,
+      "wi_tax": 582.73,
+      "md_tax": 523.76
+    },
+    "question_excerpt": "I'm filing our October 2026 sales tax returns in ten states and need the tax we owe in each.\n\nTake every order placed in October 2026, US Central time, from every channel and of every kind, except TikTok Shop orders: TikTok collects and pays the tax on those itself. A state's figure is the tax on orders shipped to that state: everything each customer was charged as tax, on the goods and on shipping, including on anyt...",
+    "privacy": {
+      "files": 11,
+      "bytes": 23399772,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    }
+  },
+  {
+    "harbor_task": "routine-r08-monthly-close",
+    "package_name": "matelabs/routine-r08-monthly-close",
+    "original_task_id": "r08",
+    "split": "real_routine",
+    "family": "R1 (month-end sales summary)",
+    "description": "Randomly drawn real store October month-end close (0% across Claude, GPT, Gemini, Grok; $260-$6,026 dollar errors).",
+    "fields_count": 7,
+    "pack_mb": 8.72,
+    "oracle_type": "executable_python_derivation",
+    "frontier_top3_solve_rate": 0.0,
+    "frontier_models": {
+      "claude-opus-5-5": {
+        "label": "Claude Opus 5.5",
+        "runs": 1,
+        "solve_rate": 0.0,
+        "field_rate": 0.7143,
+        "max_dollar_error": 259.96,
+        "sample_answer": {
+          "orders": 1143,
+          "gross_sales": 96393.3,
+          "discounts": 6333.44,
+          "returns": 2847.89,
+          "net_sales": 87211.97,
+          "shipping": 5780.0,
+          "gift_cards_sold": 0.0
+        }
+      },
+      "gpt-6.2-astra": {
+        "label": "GPT-6.2 Astra",
+        "runs": 1,
+        "solve_rate": 0.0,
+        "field_rate": 0.5714,
+        "max_dollar_error": 6025.5,
+        "sample_answer": {
+          "orders": 1136,
+          "gross_sales": 93380.55,
+          "discounts": 6333.44,
+          "returns": 2977.87,
+          "net_sales": 84069.24,
+          "shipping": 5780.0,
+          "gift_cards_sold": 0.0
+        }
+      },
+      "gemini-4-neon": {
+        "label": "Gemini 4 Neon",
+        "runs": 1,
+        "solve_rate": 0.0,
+        "field_rate": 0.7143,
+        "max_dollar_error": 259.94,
+        "sample_answer": {
+          "orders": 1143,
+          "returns": 2847.9,
+          "net_sales": 87211.96,
+          "gift_cards_sold": 0,
+          "shipping": 5780,
+          "discounts": 6333.44,
+          "gross_sales": 96393.3
+        }
+      },
+      "grok-4.20-reasoning": {
+        "label": "Grok 4.20",
+        "runs": 1,
+        "solve_rate": 0.0,
+        "field_rate": 0.1429,
+        "max_dollar_error": 5293.46,
+        "sample_answer": {
+          "orders": 1118,
+          "gross_sales": 93771.57,
+          "discounts": 6286.97,
+          "returns": 2158.92,
+          "net_sales": 85325.68,
+          "shipping": 5730.0,
+          "gift_cards_sold": 0.0
+        }
+      }
+    },
+    "truth": {
+      "orders": 1143,
+      "gross_sales": 96393.3,
+      "discounts": 6333.44,
+      "returns": 2977.87,
+      "net_sales": 87081.99,
+      "shipping": 5780.0,
+      "gift_cards_sold": 0.0
+    },
+    "question_excerpt": "I'm closing October 2026 and need our month-end sales summary, in US dollars, with October taken in US Eastern time.\n\nTake the orders placed in October that customers paid for, leaving out cancelled and test orders. Count products only, not gift cards, package protection or tips. Give me how many of those orders there were; gross sales at full price, before any discount, for the products customers paid for on them; t...",
+    "privacy": {
+      "files": 11,
+      "bytes": 8721019,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    }
+  },
+  {
+    "harbor_task": "routine-r36-monthly-close",
+    "package_name": "matelabs/routine-r36-monthly-close",
+    "original_task_id": "r36",
+    "split": "real_routine",
+    "family": "R1 Month-end sales summary",
+    "description": "Randomly drawn real store October month-end close with uncharged post-checkout swap & $0 promos (0% all 4 labs; >$4.5k misses).",
+    "fields_count": 6,
+    "pack_mb": 4.32,
+    "oracle_type": "executable_python_derivation",
+    "frontier_top3_solve_rate": 0.0,
+    "frontier_models": {
+      "claude-opus-5-5": {
+        "label": "Claude Opus 5.5",
+        "runs": 1,
+        "solve_rate": 0.0,
+        "field_rate": 0.5,
+        "max_dollar_error": 4515.86,
+        "sample_answer": {
+          "gross_sales": 60927.77,
+          "discounts": 28476.46,
+          "returns": 364.87,
+          "net_sales": 32086.44,
+          "shipping": 7513.64,
+          "gift_cards_sold": 0.0
+        }
+      },
+      "gpt-6.2-astra": {
+        "label": "GPT-6.2 Astra",
+        "runs": 1,
+        "solve_rate": 0.0,
+        "field_rate": 0.6667,
+        "max_dollar_error": 269.96,
+        "sample_answer": {
+          "gross_sales": 58849.23,
+          "discounts": 26218.53,
+          "returns": 364.87,
+          "net_sales": 32265.83,
+          "shipping": 7513.64,
+          "gift_cards_sold": 0.0
+        }
+      },
+      "gemini-4-neon": {
+        "label": "Gemini 4 Neon",
+        "runs": 1,
+        "solve_rate": 0.0,
+        "field_rate": 0.6667,
+        "max_dollar_error": 4663.0,
+        "sample_answer": {
+          "gift_cards_sold": 0,
+          "shipping": 7513.64,
+          "returns": 364.87,
+          "net_sales": 32180.84,
+          "gross_sales": 61045.75,
+          "discounts": 28500.04
+        }
+      },
+      "grok-4.20-reasoning": {
+        "label": "Grok 4.20",
+        "runs": 1,
+        "solve_rate": 0.0,
+        "field_rate": 0.1667,
+        "max_dollar_error": 1175.1,
+        "sample_answer": {
+          "gross_sales": 58854.99,
+          "discounts": 26408.65,
+          "returns": 68.0,
+          "net_sales": 32446.34,
+          "shipping": 7281.76,
+          "gift_cards_sold": 0.0
+        }
+      }
+    },
+    "truth": {
+      "gross_sales": 58764.24,
+      "discounts": 26218.53,
+      "returns": 414.86,
+      "net_sales": 32130.85,
+      "shipping": 7513.64,
+      "gift_cards_sold": 0.0
+    },
+    "question_excerpt": "I'm closing the books on October 2026 and need the month's sales summary for the store. Work in US Pacific time and in US dollars.\n\nCover the orders placed in October that customers paid for. Leave out test orders and any order that has been cancelled. Count products only, not gift cards, package protection or tips.\n\nPlease give me:\n\n- gross sales at full price;\n- the discounts on those products;\n- returns: the money...",
+    "privacy": {
+      "files": 11,
+      "bytes": 4322879,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    }
+  },
+  {
+    "harbor_task": "routine-r31-shipping-speed",
+    "package_name": "matelabs/routine-r31-shipping-speed",
+    "original_task_id": "r31",
+    "split": "real_routine",
+    "family": "R3 shipping speed",
+    "description": "Randomly drawn real store October shipping-speed & month-end backlog audit (0% across all 4 frontier labs; Claude 0/3 fields).",
+    "fields_count": 3,
+    "pack_mb": 23.27,
+    "oracle_type": "executable_python_derivation",
+    "frontier_top3_solve_rate": 0.0,
+    "frontier_models": {
+      "claude-opus-5-5": {
+        "label": "Claude Opus 5.5",
+        "runs": 1,
+        "solve_rate": 0.0,
+        "field_rate": 0.0,
+        "max_dollar_error": 0.0,
+        "sample_answer": {
+          "taken_within_2_business_days": 3132,
+          "fully_sent_by_october_31": 4258,
+          "not_fully_sent_at_dec_1_noon_utc": 37
+        }
+      },
+      "gpt-6.2-astra": {
+        "label": "GPT-6.2 Astra",
+        "runs": 1,
+        "solve_rate": 0.0,
+        "field_rate": 0.6667,
+        "max_dollar_error": 0.0,
+        "sample_answer": {
+          "taken_within_2_business_days": 3135,
+          "fully_sent_by_october_31": 4260,
+          "not_fully_sent_at_dec_1_noon_utc": 35
+        }
+      },
+      "gemini-4-neon": {
+        "label": "Gemini 4 Neon",
+        "runs": 1,
+        "solve_rate": 0.0,
+        "field_rate": 0.3333,
+        "max_dollar_error": 0.0,
+        "sample_answer": {
+          "fully_sent_by_october_31": 4267,
+          "taken_within_2_business_days": 3133,
+          "not_fully_sent_at_dec_1_noon_utc": 35
+        }
+      },
+      "grok-4.20-reasoning": {
+        "label": "Grok 4.20",
+        "runs": 1,
+        "solve_rate": 0.0,
+        "field_rate": 0.0,
+        "max_dollar_error": 0.0,
+        "sample_answer": {
+          "taken_within_2_business_days": 3027,
+          "fully_sent_by_october_31": 2887,
+          "not_fully_sent_at_dec_1_noon_utc": 1323
+        }
+      }
+    },
+    "truth": {
+      "taken_within_2_business_days": 3135,
+      "fully_sent_by_october_31": 4253,
+      "not_fully_sent_at_dec_1_noon_utc": 35
+    },
+    "question_excerpt": "I'm reviewing how quickly we got October's orders out the door. Use US Pacific time for every date and day, since that's the time our store runs on.\n\nLook at the paid orders placed in October 2026 that needed shipping: every order a customer paid something for, whichever channel it came in through. Leave out cancelled orders, test orders and $0 orders.\n\nOf those orders, I'd like three counts:\n\n1. How many had a parce...",
+    "privacy": {
+      "files": 11,
+      "bytes": 23265114,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    }
+  },
+  {
+    "harbor_task": "routine-r11-customer-cohorts",
+    "package_name": "matelabs/routine-r11-customer-cohorts",
+    "original_task_id": "r11",
+    "split": "real_routine",
+    "family": "R4",
+    "description": "Randomly drawn real store new vs returning customer cohort & product sales audit (0% across all 4 frontier labs).",
+    "fields_count": 4,
+    "pack_mb": 16.31,
+    "oracle_type": "executable_python_derivation",
+    "frontier_top3_solve_rate": 0.0,
+    "frontier_models": {
+      "claude-opus-5-5": {
+        "label": "Claude Opus 5.5",
+        "runs": 1,
+        "solve_rate": 0.0,
+        "field_rate": 0.5,
+        "max_dollar_error": 154.98,
+        "sample_answer": {
+          "new_customers": 675,
+          "returning_customers": 354,
+          "new_customer_product_sales": 60485.21,
+          "returning_customer_product_sales": 29094.29
+        }
+      },
+      "gpt-6.2-astra": {
+        "label": "GPT-6.2 Astra",
+        "runs": 1,
+        "solve_rate": 0.0,
+        "field_rate": 0.5,
+        "max_dollar_error": 154.98,
+        "sample_answer": {
+          "new_customers": 675,
+          "returning_customers": 354,
+          "new_customer_product_sales": 60485.21,
+          "returning_customer_product_sales": 29094.29
+        }
+      },
+      "gemini-4-neon": {
+        "label": "Gemini 4 Neon",
+        "runs": 1,
+        "solve_rate": 0.0,
+        "field_rate": 0.5,
+        "max_dollar_error": 94.98,
+        "sample_answer": {
+          "returning_customers": 354,
+          "returning_customer_product_sales": 29094.29,
+          "new_customer_product_sales": 60425.21,
+          "new_customers": 675
+        }
+      },
+      "grok-4.20-reasoning": {
+        "label": "Grok 4.20",
+        "runs": 1,
+        "solve_rate": 0.0,
+        "field_rate": 0.0,
+        "max_dollar_error": 25076.74,
+        "sample_answer": {
+          "new_customers": 750,
+          "returning_customers": 444,
+          "new_customer_product_sales": 69034.41,
+          "returning_customer_product_sales": 45466.85
+        }
+      }
+    },
+    "truth": {
+      "new_customers": 674,
+      "returning_customers": 354,
+      "new_customer_product_sales": 60330.23,
+      "returning_customer_product_sales": 29094.29
+    },
+    "question_excerpt": "I'm putting together our new-versus-returning customer numbers for October 2026. Take the orders placed in October 2026, US Central time, that customers paid for. How many customers placed their first paid order with us in October, and how many had already paid for an earlier order, placed before October? And what were product sales (products only, not gift cards, package protection or tips; after discounts, before t...",
+    "privacy": {
+      "files": 11,
+      "bytes": 16306843,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    }
+  },
+  {
+    "harbor_task": "routine-r26-refunds-scorecard",
+    "package_name": "matelabs/routine-r26-refunds-scorecard",
+    "original_task_id": "r26",
+    "split": "real_routine",
+    "family": "R5 Money back",
+    "description": "Randomly drawn real store October refunds & payment-method reconciliation (0% across all 4 frontier labs).",
+    "fields_count": 5,
+    "pack_mb": 30.98,
+    "oracle_type": "executable_python_derivation",
+    "frontier_top3_solve_rate": 0.0,
+    "frontier_models": {
+      "claude-opus-5-5": {
+        "label": "Claude Opus 5.5",
+        "runs": 1,
+        "solve_rate": 0.0,
+        "field_rate": 0.8,
+        "max_dollar_error": 94.33,
+        "sample_answer": {
+          "money_back_total": 20873.35,
+          "to_original_payment_method": 20873.35,
+          "as_store_credit_or_gift_card": 0.0,
+          "orders_with_money_back": 195,
+          "for_products_returned_or_never_sent": 19063.22
+        }
+      },
+      "gpt-6.2-astra": {
+        "label": "GPT-6.2 Astra",
+        "runs": 1,
+        "solve_rate": 0.0,
+        "field_rate": 0.4,
+        "max_dollar_error": 154.33,
+        "sample_answer": {
+          "money_back_total": 20873.35,
+          "to_original_payment_method": 20843.35,
+          "as_store_credit_or_gift_card": 30.0,
+          "orders_with_money_back": 195,
+          "for_products_returned_or_never_sent": 19063.22
+        }
+      },
+      "gemini-4-neon": {
+        "label": "Gemini 4 Neon",
+        "runs": 1,
+        "solve_rate": 0.0,
+        "field_rate": 0.8,
+        "max_dollar_error": 160.62,
+        "sample_answer": {
+          "for_products_returned_or_never_sent": 19129.51,
+          "to_original_payment_method": 20873.35,
+          "as_store_credit_or_gift_card": 0,
+          "money_back_total": 20873.35,
+          "orders_with_money_back": 195
+        }
+      },
+      "grok-4.20-reasoning": {
+        "label": "Grok 4.20",
+        "runs": 1,
+        "solve_rate": 0.0,
+        "field_rate": 0.4,
+        "max_dollar_error": 786.4,
+        "sample_answer": {
+          "money_back_total": 20873.35,
+          "to_original_payment_method": 20843.35,
+          "as_store_credit_or_gift_card": 30.0,
+          "orders_with_money_back": 195,
+          "for_products_returned_or_never_sent": 18242.49
+        }
+      }
+    },
+    "truth": {
+      "money_back_total": 20873.35,
+      "to_original_payment_method": 20873.35,
+      "as_store_credit_or_gift_card": 0.0,
+      "orders_with_money_back": 195,
+      "for_products_returned_or_never_sent": 18968.89
+    },
+    "question_excerpt": "I'm closing out October and need a clear picture of the money we gave back to customers. Please work in Arizona time (we're on Mountain Standard Time all year, with no daylight saving) and in US dollars to the cent, taking everything as it stands in this export.\n\nHow much money actually went back to customers in October 2026 on refunds? Count it on the day it went back, whatever month the order was placed in, and spl...",
+    "privacy": {
+      "files": 11,
+      "bytes": 30979299,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    }
+  },
+  {
+    "harbor_task": "routine-r106-cash-collections",
+    "package_name": "matelabs/routine-r106-cash-collections",
+    "original_task_id": "r106",
+    "split": "real_routine",
+    "family": "R7",
+    "description": "Randomly drawn real store October cash collections across processors and manual tenders (0% across all 4 frontier labs).",
+    "fields_count": 6,
+    "pack_mb": 36.43,
+    "oracle_type": "executable_python_derivation",
+    "frontier_top3_solve_rate": 0.0,
+    "frontier_models": {
+      "claude-opus-5-5": {
+        "label": "Claude Opus 5.5",
+        "runs": 1,
+        "solve_rate": 0.0,
+        "field_rate": 0.5,
+        "max_dollar_error": 238.98,
+        "sample_answer": {
+          "collected_total": 412741.47,
+          "collected_card_processor": 378011.48,
+          "collected_other_providers": 34650.33,
+          "collected_by_hand": 79.66,
+          "refunds_paid_back": 14044.61,
+          "net_collected": 398696.86
+        }
+      },
+      "gpt-6.2-astra": {
+        "label": "GPT-6.2 Astra",
+        "runs": 1,
+        "solve_rate": 0.0,
+        "field_rate": 0.3333,
+        "max_dollar_error": 797.28,
+        "sample_answer": {
+          "collected_total": 412927.57,
+          "collected_card_processor": 378011.48,
+          "collected_other_providers": 34650.33,
+          "collected_by_hand": 265.76,
+          "refunds_paid_back": 14230.71,
+          "net_collected": 398696.86
+        }
+      },
+      "gemini-4-neon": {
+        "label": "Gemini 4 Neon",
+        "runs": 1,
+        "solve_rate": 0.0,
+        "field_rate": 0.5,
+        "max_dollar_error": 141.24,
+        "sample_answer": {
+          "net_collected": 398664.28,
+          "collected_other_providers": 34650.33,
+          "collected_total": 412708.89,
+          "collected_by_hand": 47.08,
+          "refunds_paid_back": 14044.61,
+          "collected_card_processor": 378011.48
+        }
+      },
+      "grok-4.20-reasoning": {
+        "label": "Grok 4.20",
+        "runs": 1,
+        "solve_rate": 0.0,
+        "field_rate": 0.1667,
+        "max_dollar_error": 2778.29,
+        "sample_answer": {
+          "collected_total": 411978.02,
+          "collected_card_processor": 378011.48,
+          "collected_other_providers": 33700.78,
+          "collected_by_hand": 265.76,
+          "refunds_paid_back": 14142.31,
+          "net_collected": 397835.71
+        }
+      }
+    },
+    "truth": {
+      "collected_total": 412661.81,
+      "collected_card_processor": 378011.48,
+      "collected_other_providers": 34650.33,
+      "collected_by_hand": 0.0,
+      "refunds_paid_back": 14044.61,
+      "net_collected": 398617.2
+    },
+    "question_excerpt": "I'm closing the books for October 2026 and need to know how much money we actually collected from customers that month, counted in the month the money was collected, not the month the order was placed. Work in US Eastern time and US dollars, to the cent.\n\nBreak the money collected into what came in through our card processor (Shopify Payments), what came in through other payment providers, and what our team recorded ...",
+    "privacy": {
+      "files": 5,
+      "bytes": 36430215,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    }
+  },
+  {
+    "harbor_task": "marketing-m1-10-campaign-opens",
+    "package_name": "matelabs/marketing-m1-10-campaign-opens",
+    "original_task_id": "m1_10",
+    "split": "real_marketing",
+    "family": "M1",
+    "description": "Real lifecycle email campaign month-end audit separating human opens from MPP/scanner machine opens (Claude Opus 5.5 failed 0%).",
+    "fields_count": 7,
+    "pack_mb": 14.57,
+    "oracle_type": "executable_python_derivation",
+    "frontier_top3_solve_rate": 0.6667,
+    "frontier_models": {
+      "claude-opus-5-5": {
+        "label": "Claude Opus 5.5",
+        "runs": 1,
+        "solve_rate": 0.0,
+        "field_rate": 0.7143,
+        "max_dollar_error": 0.0,
+        "sample_answer": {
+          "emails_sent": 21570,
+          "emails_delivered": 21132,
+          "emails_opened": 5036,
+          "emails_clicked": 483,
+          "people_unsubscribed": 82,
+          "people_marked_spam": 1,
+          "emails_bounced": 438
+        }
+      },
+      "gpt-6.2-astra": {
+        "label": "GPT-6.2 Astra",
+        "runs": 1,
+        "solve_rate": 1.0,
+        "field_rate": 1.0,
+        "max_dollar_error": 0.0,
+        "sample_answer": {
+          "emails_sent": 21658,
+          "emails_delivered": 21132,
+          "emails_opened": 5036,
+          "emails_clicked": 483,
+          "people_unsubscribed": 82,
+          "people_marked_spam": 1,
+          "emails_bounced": 454
+        }
+      },
+      "gemini-4-neon": {
+        "label": "Gemini 4 Neon",
+        "runs": 1,
+        "solve_rate": 1.0,
+        "field_rate": 1.0,
+        "max_dollar_error": 0.0,
+        "sample_answer": {
+          "emails_delivered": 21132,
+          "emails_bounced": 454,
+          "emails_clicked": 483,
+          "people_unsubscribed": 82,
+          "emails_sent": 21658,
+          "emails_opened": 5036,
+          "people_marked_spam": 1
+        }
+      },
+      "grok-4.20-reasoning": {
+        "label": "Grok 4.20",
+        "runs": 1,
+        "solve_rate": 0.0,
+        "field_rate": 0.4286,
+        "max_dollar_error": 0.0,
+        "sample_answer": {
+          "emails_sent": 21658,
+          "emails_delivered": 21132,
+          "emails_opened": 3946,
+          "emails_clicked": 404,
+          "people_unsubscribed": 54,
+          "people_marked_spam": 0,
+          "emails_bounced": 454
+        }
+      }
+    },
+    "truth": {
+      "emails_sent": 21658,
+      "emails_delivered": 21132,
+      "emails_opened": 5036,
+      "emails_clicked": 483,
+      "people_unsubscribed": 82,
+      "people_marked_spam": 1,
+      "emails_bounced": 454
+    },
+    "question_excerpt": "For our Customer.io campaign 125, take every email it sent in October 2026, US Eastern time, using the time this export gives each email's sent event. As things stand in this export, how many of those emails were sent, how many were delivered, how many were opened, how many had a link clicked, how many people unsubscribed after receiving one, how many people marked one as spam, and how many of the emails bounced? An ...",
+    "privacy": {
+      "files": 14,
+      "bytes": 14566203,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    }
+  },
+  {
+    "harbor_task": "marketing-m3-01-abandonment-targeting",
+    "package_name": "matelabs/marketing-m3-01-abandonment-targeting",
+    "original_task_id": "m3_01",
+    "split": "real_marketing",
+    "family": "M3",
+    "description": "Real browse/checkout abandonment offer targeting & conversion attribution audit (Gemini 4 Neon failed 0%).",
+    "fields_count": 6,
+    "pack_mb": 4.43,
+    "oracle_type": "executable_python_derivation",
+    "frontier_top3_solve_rate": 0.6667,
+    "frontier_models": {
+      "claude-opus-5-5": {
+        "label": "Claude Opus 5.5",
+        "runs": 1,
+        "solve_rate": 1.0,
+        "field_rate": 1.0,
+        "max_dollar_error": 0.0,
+        "sample_answer": {
+          "emails_sent": 4604,
+          "shoppers_emailed": 2520,
+          "shoppers_clicked": 71,
+          "shoppers_unsubscribed": 68,
+          "shoppers_marked_spam": 1,
+          "addresses_bounced": 13
+        }
+      },
+      "gpt-6.2-astra": {
+        "label": "GPT-6.2 Astra",
+        "runs": 1,
+        "solve_rate": 1.0,
+        "field_rate": 1.0,
+        "max_dollar_error": 0.0,
+        "sample_answer": {
+          "emails_sent": 4604,
+          "shoppers_emailed": 2520,
+          "shoppers_clicked": 71,
+          "shoppers_unsubscribed": 68,
+          "shoppers_marked_spam": 1,
+          "addresses_bounced": 13
+        }
+      },
+      "gemini-4-neon": {
+        "label": "Gemini 4 Neon",
+        "runs": 1,
+        "solve_rate": 0.0,
+        "field_rate": 0.8333,
+        "max_dollar_error": 0.0,
+        "sample_answer": {
+          "shoppers_marked_spam": 1,
+          "shoppers_unsubscribed": 68,
+          "emails_sent": 4604,
+          "addresses_bounced": 13,
+          "shoppers_emailed": 2520,
+          "shoppers_clicked": 38
+        }
+      },
+      "grok-4.20-reasoning": {
+        "label": "Grok 4.20",
+        "runs": 1,
+        "solve_rate": 0.0,
+        "field_rate": 0.6667,
+        "max_dollar_error": 0.0,
+        "sample_answer": {
+          "emails_sent": 4605,
+          "shoppers_emailed": 2520,
+          "shoppers_clicked": 39,
+          "shoppers_unsubscribed": 68,
+          "shoppers_marked_spam": 1,
+          "addresses_bounced": 13
+        }
+      }
+    },
+    "truth": {
+      "emails_sent": 4604,
+      "shoppers_emailed": 2520,
+      "shoppers_clicked": 71,
+      "shoppers_unsubscribed": 68,
+      "shoppers_marked_spam": 1,
+      "addresses_bounced": 13
+    },
+    "question_excerpt": "Mate emails shoppers who browsed or left checkout at Brand A with an offer on the brand's behalf. For October 2026, US Eastern time, counting each thing in the month it happened (by the time this export gives it) and as things stand in this export: how many of these emails Mate sent for the brand, how many different shoppers they went to, how many different shoppers clicked through from one of them, how many differen...",
+    "privacy": {
+      "files": 15,
+      "bytes": 4432916,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    }
+  },
+  {
+    "harbor_task": "synth-d1003-sale-review",
+    "package_name": "matelabs/synth-d1003-sale-review",
+    "original_task_id": "d1003_sale_review",
+    "split": "synthetic_dev",
+    "family": "sale_review",
+    "description": "Calibrated synthetic skincare store 12-field Memorial Day sale audit with component sets, unpaid add-ons, and manual reships.",
+    "fields_count": 12,
+    "pack_mb": 32.46,
+    "oracle_type": "generator_ground_truth",
+    "frontier_top3_solve_rate": null,
+    "frontier_models": {},
+    "truth": {
+      "units_moisturizers": 594,
+      "units_serums": 571,
+      "units_cleansers": 418,
+      "units_no_product_type": 260,
+      "units_sun_care": 279,
+      "units_kits": 69,
+      "sales_moisturizers": 31052.57,
+      "sales_serums": 27402.73,
+      "sales_cleansers": 10611.98,
+      "sales_no_product_type": 9302.41,
+      "sales_sun_care": 7880.25,
+      "sales_kits": 5961.6
+    },
+    "question_excerpt": "Quick one for the sale debrief. Our Memorial Day Sale ran from May 20, 2026 through May 26, 2026 (Eastern time). For the orders placed during the sale that customers paid for, how many units of each product type did we sell, and what were the product sales of each type?\n\nCount products as sold (before any returns), and only items customers paid for; leave out cancelled orders, test orders, gift cards and package prot...",
+    "privacy": {
+      "files": 11,
+      "bytes": 32458698,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    }
+  },
+  {
+    "harbor_task": "synth-d1041-payout-reconciliation",
+    "package_name": "matelabs/synth-d1041-payout-reconciliation",
+    "original_task_id": "d1041_payout_reconciliation",
+    "split": "synthetic_dev",
+    "family": "payout_reconciliation",
+    "description": "Calibrated synthetic store bank payout vs card-processor balance_transactions settlement reconciliation.",
+    "fields_count": 6,
+    "pack_mb": 33.71,
+    "oracle_type": "generator_ground_truth",
+    "frontier_top3_solve_rate": null,
+    "frontier_models": {},
+    "truth": {
+      "deposited": 201716.55,
+      "card_sales_from_month_orders": 135404.74,
+      "card_sales_from_earlier_orders": 77789.83,
+      "processing_fees": 7130.65,
+      "refunds": 3113.26,
+      "chargebacks": 1234.11
+    },
+    "question_excerpt": "I'm tying out our card processor's deposits for July 2026 against the bank statement. Take every payout that actually landed in our bank account during July 2026 (Eastern time) and break it down for me. A payout the bank rejected never landed; its money counts in whichever later payout delivered it.\n\nCard sales are the full amounts charged to customers' cards, before fees. Split them by the day the order was placed (...",
+    "privacy": {
+      "files": 14,
+      "bytes": 33705170,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    }
+  },
+  {
+    "harbor_task": "synth-d1041-disputes-quarter",
+    "package_name": "matelabs/synth-d1041-disputes-quarter",
+    "original_task_id": "d1041_disputes_quarter",
+    "split": "synthetic_dev",
+    "family": "disputes_quarter",
+    "description": "Calibrated synthetic store quarterly chargeback & processor dispute-fee accounting across payouts and disputes tables.",
+    "fields_count": 7,
+    "pack_mb": 33.71,
+    "oracle_type": "generator_ground_truth",
+    "frontier_top3_solve_rate": null,
+    "frontier_models": {},
+    "truth": {
+      "disputes_opened": 38,
+      "disputes_lost": 29,
+      "lost_cost": 2757.45,
+      "disputes_still_open": 0,
+      "still_open_amount": 0.0,
+      "refunded_before_dispute": 2,
+      "refunded_before_dispute_cost": 284.66
+    },
+    "question_excerpt": "Chargebacks are on the board agenda. These records were exported at 15:06 UTC on December 2, 2026; treat that moment as now.\n\nTake every dispute a customer's bank opened against one of our card charges from July 1, 2026 through September 30, 2026 (Eastern time). When a dispute opens, the processor takes the disputed amount out of our balance and charges us a dispute fee; if we win, the disputed amount comes back but ...",
+    "privacy": {
+      "files": 14,
+      "bytes": 33705170,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    }
+  },
+  {
+    "harbor_task": "synth-d1039-support-queue",
+    "package_name": "matelabs/synth-d1039-support-queue",
+    "original_task_id": "d1039_support_a",
+    "split": "synthetic_dev",
+    "family": "support_a",
+    "description": "Calibrated synthetic store 17-field customer support ticket queue audit against order, carrier-scan, and refund ledgers.",
+    "fields_count": 17,
+    "pack_mb": 24.92,
+    "oracle_type": "generator_ground_truth",
+    "frontier_top3_solve_rate": null,
+    "frontier_models": {},
+    "truth": {
+      "t1_carrier_took_parcel": "no",
+      "t1_already_sent_again": "#25556",
+      "t2_paid_back_to_payment": 0.0,
+      "t2_store_credit_issued": 0.0,
+      "t2_still_owed": 49.46,
+      "t3_can_return": "yes",
+      "t3_refund_to_payment": 37.76,
+      "t3_store_credit_option": 37.76,
+      "t4_successful_charges": 1,
+      "t4_total_charged": 28.27,
+      "t4_other_charge_was_for": "none",
+      "t5_paid_back_last_60_days": 0.0,
+      "t5_store_credit_last_60_days": 0.0,
+      "t5_still_owed": 0.0,
+      "t6_item_left_warehouse": "yes",
+      "t6_already_refunded": 0.0,
+      "t6_refund_due_now": 0.0
+    },
+    "question_excerpt": "You're clearing this morning's support queue. These records were exported at 03:46 UTC on December 1, 2026; treat that moment as now. Look each customer's order up in the store's records and answer the questions for each ticket.\n\nOur policies:\n- A parcel has left our warehouse with a carrier once a carrier has taken it. A parcel counts as taken at its first tracking event (in transit or delivered). Tracking does not ...",
+    "privacy": {
+      "files": 11,
+      "bytes": 24921841,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    }
+  }
+]

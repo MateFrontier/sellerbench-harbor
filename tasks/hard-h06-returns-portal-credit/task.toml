@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+[task]
+name = "matelabs/hard-h06-returns-portal-credit"
+version = "1.0.0"
+description = "Returns portal store-credit audit across order notes, direct refunds, and late RMA windows (0/12 solved across all 4 frontier labs)."
+keywords = ["sellerbench", "ecommerce", "finance", "operations", "real_hard", "h06"]
+
+[[task.authors]]
+name = "Mate Labs"
+
+[metadata]
+benchmark = "SellerBench v1"
+original_task_id = "h06"
+split = "real_hard"
+family = "h06"
+difficulty = "hard"
+category = "ecommerce-operations"
+fields_count = 8
+oracle_type = "executable_python_derivation"
+frontier_top3_solve_rate = 0.0
+claude_opus_5_5_solve_rate = 0.0
+gpt_6_2_astra_solve_rate = 0.0
+gemini_4_neon_solve_rate = 0.0
+grok_4_20_reasoning_solve_rate = 0.0
+tags = ["sellerbench", "real_hard", "h06", "tabular-audit"]
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+gpus = 0
+workdir = "/app"
+
+[verifier]
+timeout_sec = 120.0
+network_mode = "no-network"

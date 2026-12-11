@@ -1,0 +1,44 @@
+{
+  "fields": [
+    {
+      "name": "store_credit_total",
+      "type": "money",
+      "truth": 51860.36
+    },
+    {
+      "name": "credits",
+      "type": "int",
+      "truth": 164
+    },
+    {
+      "name": "orders",
+      "type": "int",
+      "truth": 160
+    },
+    {
+      "name": "issued_by_aug_31",
+      "type": "money",
+      "truth": 21242.31
+    },
+    {
+      "name": "credit_later_refunded_in_money",
+      "type": "money",
+      "truth": 933.14
+    },
+    {
+      "name": "credit_for_returns_started_after_30_days",
+      "type": "money",
+      "truth": 13272.99
+    },
+    {
+      "name": "credits_issued_after_14_days",
+      "type": "int",
+      "truth": 12
+    },
+    {
+      "name": "credit_pct_of_amount_paid",
+      "type": "percent",
+      "truth": 68.14
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+[task]
+name = "matelabs/hard-h17-july-shipping-sla"
+version = "1.0.0"
+description = "July fulfillment & carrier-scan SLA audit with uncollected labels and split shipments (0/12 solved, 25% field score across top labs)."
+keywords = ["sellerbench", "ecommerce", "finance", "operations", "real_hard", "h17"]
+
+[[task.authors]]
+name = "Mate Labs"
+
+[metadata]
+benchmark = "SellerBench v1"
+original_task_id = "h17"
+split = "real_hard"
+family = "h17"
+difficulty = "hard"
+category = "ecommerce-operations"
+fields_count = 4
+oracle_type = "executable_python_derivation"
+frontier_top3_solve_rate = 0.0
+claude_opus_5_5_solve_rate = 0.0
+gpt_6_2_astra_solve_rate = 0.0
+gemini_4_neon_solve_rate = 0.0
+grok_4_20_reasoning_solve_rate = 0.0
+tags = ["sellerbench", "real_hard", "h17", "tabular-audit"]
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+gpus = 0
+workdir = "/app"
+
+[verifier]
+timeout_sec = 120.0
+network_mode = "no-network"

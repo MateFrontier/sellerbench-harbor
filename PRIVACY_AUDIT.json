@@ -1,0 +1,132 @@
+{
+  "tasks_audited": 18,
+  "all_zero_pii_and_zero_urls": true,
+  "per_task": {
+    "hard-h06-returns-portal-credit": {
+      "files": 11,
+      "bytes": 28871520,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    },
+    "hard-h16-q3-state-sales-tax": {
+      "files": 11,
+      "bytes": 9049329,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    },
+    "hard-h17-july-shipping-sla": {
+      "files": 9,
+      "bytes": 38049590,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    },
+    "hard-h19-unwrap-sale-audit": {
+      "files": 11,
+      "bytes": 38928187,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    },
+    "hard-h23-q3-international-fx-sales": {
+      "files": 12,
+      "bytes": 23690604,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    },
+    "hard-h26-october-10state-sales-tax": {
+      "files": 11,
+      "bytes": 23399772,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    },
+    "routine-r08-monthly-close": {
+      "files": 11,
+      "bytes": 8721019,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    },
+    "routine-r36-monthly-close": {
+      "files": 11,
+      "bytes": 4322879,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    },
+    "routine-r31-shipping-speed": {
+      "files": 11,
+      "bytes": 23265114,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    },
+    "routine-r11-customer-cohorts": {
+      "files": 11,
+      "bytes": 16306843,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    },
+    "routine-r26-refunds-scorecard": {
+      "files": 11,
+      "bytes": 30979299,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    },
+    "routine-r106-cash-collections": {
+      "files": 5,
+      "bytes": 36430215,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    },
+    "marketing-m1-10-campaign-opens": {
+      "files": 14,
+      "bytes": 14566203,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    },
+    "marketing-m3-01-abandonment-targeting": {
+      "files": 15,
+      "bytes": 4432916,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    },
+    "synth-d1003-sale-review": {
+      "files": 11,
+      "bytes": 32458698,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    },
+    "synth-d1041-payout-reconciliation": {
+      "files": 14,
+      "bytes": 33705170,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    },
+    "synth-d1041-disputes-quarter": {
+      "files": 14,
+      "bytes": 33705170,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    },
+    "synth-d1039-support-queue": {
+      "files": 11,
+      "bytes": 24921841,
+      "emails": 0,
+      "myshopify_domains": 0,
+      "external_urls": 0
+    }
+  }
+}

@@ -1,0 +1,36 @@
+schema_version = "1.4"
+
+[task]
+name = "matelabs/synth-d1041-disputes-quarter"
+version = "1.0.0"
+description = "Calibrated synthetic store quarterly chargeback & processor dispute-fee accounting across payouts and disputes tables."
+keywords = ["sellerbench", "ecommerce", "finance", "operations", "synthetic_dev", "disputes_quarter"]
+
+[[task.authors]]
+name = "Mate Labs"
+
+[metadata]
+benchmark = "SellerBench v1"
+original_task_id = "d1041_disputes_quarter"
+split = "synthetic_dev"
+family = "disputes_quarter"
+difficulty = "hard"
+category = "ecommerce-operations"
+fields_count = 7
+oracle_type = "generator_ground_truth"
+tags = ["sellerbench", "synthetic_dev", "disputes_quarter", "tabular-audit"]
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+gpus = 0
+workdir = "/app"
+
+[verifier]
+timeout_sec = 120.0
+network_mode = "no-network"

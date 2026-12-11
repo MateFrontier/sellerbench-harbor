@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+[task]
+name = "matelabs/routine-r11-customer-cohorts"
+version = "1.0.0"
+description = "Randomly drawn real store new vs returning customer cohort & product sales audit (0% across all 4 frontier labs)."
+keywords = ["sellerbench", "ecommerce", "finance", "operations", "real_routine", "R4"]
+
+[[task.authors]]
+name = "Mate Labs"
+
+[metadata]
+benchmark = "SellerBench v1"
+original_task_id = "r11"
+split = "real_routine"
+family = "R4"
+difficulty = "hard"
+category = "ecommerce-operations"
+fields_count = 4
+oracle_type = "executable_python_derivation"
+frontier_top3_solve_rate = 0.0
+claude_opus_5_5_solve_rate = 0.0
+gpt_6_2_astra_solve_rate = 0.0
+gemini_4_neon_solve_rate = 0.0
+grok_4_20_reasoning_solve_rate = 0.0
+tags = ["sellerbench", "real_routine", "R4", "tabular-audit"]
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+gpus = 0
+workdir = "/app"
+
+[verifier]
+timeout_sec = 120.0
+network_mode = "no-network"
