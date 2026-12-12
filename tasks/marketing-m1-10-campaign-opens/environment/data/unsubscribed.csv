@@ -1,0 +1,178 @@
+event,timestamp,event_id,delivery_id,customer_id,user_id,journey_id,trigger_event_id,recipient_key,campaign_id,action_id,parent_action_id,subject
+Email Unsubscribed,2026-10-20T00:01:20.561Z,4abf14de26c2e73c,ef04b4fcafe46006,,0d83d0ed52cb369c,5d838b1d74e26f5d,,86e65faeadc65d69,125,1127,,@creator_532 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-20T00:01:20.561Z,170ca65406ac54f7,ef04b4fcafe46006,,0d83d0ed52cb369c,5d838b1d74e26f5d,,86e65faeadc65d69,125,1127,,
+Email Unsubscribed,2026-10-20T03:48:08.457Z,d3046c01932a451f,55de4670c45a2e88,,3b07d630e49ef603,dec80382a2c621f7,,8beb2e368e8d3247,125,1127,,
+Email Unsubscribed,2026-10-20T03:48:08.457Z,a0c455f5eef95f6c,55de4670c45a2e88,,3b07d630e49ef603,dec80382a2c621f7,,8beb2e368e8d3247,125,1127,,@creator_1397 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-20T16:25:27.392Z,b47e48199c49c7dd,4e16dbc9cccc8c76,,2d6ebf961e953c4a,4b7cc67f5fa1a7be,,cfe485d0f1c5fe4d,125,1127,,Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-20T16:25:27.392Z,3552cc8c4075a85d,4e16dbc9cccc8c76,,2d6ebf961e953c4a,4b7cc67f5fa1a7be,,cfe485d0f1c5fe4d,125,1127,,
+Email Unsubscribed,2026-10-21T22:17:34.054Z,d3736ee7482cb684,33c66bc63825c3a1,,486f121c5b03b199,3fe93e69fc5cbf69,,436d1d7f6e6f612e,125,1129,,Re: Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-21T22:17:34.054Z,76caccb99c895368,33c66bc63825c3a1,,486f121c5b03b199,3fe93e69fc5cbf69,,436d1d7f6e6f612e,125,1129,,
+Email Unsubscribed,2026-10-22T02:03:20.999Z,4b04cddde20ca4b0,7ae8d4a7bff5fbfd,,892aa3e94de1ced1,fdf995cd1b15627c,,8652b69fcf16d4c0,125,1127,,
+Email Unsubscribed,2026-10-22T02:03:20.999Z,1b78c202f884fe88,7ae8d4a7bff5fbfd,,892aa3e94de1ced1,fdf995cd1b15627c,,8652b69fcf16d4c0,125,1127,,@creator_983 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-22T07:32:56.855Z,904e65453b49ec54,17e06fb48095b8b6,,7fcc235d1d7cca39,108b4d77e2b5ebb7,,4abeaa9bee7f5580,125,1129,,Re: @creator_384 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-22T07:32:56.855Z,6c1a0a0219d3d50b,17e06fb48095b8b6,,7fcc235d1d7cca39,108b4d77e2b5ebb7,,4abeaa9bee7f5580,125,1129,,
+Email Unsubscribed,2026-10-22T10:22:16.884Z,d7387b6837bf1c3e,352b0aa189c2c755,,b68a74e427b6f7bd,396b780e13555c5e,,bb10977e957a888a,125,1129,,
+Email Unsubscribed,2026-10-22T10:22:16.884Z,d1264feab583527d,352b0aa189c2c755,,b68a74e427b6f7bd,396b780e13555c5e,,bb10977e957a888a,125,1129,,Re: @creator_16 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-22T13:33:06.191Z,5cb1a943aee9da19,b6a7e611d3f8d52b,,45175b4c0c2d6348,58ed68d5cf7b0b34,,52cc5d6eb959456f,125,1129,,Re: @creator_397 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-22T13:33:06.191Z,730911bb8456a577,b6a7e611d3f8d52b,,45175b4c0c2d6348,58ed68d5cf7b0b34,,52cc5d6eb959456f,125,1129,,
+Email Unsubscribed,2026-10-22T17:50:03.787Z,ccacf6c4ed31d5ab,56178da54a654729,,ed055829ef2f7f8e,f0a4a3e9af90ff65,,2372e3f92b6bdf33,125,1129,,Re: @creator_402 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-22T17:50:03.787Z,c99336bd83272e23,56178da54a654729,,ed055829ef2f7f8e,f0a4a3e9af90ff65,,2372e3f92b6bdf33,125,1129,,
+Email Unsubscribed,2026-10-24T03:57:49.931Z,ec281c1e98969a76,90df45c66247d019,,17b013bf258d6392,f9be21f2ff7fcb8c,,c9af7eeba61325ff,125,1131,,Re: @creator_226 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-24T03:57:50.034Z,e4394f355599e240,90df45c66247d019,,17b013bf258d6392,f9be21f2ff7fcb8c,,c9af7eeba61325ff,125,1131,,
+Email Unsubscribed,2026-10-24T10:20:12.900Z,d8145a579107a463,a70d81ec5e847694,,d9296cbc1a8fd892,2a45f671fe0c4602,,2069add71bbeb331,125,1127,,
+Email Unsubscribed,2026-10-24T10:20:12.900Z,13b6ab8a81583b6b,a70d81ec5e847694,,d9296cbc1a8fd892,2a45f671fe0c4602,,2069add71bbeb331,125,1127,,@creator_2443 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-24T21:01:46.209Z,c36fede62b52b023,053b5defbea4b8d9,,4785eb9507aaa37d,07a09063ece1df4a,,580e32c7e3f7a0e3,125,1131,,
+Email Unsubscribed,2026-10-24T21:01:46.209Z,b5e4063e40b54a67,053b5defbea4b8d9,,4785eb9507aaa37d,07a09063ece1df4a,,580e32c7e3f7a0e3,125,1131,,Re: @creator_1012 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-25T16:56:25.222Z,ee83feef17b15fe6,7c7e0733b7584b58,,0cd6d20536ed0710,3816d629fd3f3e80,,48b16af034765ec2,125,1131,,Re: @creator_1060 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-25T16:56:25.222Z,b601d27f9908bed6,7c7e0733b7584b58,,0cd6d20536ed0710,3816d629fd3f3e80,,48b16af034765ec2,125,1131,,
+Email Unsubscribed,2026-10-26T10:37:30.939Z,cca4088a04edadab,dbc583cc9fc3b8be,,7237d1f32e71a7b6,174a78bb6e7d33ba,,00b332448d6a8c42,125,1127,,
+Email Unsubscribed,2026-10-26T10:37:30.939Z,0f94071ef17f0743,dbc583cc9fc3b8be,,7237d1f32e71a7b6,174a78bb6e7d33ba,,00b332448d6a8c42,125,1127,,@creator_1788 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-26T18:21:19.295Z,c2fe19a1a6048f1a,17401a46be5d2bbb,,93fd86abcfbef034,dac08b0380b33b1a,,a66de4ad7b87b180,125,1131,,Re: @creator_971 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-26T18:21:19.295Z,63d49a4fe8485eeb,17401a46be5d2bbb,,93fd86abcfbef034,dac08b0380b33b1a,,a66de4ad7b87b180,125,1131,,
+Email Unsubscribed,2026-10-26T21:28:12.882Z,93428e7d62efe296,b649ee2d9cd00a65,,c0c2b2e0a4647d38,8f33ca0f710bea93,,190c04ffd671eea0,125,1129,,
+Email Unsubscribed,2026-10-26T21:28:12.882Z,aeac502f92f074ac,b649ee2d9cd00a65,,c0c2b2e0a4647d38,8f33ca0f710bea93,,190c04ffd671eea0,125,1129,,Re: @creator_1616 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-27T16:36:09.077Z,9802b2bdcc6fb43e,ea8647e6e2e74d47,,4ff069b7a9b4f351,107127f2193b3fa1,,518ed098fa5af24e,125,1129,,
+Email Unsubscribed,2026-10-27T16:36:09.077Z,d9c7639a6bd3bec7,ea8647e6e2e74d47,,4ff069b7a9b4f351,107127f2193b3fa1,,518ed098fa5af24e,125,1129,,Re: @creator_2005 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-28T16:38:22.238Z,0e53278bd2bd27c1,dd5dc3876d9c288c,,6dac487817d55c95,734c35ebb25637d0,,18855bb96b175f5f,125,1127,,@creator_2857 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-28T16:38:22.238Z,bf454ccccf8cc4ee,dd5dc3876d9c288c,,6dac487817d55c95,734c35ebb25637d0,,18855bb96b175f5f,125,1127,,
+Email Unsubscribed,2026-10-28T17:22:47.415Z,46a61640ebf3f3b9,860d578caf1de86c,,b6a2fb9c8acfcd1f,d6e0ce000ac0b0fc,,e5db2db1ed8154b2,125,1127,,
+Email Unsubscribed,2026-10-28T17:22:47.415Z,909dfc543b2a320f,860d578caf1de86c,,b6a2fb9c8acfcd1f,d6e0ce000ac0b0fc,,e5db2db1ed8154b2,125,1127,,@creator_2807 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-28T19:59:49.459Z,2f8bdad964f08b2d,d309f55e31153c7a,cd685e1c120c9c97,cd685e1c120c9c97,759ad5ad78cd248e,,41eb433c133e28cc,125,1127,,@creator_3945 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-28T19:59:49.459Z,5d45daa77b952bca,d309f55e31153c7a,cd685e1c120c9c97,cd685e1c120c9c97,759ad5ad78cd248e,,41eb433c133e28cc,125,1127,,
+Email Unsubscribed,2026-10-28T20:43:58.732Z,a838d6afdca74d71,4553b9d1a336f25d,,32bc567f203e6a56,96d0b697d242b6b7,,6d34a8b690e87fb6,125,1131,,
+Email Unsubscribed,2026-10-28T20:43:58.732Z,d61e524dff3f7b6a,4553b9d1a336f25d,,32bc567f203e6a56,96d0b697d242b6b7,,6d34a8b690e87fb6,125,1131,,Re: @creator_2431 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-28T22:26:42.400Z,a628626ebb2ea563,a4635d927afa60c5,,6ec9d6e213a5869c,1645b185fcc8d726,,c6fe5e73a9d7e93d,125,1131,,Re: @creator_1418 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-28T22:26:42.400Z,15b29cdf257d0ed4,a4635d927afa60c5,,6ec9d6e213a5869c,1645b185fcc8d726,,c6fe5e73a9d7e93d,125,1131,,
+Email Unsubscribed,2026-10-28T22:26:59.605Z,492f0a6e139c915e,58e582235b867305,,6ec9d6e213a5869c,1645b185fcc8d726,,c6fe5e73a9d7e93d,125,1129,,Re: @creator_1418 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-29T00:18:56.338Z,52e2e8ed2db155a9,110a21d3e16a1006,308efb4b42dc31bc,308efb4b42dc31bc,f7d25a2cc675a601,,5b02ab4d6901d7da,125,1127,,
+Email Unsubscribed,2026-10-29T00:18:56.338Z,86a98565a4b8c5c0,110a21d3e16a1006,308efb4b42dc31bc,308efb4b42dc31bc,f7d25a2cc675a601,,5b02ab4d6901d7da,125,1127,,@creator_4543 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-29T01:03:12.433Z,dddf6e8d6378fd00,e37bae7cea996fb5,,e4c8629cea2802c9,fce640293b3ceb77,,b3d28058bf7cde03,125,1127,,@creator_5461 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-29T01:03:12.433Z,276dab7441f9d1b5,e37bae7cea996fb5,,e4c8629cea2802c9,fce640293b3ceb77,,b3d28058bf7cde03,125,1127,,
+Email Unsubscribed,2026-10-29T02:02:07.175Z,e08ce744a444e5ca,f66446efe16650d8,,47d006425c5bd6d3,9890d6a4688d78dd,,e88f9895c7f6e830,125,1127,,
+Email Unsubscribed,2026-10-29T02:02:07.175Z,9f6262b127f9c7f5,f66446efe16650d8,,47d006425c5bd6d3,9890d6a4688d78dd,,e88f9895c7f6e830,125,1127,,@creator_5070 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-29T09:49:31.340Z,d1d7016df10dd941,719c3df3b4208a8f,,00ce21b1db25229b,84c9df268600b554,,bae35389d79ee190,125,1127,,
+Email Unsubscribed,2026-10-29T09:49:31.340Z,287238ba86da20a7,719c3df3b4208a8f,,00ce21b1db25229b,84c9df268600b554,,bae35389d79ee190,125,1127,,@creator_6817 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-29T12:17:43.932Z,665593e86e7ea59d,41b1b8d486498b9f,,5c2a4cc3fc424bea,d3ca66f758a17537,,c6db6002ad3cde04,125,1127,,
+Email Unsubscribed,2026-10-29T12:17:43.932Z,acc14a828ae90924,41b1b8d486498b9f,,5c2a4cc3fc424bea,d3ca66f758a17537,,c6db6002ad3cde04,125,1127,,@creator_7209 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-29T12:20:28.329Z,9e928dc71710c7a6,bedd2f94ef09b43b,,3ed66b4ec68a0812,4998eddc0b58952e,,c7d85ea2443b9a78,125,1127,,
+Email Unsubscribed,2026-10-29T12:20:28.329Z,f6a239c3f477a2dc,bedd2f94ef09b43b,,3ed66b4ec68a0812,4998eddc0b58952e,,c7d85ea2443b9a78,125,1127,,@creator_8800 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-29T13:08:08.824Z,5d9d29d6fc64bd28,45189fd574955c72,,2c34f966b22c6136,79a937ee54a6fca8,,ba5a6c4d609c26de,125,1127,,
+Email Unsubscribed,2026-10-29T13:08:08.824Z,579b71c17bb44e59,45189fd574955c72,,2c34f966b22c6136,79a937ee54a6fca8,,ba5a6c4d609c26de,125,1127,,@creator_9058 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-29T14:00:06.640Z,1e3e6d34e29e85a9,12d2de594b4fef23,,4dca3b1e28a879ca,10098eeeeb394d37,,7e674f9dc0f2f6ea,125,1127,,@creator_9155 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-29T14:00:06.640Z,3b00e9fbcab04574,12d2de594b4fef23,,4dca3b1e28a879ca,10098eeeeb394d37,,7e674f9dc0f2f6ea,125,1127,,
+Email Unsubscribed,2026-10-29T14:12:21.804Z,8a1b091206cb4cb3,8d931b55d7225d56,,7d3aeca352571e64,7eff0f2cb87e1b04,,3eff68924ae80831,125,1127,,
+Email Unsubscribed,2026-10-29T14:12:21.804Z,c25fa2c43969f1a7,8d931b55d7225d56,,7d3aeca352571e64,7eff0f2cb87e1b04,,3eff68924ae80831,125,1127,,@creator_8423 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-29T14:30:27.730Z,8f0bce89cde070c7,6c3b59d74585eb60,,2be4bb6c8b30cce6,9e672f379553e76e,,be3877cb44cf9b8d,125,1127,,@creator_9192 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-29T14:30:27.730Z,4d5b3e811044f1ed,6c3b59d74585eb60,,2be4bb6c8b30cce6,9e672f379553e76e,,be3877cb44cf9b8d,125,1127,,
+Email Unsubscribed,2026-10-29T14:56:12.543Z,7d33cedcf27e399f,41ebc5da5ebb05c6,,b6f4282b6a9b4739,29e29f1a842c70ba,,e4f544d0f1b31556,125,1127,,@creator_9526 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-29T14:56:12.543Z,0df6a4abf8418c1e,41ebc5da5ebb05c6,,b6f4282b6a9b4739,29e29f1a842c70ba,,e4f544d0f1b31556,125,1127,,
+Email Unsubscribed,2026-10-29T15:25:47.608Z,fe3df53113d39312,ac5ca57a5111d9d8,,6eff1c69e32d03bd,9eadd9527c460dd3,,4240f4f4d9e84229,125,1127,,@creator_9132 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-29T15:25:47.747Z,d278d49a8806e5df,ac5ca57a5111d9d8,,6eff1c69e32d03bd,9eadd9527c460dd3,,4240f4f4d9e84229,125,1127,,
+Email Unsubscribed,2026-10-29T15:31:13.632Z,922fd519f15be865,bccea0c66461c4da,cba17793e8fbad29,cba17793e8fbad29,5dc0675c63d33159,,412e21dd4c33ffa7,125,1119,,
+Email Unsubscribed,2026-10-29T15:31:13.632Z,6dfce2dcda8997b9,bccea0c66461c4da,cba17793e8fbad29,cba17793e8fbad29,5dc0675c63d33159,,412e21dd4c33ffa7,125,1119,,@creator_4496 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-29T16:11:36.029Z,9fd853912b591cb2,4f6be769a80b7c35,,dcdc4f800d3071ef,29d22c96de336c6f,,894476a31c6c84b9,125,1127,,@creator_8051 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-29T16:11:36.029Z,f946b187d9269cbc,4f6be769a80b7c35,,dcdc4f800d3071ef,29d22c96de336c6f,,894476a31c6c84b9,125,1127,,
+Email Unsubscribed,2026-10-29T18:33:09.699Z,1a69dbd4b7420d6d,8ff314adad443acc,,cca5822c50b3402d,8ff42567e6d9089e,,7e9077d03170ff28,125,1127,,
+Email Unsubscribed,2026-10-29T18:33:09.699Z,90964cb9b1d1fde7,8ff314adad443acc,,cca5822c50b3402d,8ff42567e6d9089e,,7e9077d03170ff28,125,1127,,@creator_9354 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-29T23:14:20.028Z,58d50968c50c4821,bdd33e77266a7687,,b5f070cbd67ae6e3,82497c917987df57,,876aef8abfe729d3,125,1127,,@creator_7152 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-29T23:14:20.028Z,b004aca29c720a34,bdd33e77266a7687,,b5f070cbd67ae6e3,82497c917987df57,,876aef8abfe729d3,125,1127,,
+Email Unsubscribed,2026-10-30T04:23:48.342Z,d8f6ca95dba41edf,594c12d903c66cee,,e87509a10909e92c,1a7bdb31d13d5898,,e4323d2bb503a3b7,125,1131,,
+Email Unsubscribed,2026-10-30T04:23:48.342Z,813c204abda980da,594c12d903c66cee,,e87509a10909e92c,1a7bdb31d13d5898,,e4323d2bb503a3b7,125,1131,,Re: @creator_2437 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-30T14:20:44.559Z,736da9b29821d573,1bccd90a7b134d16,,ba3df35f50fd1b38,6927fba00b919cbb,,c886b93ad1927e66,125,1127,,
+Email Unsubscribed,2026-10-30T14:20:44.559Z,3031aad6b98fc3aa,1bccd90a7b134d16,,ba3df35f50fd1b38,6927fba00b919cbb,,c886b93ad1927e66,125,1127,,@creator_6935 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-30T16:11:14.685Z,6d3d6b9e55fd885b,9345f496b39c502a,e78a8f0f088c8384,e78a8f0f088c8384,a8e0307b6fbfe047,,60aa6132f8f5f818,125,1127,,@creator_6146 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-30T16:11:14.685Z,202680f99d15587c,9345f496b39c502a,e78a8f0f088c8384,e78a8f0f088c8384,a8e0307b6fbfe047,,60aa6132f8f5f818,125,1127,,
+Email Unsubscribed,2026-10-30T19:51:31.241Z,433a6a410e7c3178,e4c6043c091fd7fc,,d530150ea07c2db0,54fcd2407f574733,,960c6a3c3998a0ff,125,1129,,Re: @creator_2751 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-30T19:51:31.241Z,248b6167d806c008,e4c6043c091fd7fc,,d530150ea07c2db0,54fcd2407f574733,,960c6a3c3998a0ff,125,1129,,
+Email Unsubscribed,2026-10-30T20:14:54.058Z,c61321a6fb9bee65,b8dc259982f25dbd,,6ffe4620f7dcd208,ea06db9b74d97d6f,,7673b59f3651af98,125,1127,,
+Email Unsubscribed,2026-10-30T20:14:54.058Z,2b3fdd81bafd9e8a,b8dc259982f25dbd,,6ffe4620f7dcd208,ea06db9b74d97d6f,,7673b59f3651af98,125,1127,,@creator_9425 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-30T20:43:55.199Z,bb74f3ad61d199fa,a929d1ed6e6db7e7,,67d100c16f6c9672,36af65580a995a01,,2cd4f40a9aa5b6b7,125,1127,,
+Email Unsubscribed,2026-10-30T20:43:55.199Z,ef793fd498945d8b,a929d1ed6e6db7e7,,67d100c16f6c9672,36af65580a995a01,,2cd4f40a9aa5b6b7,125,1127,,@creator_8191 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-30T21:00:15.605Z,0fae1143dd8383bb,c48062be200cdce3,1cc8750e592db17a,1cc8750e592db17a,e6ddb8e3d669ceeb,,002c9ba49d96122a,125,1123,,Re: @creator_2469 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-30T21:00:15.605Z,19f1f0c3e3f7865f,c48062be200cdce3,1cc8750e592db17a,1cc8750e592db17a,e6ddb8e3d669ceeb,,002c9ba49d96122a,125,1123,,
+Email Unsubscribed,2026-10-30T22:52:11.904Z,aadc0d6963ef7be7,e256e92f4457ca08,,c21b93cfa0893d8b,574d20e7f080a549,,5443aadb8bc364de,125,1129,,Re: @creator_3678 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-30T22:52:11.904Z,6b3a9f24bdfcc1e5,e256e92f4457ca08,,c21b93cfa0893d8b,574d20e7f080a549,,5443aadb8bc364de,125,1129,,
+Email Unsubscribed,2026-10-31T01:56:11.798Z,8fa0da336e1ad8ae,9f4cb40f8c00645a,,dfca025c97ea457e,e06b23c7d936c492,,56d3a01c7da08daa,125,1129,,
+Email Unsubscribed,2026-10-31T01:56:11.798Z,f34ec70ffecad340,9f4cb40f8c00645a,,dfca025c97ea457e,e06b23c7d936c492,,56d3a01c7da08daa,125,1129,,Re: @creator_4973 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-31T03:35:49.796Z,8e60befebc162b35,ec475257db42b784,,fb75f4ea22d0d151,8a1347ad950c0ef7,,a5c30f71ab4ce164,125,1129,,
+Email Unsubscribed,2026-10-31T03:35:49.796Z,78216defe6ad7321,ec475257db42b784,,fb75f4ea22d0d151,8a1347ad950c0ef7,,a5c30f71ab4ce164,125,1129,,Re: @creator_4245 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-31T05:13:49.799Z,54e29bf1e0d59057,d5777f7ddf9a33b5,63a353ee06f05ba7,63a353ee06f05ba7,a4cb0ca3ff40ddf5,,ce2ecfd53e72a411,125,1129,,Re: @creator_4522 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-31T05:13:49.799Z,0c800a49c0bf37fa,d5777f7ddf9a33b5,63a353ee06f05ba7,63a353ee06f05ba7,a4cb0ca3ff40ddf5,,ce2ecfd53e72a411,125,1129,,
+Email Unsubscribed,2026-10-31T06:34:06.994Z,af3cc2c532651b6b,bd760debeb9ff2c7,4d61aee00e4a17b1,4d61aee00e4a17b1,da06178c7dad0479,,afdfb4a6e4e05b5f,125,1127,,
+Email Unsubscribed,2026-10-31T06:34:06.994Z,00f111797ca033b8,bd760debeb9ff2c7,4d61aee00e4a17b1,4d61aee00e4a17b1,da06178c7dad0479,,afdfb4a6e4e05b5f,125,1127,,@creator_5433 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-31T07:09:23.973Z,4ab013c810f7e8cc,89ff0edbb302948b,,6cf8c8a2eac52723,65aa0ef0478cda2c,,2d27a173a46f9330,125,1127,,@creator_7674 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-31T07:09:23.973Z,f8bedc1fd4f1bf56,89ff0edbb302948b,,6cf8c8a2eac52723,65aa0ef0478cda2c,,2d27a173a46f9330,125,1127,,
+Email Unsubscribed,2026-10-31T11:30:30.877Z,579783cf53fed37b,03ecd3a55c745786,9b04639c78a18fe8,9b04639c78a18fe8,dc4241c622c2858b,,c7b5472f3fc84270,125,1129,,
+Email Unsubscribed,2026-10-31T11:30:30.877Z,c6f072cf5da7ed4c,03ecd3a55c745786,9b04639c78a18fe8,9b04639c78a18fe8,dc4241c622c2858b,,c7b5472f3fc84270,125,1129,,Re: @creator_4539 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-31T18:51:52.945Z,eacaf9bef375d592,8f2bd2a64f04dc69,,842c040f9f852cf8,d65acde69d22d91d,,aabdccaf29d94989,125,1129,,
+Email Unsubscribed,2026-10-31T18:51:52.945Z,9f3ca1442c64799e,8f2bd2a64f04dc69,,842c040f9f852cf8,d65acde69d22d91d,,aabdccaf29d94989,125,1129,,Re: @creator_8790 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-10-31T19:25:44.994Z,8f6925c3b11514a8,e2fa12439e768d93,,7eecae09296ec4dd,5e6be6fe56db7e92,,193de5c7800ce1c1,125,1129,,
+Email Unsubscribed,2026-10-31T19:25:44.994Z,9bbfe958bc275873,e2fa12439e768d93,,7eecae09296ec4dd,5e6be6fe56db7e92,,193de5c7800ce1c1,125,1129,,Re: @creator_5981 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-01T10:10:33.903Z,cdaf32af1c844002,dcc6fc3022c995ff,bc71181b36cec1df,bc71181b36cec1df,1ab70a07c0dbc802,,29c41b7e7c6bb25b,125,1129,,
+Email Unsubscribed,2026-11-01T10:10:33.903Z,1a4c9e0ee64f3264,dcc6fc3022c995ff,bc71181b36cec1df,bc71181b36cec1df,1ab70a07c0dbc802,,29c41b7e7c6bb25b,125,1129,,Re: @creator_6158 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-01T13:26:47.097Z,e77146f1e75c123f,476010cc83725a81,,d43a6fce53c15274,dbd62aaf14553f2b,,44578aa291ef9870,125,1129,,Re: @creator_8419 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-01T13:26:47.097Z,472713b6e503d195,476010cc83725a81,,d43a6fce53c15274,dbd62aaf14553f2b,,44578aa291ef9870,125,1129,,
+Email Unsubscribed,2026-11-01T18:10:28.885Z,e8778cd95e31ce3b,fb58169ef7aeb9d2,,4f9bd9d758cacec4,e4e20d3bae474137,,05f014a5fdfc0ddb,125,1127,,Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-01T18:10:28.885Z,0266b1d5ca41abe7,fb58169ef7aeb9d2,,4f9bd9d758cacec4,e4e20d3bae474137,,05f014a5fdfc0ddb,125,1127,,
+Email Unsubscribed,2026-11-02T02:35:37.231Z,b2e2dd956a7e7b03,e01e5c4b145c35b0,a2ee0c5a334e40f3,a2ee0c5a334e40f3,fda56a237894c4f1,,fb838c98ed907ee3,125,1131,,Re: @creator_4419 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-02T02:35:37.231Z,9ccf46ee19adc673,e01e5c4b145c35b0,a2ee0c5a334e40f3,a2ee0c5a334e40f3,fda56a237894c4f1,,fb838c98ed907ee3,125,1131,,
+Email Unsubscribed,2026-11-02T03:26:20.861Z,b6bec5ee8e72ff7b,a62fc4273ba4fcd9,,dcbf4b7dd1fda6dc,702e07710dc833e3,,8b29f3b6c694a415,125,1131,,
+Email Unsubscribed,2026-11-02T03:26:20.861Z,c7e2e97f6a1cda87,a62fc4273ba4fcd9,,dcbf4b7dd1fda6dc,702e07710dc833e3,,8b29f3b6c694a415,125,1131,,Re: @creator_4313 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-02T06:03:28.655Z,9fdc61baded3fb5f,89c5a1daca89b866,7ca8e73172da0000,7ca8e73172da0000,49245d469808b4e6,,1e13fd5c81cd14bd,125,1131,,Re: @creator_5438 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-02T06:03:28.655Z,665574f5d9187f73,89c5a1daca89b866,7ca8e73172da0000,7ca8e73172da0000,49245d469808b4e6,,1e13fd5c81cd14bd,125,1131,,
+Email Unsubscribed,2026-11-02T09:42:52.507Z,fcae40ed9c415ef1,94c82f448e4766c5,,f8b57932d11df29e,e26f12d46ab1613d,,d305bd3c65475fd8,125,1127,,
+Email Unsubscribed,2026-11-02T09:42:52.507Z,adb054a1e1f887b3,94c82f448e4766c5,,f8b57932d11df29e,e26f12d46ab1613d,,d305bd3c65475fd8,125,1127,,@creator_7217 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-02T09:43:25.585Z,4cdc5e6d7811a277,02ee209cb632121d,,80cdbff5b6da9b20,a0a07fcc54b1d5d9,,4424bfddf9b48557,125,1131,,Re: @creator_4379 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-02T09:43:25.585Z,37e650d9563eff0b,02ee209cb632121d,,80cdbff5b6da9b20,a0a07fcc54b1d5d9,,4424bfddf9b48557,125,1131,,
+Email Unsubscribed,2026-11-02T13:24:12.070Z,5fc0cdd9c24ab281,9aa61c31eac26264,,f65dce193804aa3c,bd9d544362ed1dd2,,caedad64042e32ae,125,1131,,Re: @creator_3340 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-02T13:24:12.070Z,08ea140f0eb696fe,9aa61c31eac26264,,f65dce193804aa3c,bd9d544362ed1dd2,,caedad64042e32ae,125,1131,,
+Email Unsubscribed,2026-11-02T13:28:25.788Z,970af2064da0e790,de97aecddd7db1ee,,b9e515d8ebbd5d42,c2b5b4f8acc8182c,,df863f53baae3e1a,125,1131,,Re: @creator_7403 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-02T13:28:25.788Z,a228d174d4d8fee4,de97aecddd7db1ee,,b9e515d8ebbd5d42,c2b5b4f8acc8182c,,df863f53baae3e1a,125,1131,,
+Email Unsubscribed,2026-11-02T13:35:13.729Z,7c1ce79002bca223,e5fb9f320bb6a3ea,,fe446f7d24a31422,a052cac20bbf2565,,457e1bdaaca65a20,125,1131,,Re: @creator_6006 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-02T13:35:13.729Z,3fa68f441317d785,e5fb9f320bb6a3ea,,fe446f7d24a31422,a052cac20bbf2565,,457e1bdaaca65a20,125,1131,,
+Email Unsubscribed,2026-11-02T15:20:39.699Z,36908a004ccf6f48,8a48805ad7c3b196,68fe70077be9529d,68fe70077be9529d,58f3cfa1e2ed6159,,d8f03a13ba4a599d,125,1131,,Re: @creator_7316 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-02T15:20:39.699Z,e4656fa664bc224f,8a48805ad7c3b196,68fe70077be9529d,68fe70077be9529d,58f3cfa1e2ed6159,,d8f03a13ba4a599d,125,1131,,
+Email Unsubscribed,2026-11-02T16:21:24.932Z,6ab32ddffbbf83f3,b80b773e726c050d,527318e002f11d33,527318e002f11d33,600625dc9400c6e9,,6ff264a64d5ee336,125,1131,,
+Email Unsubscribed,2026-11-02T16:21:24.932Z,c4d78e66881bff94,b80b773e726c050d,527318e002f11d33,527318e002f11d33,600625dc9400c6e9,,6ff264a64d5ee336,125,1131,,Re: @creator_6227 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-02T19:35:58.855Z,123beaf0c95f4388,3cfb62859a18c011,,ecbcfcbac7f500b7,c8cb18b3f1ada762,,ea2709ba8ac8e7dd,125,1127,,@creator_1657 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-02T19:35:58.855Z,660034d3df4b267d,3cfb62859a18c011,,ecbcfcbac7f500b7,c8cb18b3f1ada762,,ea2709ba8ac8e7dd,125,1127,,
+Email Unsubscribed,2026-11-03T00:22:50.414Z,8e2f35b17a30a775,10691de172c57c00,,e094f453380e287b,1c19660b7a5dca68,,46668f5c1ca57d1c,125,1127,,
+Email Unsubscribed,2026-11-03T00:22:50.414Z,f2c5e98bdf9fa165,10691de172c57c00,,e094f453380e287b,1c19660b7a5dca68,,46668f5c1ca57d1c,125,1127,,@creator_4795 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-04T16:53:12.706Z,0621a3648aed5613,05542c7bff649bd8,db026f283045da13,db026f283045da13,6f94d9a4ff537028,,d15b8fa289a2a6b1,125,1131,,Re: @creator_2478 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-04T16:53:12.706Z,a45ece57701a476d,05542c7bff649bd8,db026f283045da13,db026f283045da13,6f94d9a4ff537028,,d15b8fa289a2a6b1,125,1131,,
+Email Unsubscribed,2026-11-04T18:55:14.636Z,e3c313b54d43a421,c9f719337fe959f4,,dcc9a9257bd9c9d6,191094b9dbf0af88,,24fb89e3ccbca2ce,125,1131,,
+Email Unsubscribed,2026-11-04T18:55:14.636Z,5fa93c1e1fa02bf9,c9f719337fe959f4,,dcc9a9257bd9c9d6,191094b9dbf0af88,,24fb89e3ccbca2ce,125,1131,,Re: @creator_3695 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-05T14:26:52.868Z,d1e41924ed2fed16,da85ce14c8913dc7,,4a1c58fca91634cb,1dd458be4a4c4c65,,974df1761efe6fb6,125,1127,,
+Email Unsubscribed,2026-11-05T14:26:52.868Z,8597eb277eff45af,da85ce14c8913dc7,,4a1c58fca91634cb,1dd458be4a4c4c65,,974df1761efe6fb6,125,1127,,@creator_7003 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-07T02:51:32.488Z,9b62898b099536c1,68fbdb1ab106ddda,,c4666e67ab4d580c,a5f58ea3e61cafca,,3a4ad7be90f62938,125,1131,,
+Email Unsubscribed,2026-11-07T02:51:32.488Z,b3c5de206c6f395f,68fbdb1ab106ddda,,c4666e67ab4d580c,a5f58ea3e61cafca,,3a4ad7be90f62938,125,1131,,Re: @creator_7027 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-07T12:33:55.776Z,d9944ad6d410eb44,59cf74d31e5fb04a,73a2a81ff7cb5a85,73a2a81ff7cb5a85,59b12169bcca0f97,,eee3ce73ac6246c7,125,1127,,@creator_6367 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-07T12:33:55.776Z,ad6925ed2cf3417a,59cf74d31e5fb04a,73a2a81ff7cb5a85,73a2a81ff7cb5a85,59b12169bcca0f97,,eee3ce73ac6246c7,125,1127,,
+Email Unsubscribed,2026-11-07T21:26:29.132Z,8256a9191e26662a,ca4b0e2c162a0b7d,c9f0a1ca0fe40dda,c9f0a1ca0fe40dda,00cb5a0ec3db8747,,5c1c28a2c5c69601,125,1127,,
+Email Unsubscribed,2026-11-07T21:26:29.132Z,99cbc8c79dfd9561,ca4b0e2c162a0b7d,c9f0a1ca0fe40dda,c9f0a1ca0fe40dda,00cb5a0ec3db8747,,5c1c28a2c5c69601,125,1127,,@creator_6232 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-09T00:42:49.607Z,a05bed514061ae38,61c40aac71c29f89,f8bbc8c88d6c3453,f8bbc8c88d6c3453,ec1476c8aa8edd1b,,e33ffedc547fd0d8,125,1127,,@creator_4617 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-09T00:42:49.607Z,4b31738d69eab850,61c40aac71c29f89,f8bbc8c88d6c3453,f8bbc8c88d6c3453,ec1476c8aa8edd1b,,e33ffedc547fd0d8,125,1127,,
+Email Unsubscribed,2026-11-10T13:54:30.226Z,f5b36cf22a37b233,381374a66201a41e,,d8b750493c9228c6,e5008e7a26ec84b1,,f48094cb9c9215a0,125,1127,,@creator_7157 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-12T16:30:55.089Z,e0e23b9ef065557b,5e31b2e250ac3139,,1ec163e4f8023f91,2a95ddeeb70fa846,,20a887dab38b0f9a,125,1131,,Re: @creator_7999 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-12T16:30:55.089Z,489f7bfa149419e5,5e31b2e250ac3139,,1ec163e4f8023f91,2a95ddeeb70fa846,,20a887dab38b0f9a,125,1131,,
+Email Unsubscribed,2026-11-14T14:53:56.231Z,5ab334db9a1a70d0,20c9dc0c374d5c44,,1932dc5d8535b3eb,b24e63fdac71c18a,,d7c5a858e677b514,125,1127,,@creator_8059 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-14T14:53:56.231Z,467ee17c595808aa,20c9dc0c374d5c44,,1932dc5d8535b3eb,b24e63fdac71c18a,,d7c5a858e677b514,125,1127,,
+Email Unsubscribed,2026-11-15T21:08:09.468Z,d373ce10ccdea3ea,a397eb12d5e4eafd,,aa03e786cee3546b,0ef58729dced8d01,,05be9ba1628dfa77,125,1127,,@creator_7788 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-15T21:08:09.468Z,8b8f0f2f1f78f39f,a397eb12d5e4eafd,,aa03e786cee3546b,0ef58729dced8d01,,05be9ba1628dfa77,125,1127,,
+Email Unsubscribed,2026-11-16T18:45:59.042Z,d2a370d17a6b92ab,b1f99c446fc11962,af2f66af0277be9f,af2f66af0277be9f,aa5fe2025ef6ef0c,,7a4cbd33873fac8a,125,1127,,@creator_4697 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-16T18:45:59.042Z,c3adeae3abc9e22d,b1f99c446fc11962,af2f66af0277be9f,af2f66af0277be9f,aa5fe2025ef6ef0c,,7a4cbd33873fac8a,125,1127,,
+Email Unsubscribed,2026-11-17T22:01:56.494Z,e54a9ac849d50071,3c3eda954df2a99f,,cebaea46adc9d02e,291117c7f27aa829,,88eff4c89fd34029,125,1127,,@creator_2287 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-17T22:12:04.526Z,92a70c5f777a4494,66586e096f9d5866,a0f4127eee31f39a,a0f4127eee31f39a,d2c2aedee3a6c2c0,,b313b75b88e2647e,125,1127,,@creator_6149 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-18T03:22:22.501Z,9d61c36fa38d15fc,8d6b8cab01d650ae,,3f06cd2c0c4e83ff,90b5f7459a563fdc,,08ad35e96c8e9762,125,1127,,@creator_3116 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-19T03:51:09.431Z,0efbf6affbdf3bca,a9992ceb0291b3d1,,819d8c3641c8cd51,7f9f8fe307eded8e,,dde3087c320faed0,125,1129,,Re: @creator_2652 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-19T12:21:56.565Z,c7d783e99f134990,ac92aeb32ba1b8b1,,938dd1169b868830,6e2f9a83d8fc3a2b,,a872184dc7ff24bf,125,1127,,@creator_5141 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-20T01:21:33.984Z,c1b535c612f3840f,9839cdf9f345bac5,,7faeffa2161a6870,228dcbbb12585a9b,,9ad251a055f05f6e,125,1127,,@creator_155 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-20T11:02:40.163Z,d4f6c5eb2a613c01,caba0de79efea82d,,2b29c1de2b6e34c1,f5037e752aebf5c7,,e983436b40b39c03,125,1127,,@creator_2638 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-21T21:39:10.585Z,9ad2bfb388935aaa,ea3980fe946d6a58,,bcccf8095b77ba68,3059dacaf80ecc5a,,881dcb7edd556cdf,125,1127,,@creator_2237 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-23T22:07:22.034Z,0bfd209d1bf99ce5,f227b963b0a46316,,5289c232c8ea5329,058c3956b9f2af0d,,cb411018c11ec939,125,1131,,Re: @creator_8376 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-27T01:45:20.225Z,741faca9f9521f6f,1da9f6554b49114c,40abb6e7299faf0f,40abb6e7299faf0f,ab7d79e6cc27851d,,5b00175eab04a37d,125,1127,,@creator_4574 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-27T04:49:03.334Z,1caac55197cbd557,028e2cda4f031e40,e27afddf03100b58,e27afddf03100b58,494e3565b1cb865f,,80b88f5f1b5964a7,125,1127,,@creator_6133 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-28T04:21:25.285Z,4d476f255f806ef4,ca7a6b50f3df7a90,fbf71b3c12b2dd79,fbf71b3c12b2dd79,08e0731e2b544558,,b0e92b924bde3613,125,1127,,@creator_5449 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-28T14:03:20.329Z,1d732c60ba792f69,0ca26432df6c3020,e6f7c43813a2d664,e6f7c43813a2d664,253afca4302ab576,,123adbb86d8574a8,125,1119,,@creator_6237 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-11-29T19:14:21.210Z,20e717fa5c21c089,d9a7287ee9f16453,,b0934e9763c79e10,b336f12128f713af,,065d3617c9593f89,125,1127,,@creator_593 x Checkmate | Creator Partnership Opportunity
+Email Unsubscribed,2026-12-01T01:05:20.317Z,dbd55b61f843c044,6a146d7c30faecb0,,93de4f2eafc00139,15b643db3992bf2a,,c4f6dee441d2776b,125,1131,,Re: @creator_927 x Checkmate | Creator Partnership Opportunity

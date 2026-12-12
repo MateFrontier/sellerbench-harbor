@@ -1,0 +1,59 @@
+type,timestamp,recipient_key,shd_id,email_type,template,activity,initial_merchant_name
+cm_unsubscribe,2026-09-24T20:47:01.000Z,18030ef6d16ff781,b32b77ca3d106a0b,nudge,nudge,one_view_browse_abandon,
+cm_unsubscribe,2026-09-27T12:19:37.000Z,21325a965bbc7a13,97dde9b87f7facdb,discount,default,one_view_browse_abandon,
+cm_unsubscribe,2026-09-28T04:22:49.000Z,13239b683c4b66a0,2bd3b5176fa4bc60,discount,default,one_view_browse_abandon,
+cm_unsubscribe,2026-09-28T12:13:14.000Z,79dd4d6bfa7f056b,4d7f448b76b2eee1,nudge,nudge,one_view_browse_abandon,
+cm_unsubscribe,2026-09-29T00:33:45.000Z,24c47b0c793891b2,886ad1c5d04e601c,conquest-discount,default,one_view_browse_abandon,Brand K
+cm_unsubscribe,2026-09-29T01:06:46.000Z,54d8ee9bd304717b,ec12d01ab07689b3,nudge,nudge,one_view_browse_abandon,
+cm_unsubscribe,2026-09-29T01:06:46.000Z,54d8ee9bd304717b,ec12d01ab07689b3,nudge,nudge,one_view_browse_abandon,
+cm_unsubscribe,2026-09-30T04:34:55.000Z,668acaaa96a6576d,fdcaa45bd8bbc508,conquest-discount,default,one_view_browse_abandon,Brand EH
+cm_unsubscribe,2026-10-01T00:23:35.000Z,a1a97101cc1064be,aa3a8313c339519b,conquest-nudge_3d,nudge,one_view_browse_abandon,Brand AY
+cm_unsubscribe,2026-10-02T19:29:56.000Z,ef328b65e06c8f92,1abcfba538e0c11a,conquest-nudge_3d,nudge,one_view_browse_abandon,Brand EF
+cm_unsubscribe,2026-10-03T14:50:09.000Z,4c2f474434ea7275,274260b25f03fbbf,discount,network-offer-reskin,one_view_browse_abandon,
+cm_unsubscribe,2026-10-04T03:15:36.000Z,a1bed8278c11f03f,ddd79c0d0b124e2b,discount,default,one_view_browse_abandon,
+cm_unsubscribe,2026-10-04T03:15:39.000Z,a1bed8278c11f03f,ddd79c0d0b124e2b,discount,default,one_view_browse_abandon,
+cm_unsubscribe,2026-10-05T17:11:57.000Z,38b92292baaee7bb,5340d4fcecf06f91,discount,default,one_view_browse_abandon,
+cm_unsubscribe,2026-10-05T17:13:50.000Z,38b92292baaee7bb,5340d4fcecf06f91,discount,default,one_view_browse_abandon,
+cm_unsubscribe,2026-10-06T10:37:44.000Z,cc05c852f52f9022,35f100b204948b20,discount,default,one_view_browse_abandon,
+cm_unsubscribe,2026-10-06T12:14:46.000Z,b814ebdbc14b3f87,92a8f845b69a0721,discount,default,one_view_browse_abandon,
+cm_unsubscribe,2026-10-07T03:41:16.000Z,eb2e7e362f83a583,b4f166cebe3bc87c,discount,default,one_view_browse_abandon,
+cm_unsubscribe,2026-10-09T03:17:11.000Z,28e1065a19b10daf,3fa704b14fded337,discount,default,one_view_browse_abandon,
+cm_unsubscribe,2026-10-09T13:49:45.000Z,c879ea5b237e1c55,5ed892f1aa2f605b,discount,default,one_view_browse_abandon,
+cm_unsubscribe,2026-10-11T16:06:38.000Z,3532b5b7fd2f8e4e,d1239d0ec1c86cc4,conquest-nudge_3d,nudge,one_view_browse_abandon,Brand AU
+cm_unsubscribe,2026-10-11T16:09:01.000Z,3532b5b7fd2f8e4e,d1239d0ec1c86cc4,conquest-nudge_3d,nudge,one_view_browse_abandon,Brand AU
+cm_unsubscribe,2026-10-12T20:27:45.000Z,9286fd69822f7f56,8c4d048a4fd62422,discount,default,one_view_browse_abandon,
+cm_unsubscribe,2026-10-13T03:34:20.000Z,5d1102eaf098a7fe,2e4951a9e43dcb39,discount,default,one_view_browse_abandon,
+cm_unsubscribe,2026-10-14T14:24:52.000Z,4fe2bf57bf503cde,f48fdfda7ea857b1,conquest-nudge_3d,nudge,one_view_browse_abandon,Brand DX
+cm_unsubscribe,2026-10-14T18:53:27.000Z,60484da94b291e50,c5cd59cc47b27623,discount,default,one_view_browse_abandon,
+cm_unsubscribe,2026-10-15T14:20:24.000Z,4ff35904edc84157,3f0ca3b4ccfa0fe3,conquest-discount,default,one_view_browse_abandon,Brand BC
+cm_unsubscribe,2026-10-17T16:24:59.000Z,eb801f3d20495a3c,70aa3a951859d7c3,discount,default,abandoned_checkout,
+cm_unsubscribe,2026-10-18T14:01:22.000Z,90cf0ebeb7a08f47,e8d2b8aa77dbb9d2,discount,default,one_view_browse_abandon,
+cm_unsubscribe,2026-10-19T04:19:52.000Z,12d66fa59dd9e40e,ab2907c1f4de2821,conquest-nudge,nudge,abandoned_cart,Brand BJ
+cm_unsubscribe,2026-10-22T15:05:44.000Z,e694e51dbd9eb51b,d0b79128d26faeb3,conquest-nudge_3d,nudge,one_view_browse_abandon,Brand L
+cm_unsubscribe,2026-10-22T16:35:14.000Z,ea17eecfcba4bfc1,7eece5e8b5bf974b,conquest-discount,default,abandoned_checkout,Brand Y
+cm_unsubscribe,2026-10-22T19:07:21.000Z,eb5d786f71d7b087,be1bb4ef653c5e5c,conquest-discount,default,one_view_browse_abandon,Brand CC
+cm_unsubscribe,2026-10-23T04:22:22.000Z,9213c0a8a76a2a95,3daffddc8447f218,conquest-discount,default,abandoned_checkout,Brand DJ
+cm_unsubscribe,2026-10-24T06:21:09.000Z,a19e26d624cc3c6c,a2073ad88c84d19e,conquest-discount,default,one_view_browse_abandon,Brand CF
+cm_unsubscribe,2026-10-24T06:21:18.000Z,a19e26d624cc3c6c,a2073ad88c84d19e,conquest-discount,default,one_view_browse_abandon,Brand CF
+cm_unsubscribe,2026-10-24T19:04:22.000Z,09c20bbde5c74f62,408374b307e263e2,discount,default,one_view_browse_abandon,
+cm_unsubscribe,2026-10-25T00:37:15.000Z,7fee83440b29f7c6,f6cbbe3c4d9f3745,discount,default,one_view_browse_abandon,
+cm_unsubscribe,2026-10-25T04:20:14.000Z,798eb061aa2bd7d6,1fc6c3f46c1ea439,discount,default,one_view_browse_abandon,
+cm_unsubscribe,2026-10-25T15:25:48.000Z,5ab5491e99e5ed8c,360fc77b677b5bc8,discount,default,one_view_browse_abandon,
+cm_unsubscribe,2026-10-26T01:47:46.000Z,63f6623f735e09b4,cc84867c765528ac,discount,default,one_view_browse_abandon,
+cm_unsubscribe,2026-10-26T01:47:46.000Z,63f6623f735e09b4,cc84867c765528ac,discount,default,one_view_browse_abandon,
+cm_unsubscribe,2026-10-26T01:47:46.000Z,63f6623f735e09b4,cc84867c765528ac,discount,default,one_view_browse_abandon,
+cm_unsubscribe,2026-10-28T11:06:42.000Z,6aa90ab808c15708,c6ecc1f67084d65d,conquest-nudge,nudge,one_view_browse_abandon,Brand CF
+cm_unsubscribe,2026-10-28T12:17:36.000Z,fcff3d0076cede2e,5f681f013e3930e0,conquest-discount,default,one_view_browse_abandon,Brand AX
+cm_unsubscribe,2026-10-28T22:41:53.000Z,f065c66e5071fe12,81f6a93580b94015,discount,default,one_view_browse_abandon,
+cm_unsubscribe,2026-10-29T17:37:18.000Z,ac37c8584f5b0557,9c0ee67c183aaf6a,conquest-discount,default,one_view_browse_abandon,Brand P
+cm_unsubscribe,2026-10-30T15:44:48.000Z,e4bc4eb260f857fb,5d231d71b21f68c3,conquest-nudge_3d,nudge,one_view_browse_abandon,Brand BN
+cm_unsubscribe,2026-10-31T17:38:30.000Z,8b30d22071f27007,10e6b324a1b83299,nudge,nudge,one_view_browse_abandon,
+cm_unsubscribe,2026-10-31T17:38:35.000Z,8b30d22071f27007,10e6b324a1b83299,nudge,nudge,one_view_browse_abandon,
+cm_unsubscribe,2026-11-01T02:33:42.000Z,c71b9d3766f65f62,1f7ccbdb3e3fc429,discount,default,abandoned_checkout,
+cm_unsubscribe,2026-11-02T19:13:23.000Z,3c9096caf0e2ce14,03487d22770f893e,discount,default,one_view_browse_abandon,
+cm_unsubscribe,2026-11-03T06:29:07.000Z,c97dd48fe84bb7f8,a4589d5f576b4243,discount,default,one_view_browse_abandon,
+cm_unsubscribe,2026-11-04T03:27:05.000Z,d55a3433b1ed4315,25b0fb7ebb6ab24f,conquest-discount,default,abandoned_checkout,Brand DH
+cm_unsubscribe,2026-11-05T15:58:59.000Z,928e18f850f1554b,a713171cc4c73ad5,discount,default,one_view_browse_abandon,
+cm_unsubscribe,2026-11-07T04:49:55.000Z,903f00d56b7f2daf,68bbecd7e89c5d47,conquest-discount,default,one_view_browse_abandon,Brand EX
+cm_unsubscribe,2026-11-07T16:35:56.000Z,38ef6583afb29036,ce74c90aab355180,discount,default,one_view_browse_abandon,
+cm_unsubscribe,2026-11-07T21:51:57.000Z,cbbdcc476f305946,d2c5ca44856a7d16,discount,default,one_view_browse_abandon,

@@ -111,8 +111,7 @@ Every trial writes rich numeric rewards to `/logs/verifier/reward.json` (parsed 
 ## Quick Start with Harbor
 
 ```bash
-# 1. Hydrate task CSVs locally (when cloning fresh inside Mate Labs workspace) & run 38-check test suite
-.venv/bin/python scripts/convert_to_harbor.py --preset hard18 --out tasks
+# 1. Run the 38-check schema, privacy, and oracle test suite
 .venv/bin/pytest -v
 
 # 2. Run the Harbor reference oracle across all 18 tasks via Docker

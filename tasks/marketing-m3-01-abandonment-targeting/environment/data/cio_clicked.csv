@@ -1,0 +1,10 @@
+event,timestamp,id,delivery_id,recipient_key,customer_id,user_id,journey_id,trigger_event_id,campaign_id,action_id,parent_action_id,subject,machine,link_id,href
+Email Link Clicked,2026-09-24T06:35:04.014Z,0c652918db701d68,6c8f5c04f70654ac,7066a37c22a0e0f2,,ca3dc8b4b325ce16,,,,,,Brand A has a discount for you. Check inside →,,d73905cb3a7456e4,joincheckmate.com/network/email-preferences
+Email Link Clicked,2026-10-03T06:18:53.230Z,687c4ad4980ccbcc,1edede7676bb94bd,b2df3c505bf5419d,,2ce2f5b625bbe36b,,,,,,Brand A has a discount for you. Check inside →,,884a27d686e80950,joincheckmate.com/network/discount
+Email Link Clicked,2026-10-05T03:55:01.114Z,bade7a724a0d9f0a,a13cfe1d9b7d4758,8ddc9db7894b30ec,,0b7ca9b8f98dbe5c,,,,,,Brand A has a discount for you. Check inside →,,005aa3edd1df21e6,joincheckmate.com/network/discount
+Email Link Clicked,2026-10-25T02:14:10.295Z,cf6ab563fdb94bfa,c86cd28d6c7654b8,d353e8b9e078f0fe,,56a5cc91ce165951,,,,,,Brand A has a discount for you. Check inside →,,1fbb416906a11c82,joincheckmate.com/network/discount
+Email Link Clicked,2026-10-25T21:19:19.921Z,a93ca13baacd649e,18f17e725aad696a,de802ee9b390335f,,22b58aa586d5145c,,,,,,Brand A has a discount for you. Check inside →,,1394dd1c9220e701,joincheckmate.com/network/email-preferences
+Email Link Clicked,2026-11-02T04:34:09.013Z,f85bf34ebda73d64,c1b3ea1df98fc3e8,8dddfdc1e0b9fc10,,ea5a5dbc7e2634f0,,,,,,Brand A has a discount for you. Check inside →,,d69588a373365b81,joincheckmate.com/network/email-preferences
+Email Link Clicked,2026-11-03T15:18:15.624Z,5badf0e5499eeba3,d2da825a9e59fd4f,85982e2b76036f83,,1719a99ec3dbf78a,,,,,,Brand A has a discount for you. Check inside →,,a65c920287cab956,joincheckmate.com/network/email-preferences
+Email Link Clicked,2026-11-05T01:53:26.936Z,d7b70bf88e01b34f,ccf4b9f6613adaee,d353e8b9e078f0fe,,56a5cc91ce165951,,,,,,Brand A has a discount for you. Check inside →,,0a5a2edb435bfc28,joincheckmate.com/network/discount
+Email Link Clicked,2026-11-05T02:06:51.798Z,60b727ccd14f9bbf,9e1400d417b1c8a9,d353e8b9e078f0fe,,56a5cc91ce165951,,,,,,Brand A has a discount for you. Check inside →,,7e2d08d9c52c0290,joincheckmate.com/network/discount

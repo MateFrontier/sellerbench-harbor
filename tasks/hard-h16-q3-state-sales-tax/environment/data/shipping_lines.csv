@@ -1,0 +1,1798 @@
+order_id,shipping_line_id,title,code,source,carrier_identifier,original_price,discounted_price
+O0003077,S0000001,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003076,S0000002,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003066,S0000003,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003070,S0000004,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003071,S0000005,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003073,S0000006,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003075,S0000007,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003068,S0000008,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003078,S0000009,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004257,S0000010,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004253,S0000011,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004252,S0000012,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004256,S0000013,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004255,S0000014,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004251,S0000015,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004254,S0000016,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0000324,S0000017,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0003221,S0000018,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003222,S0000019,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003223,S0000020,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003510,S0000021,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003512,S0000022,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003509,S0000023,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003511,S0000024,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004096,S0000025,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004105,S0000026,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004073,S0000027,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004104,S0000028,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004100,S0000029,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004074,S0000030,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004078,S0000031,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004075,S0000032,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004079,S0000033,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004103,S0000034,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004081,S0000035,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004093,S0000036,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004070,S0000037,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004106,S0000038,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004094,S0000039,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004091,S0000040,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004092,S0000041,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004071,S0000042,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004072,S0000043,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003125,S0000044,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003124,S0000045,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003126,S0000046,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004020,S0000047,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004004,S0000048,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004019,S0000049,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004021,S0000050,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004036,S0000051,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004037,S0000052,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004017,S0000053,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004013,S0000054,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004035,S0000055,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004010,S0000056,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004029,S0000057,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004003,S0000058,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004006,S0000059,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004016,S0000060,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004026,S0000061,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004018,S0000062,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004033,S0000063,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004014,S0000064,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004015,S0000065,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004032,S0000066,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004008,S0000067,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004028,S0000068,Personalizado,custom,shopify,,0.000000000,0.000000000
+O0004005,S0000069,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004038,S0000070,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004027,S0000071,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004030,S0000072,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004011,S0000073,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003129,S0000074,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003130,S0000075,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002663,S0000076,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000261,S0000077,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000243,S0000078,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000269,S0000079,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000234,S0000080,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000279,S0000081,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000281,S0000082,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000239,S0000083,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000258,S0000084,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000237,S0000085,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000257,S0000086,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000238,S0000087,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000254,S0000088,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000277,S0000089,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000252,S0000090,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000283,S0000091,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000260,S0000092,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000248,S0000093,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000256,S0000094,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002737,S0000095,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002720,S0000096,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002731,S0000097,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002719,S0000098,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002740,S0000099,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002727,S0000100,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002721,S0000101,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002723,S0000102,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002739,S0000103,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003163,S0000104,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003168,S0000105,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003167,S0000106,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003181,S0000107,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003178,S0000108,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003169,S0000109,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003165,S0000110,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003176,S0000111,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003188,S0000112,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003180,S0000113,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003185,S0000114,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003179,S0000115,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003184,S0000116,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003177,S0000117,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003170,S0000118,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003175,S0000119,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003164,S0000120,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003174,S0000121,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003187,S0000122,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0001804,S0000123,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001775,S0000124,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001771,S0000125,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001802,S0000126,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001766,S0000127,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001806,S0000128,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001788,S0000129,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001769,S0000130,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001795,S0000131,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001809,S0000132,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002881,S0000133,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0001665,S0000134,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001671,S0000135,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001657,S0000136,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001668,S0000137,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001667,S0000138,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001654,S0000139,NEGADO,custom,shopify,,0.000000000,0.000000000
+O0001666,S0000140,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001643,S0000141,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001646,S0000142,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001647,S0000143,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001660,S0000144,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001661,S0000145,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0004142,S0000146,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004138,S0000147,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004143,S0000148,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004146,S0000149,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004130,S0000150,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004137,S0000151,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004145,S0000152,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004136,S0000153,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004139,S0000154,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004128,S0000155,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004144,S0000156,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004133,S0000157,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004132,S0000158,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004127,S0000159,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004126,S0000160,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003500,S0000161,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003494,S0000162,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003498,S0000163,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003506,S0000164,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003495,S0000165,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003492,S0000166,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003505,S0000167,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003497,S0000168,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003503,S0000169,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003496,S0000170,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003502,S0000171,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003504,S0000172,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003489,S0000173,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003501,S0000174,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003740,S0000175,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003739,S0000176,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003843,S0000177,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003508,S0000178,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003507,S0000179,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0001337,S0000180,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001339,S0000181,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001336,S0000182,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001361,S0000183,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001363,S0000184,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001366,S0000185,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001369,S0000186,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001368,S0000187,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001359,S0000188,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001370,S0000189,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001367,S0000190,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001352,S0000191,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0004168,S0000192,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004181,S0000193,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004184,S0000194,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004186,S0000195,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004173,S0000196,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004195,S0000197,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004174,S0000198,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004178,S0000199,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004189,S0000200,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004176,S0000201,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004187,S0000202,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004185,S0000203,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004179,S0000204,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004192,S0000205,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004183,S0000206,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004190,S0000207,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004171,S0000208,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004188,S0000209,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004180,S0000210,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004170,S0000211,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0001092,S0000212,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001101,S0000213,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001098,S0000214,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001088,S0000215,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001084,S0000216,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001095,S0000217,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001078,S0000218,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001099,S0000219,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001097,S0000220,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001087,S0000221,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001096,S0000222,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001106,S0000223,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001100,S0000224,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001090,S0000225,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001082,S0000226,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0004148,S0000227,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004165,S0000228,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004164,S0000229,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004161,S0000230,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004153,S0000231,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004156,S0000232,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004149,S0000233,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004159,S0000234,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004151,S0000235,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004162,S0000236,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004155,S0000237,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004147,S0000238,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004163,S0000239,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004150,S0000240,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001377,S0000241,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001391,S0000242,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001380,S0000243,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001383,S0000244,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001390,S0000245,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000436,S0000246,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000442,S0000247,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000434,S0000248,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000388,S0000249,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000439,S0000250,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000443,S0000251,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000416,S0000252,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000433,S0000253,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000429,S0000254,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000440,S0000255,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000394,S0000256,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000408,S0000257,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000441,S0000258,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000421,S0000259,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000400,S0000260,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000432,S0000261,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000437,S0000262,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000424,S0000263,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0003266,S0000264,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003252,S0000265,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003264,S0000266,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003267,S0000267,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003262,S0000268,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003257,S0000269,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003265,S0000270,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003269,S0000271,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003259,S0000272,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003256,S0000273,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003268,S0000274,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003260,S0000275,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003253,S0000276,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003255,S0000277,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003261,S0000278,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002658,S0000279,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002655,S0000280,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000883,S0000281,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000888,S0000282,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0004239,S0000283,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004247,S0000284,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004248,S0000285,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004238,S0000286,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004240,S0000287,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004244,S0000288,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004245,S0000289,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004241,S0000290,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004249,S0000291,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004242,S0000292,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004246,S0000293,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004250,S0000294,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004243,S0000295,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003549,S0000296,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003560,S0000297,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003555,S0000298,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003553,S0000299,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003562,S0000300,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003551,S0000301,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003550,S0000302,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003552,S0000303,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003546,S0000304,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003561,S0000305,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003558,S0000306,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003547,S0000307,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003545,S0000308,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003559,S0000309,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003563,S0000310,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003544,S0000311,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003556,S0000312,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003749,S0000313,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003750,S0000314,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003748,S0000315,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003743,S0000316,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003752,S0000317,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003754,S0000318,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003756,S0000319,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003745,S0000320,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003753,S0000321,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003742,S0000322,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003741,S0000323,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003746,S0000324,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003747,S0000325,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003744,S0000326,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003751,S0000327,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003755,S0000328,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003517,S0000329,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003520,S0000330,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003529,S0000331,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003526,S0000332,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003541,S0000333,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003518,S0000334,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003515,S0000335,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003513,S0000336,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003524,S0000337,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003514,S0000338,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003531,S0000339,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003539,S0000340,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003537,S0000341,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003525,S0000342,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003535,S0000343,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003540,S0000344,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003534,S0000345,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003538,S0000346,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003530,S0000347,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003516,S0000348,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003528,S0000349,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003422,S0000350,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003421,S0000351,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004201,S0000352,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004205,S0000353,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004200,S0000354,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004206,S0000355,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004208,S0000356,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004199,S0000357,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004198,S0000358,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003205,S0000359,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003208,S0000360,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003209,S0000361,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003214,S0000362,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003213,S0000363,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003210,S0000364,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003217,S0000365,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003218,S0000366,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003211,S0000367,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003216,S0000368,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003207,S0000369,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002949,S0000370,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002938,S0000371,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002946,S0000372,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002944,S0000373,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002942,S0000374,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002945,S0000375,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002939,S0000376,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002943,S0000377,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002948,S0000378,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002941,S0000379,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003153,S0000380,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003140,S0000381,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003159,S0000382,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003132,S0000383,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003139,S0000384,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003161,S0000385,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003157,S0000386,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003160,S0000387,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003145,S0000388,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003143,S0000389,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003138,S0000390,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003151,S0000391,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003152,S0000392,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003134,S0000393,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003144,S0000394,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003156,S0000395,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003135,S0000396,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003155,S0000397,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003142,S0000398,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003147,S0000399,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0000616,S0000400,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000619,S0000401,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0004110,S0000402,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004113,S0000403,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004115,S0000404,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004107,S0000405,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004116,S0000406,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004114,S0000407,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004117,S0000408,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004111,S0000409,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004108,S0000410,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004112,S0000411,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0000842,S0000412,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000838,S0000413,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000817,S0000414,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000782,S0000415,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000814,S0000416,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000790,S0000417,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000824,S0000418,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000840,S0000419,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000786,S0000420,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000839,S0000421,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000801,S0000422,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000820,S0000423,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000823,S0000424,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000803,S0000425,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000796,S0000426,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0003483,S0000427,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003481,S0000428,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003482,S0000429,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003488,S0000430,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003486,S0000431,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003487,S0000432,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003485,S0000433,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003480,S0000434,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003484,S0000435,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003428,S0000436,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003426,S0000437,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003434,S0000438,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003432,S0000439,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003429,S0000440,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003423,S0000441,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003435,S0000442,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003425,S0000443,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003433,S0000444,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003431,S0000445,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003430,S0000446,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004120,S0000447,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004119,S0000448,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004121,S0000449,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004122,S0000450,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002950,S0000451,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001971,S0000452,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001970,S0000453,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001963,S0000454,SH-NEGADO,custom,shopify,,0.000000000,0.000000000
+O0001968,S0000455,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001941,S0000456,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001969,S0000457,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001958,S0000458,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001976,S0000459,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001987,S0000460,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001975,S0000461,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001942,S0000462,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001977,S0000463,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001960,S0000464,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001979,S0000465,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001981,S0000466,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001956,S0000467,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001061,S0000468,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001029,S0000469,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001026,S0000470,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001048,S0000471,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001023,S0000472,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001054,S0000473,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001020,S0000474,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001051,S0000475,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001031,S0000476,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001049,S0000477,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000766,S0000478,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000780,S0000479,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000777,S0000480,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000761,S0000481,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000733,S0000482,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000775,S0000483,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000764,S0000484,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000752,S0000485,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000779,S0000486,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000753,S0000487,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000773,S0000488,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000754,S0000489,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000771,S0000490,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000745,S0000491,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000746,S0000492,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000765,S0000493,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001938,S0000494,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001926,S0000495,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001934,S0000496,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001930,S0000497,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001937,S0000498,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001940,S0000499,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001932,S0000500,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001917,S0000501,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001939,S0000502,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001916,S0000503,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002414,S0000504,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002626,S0000505,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002640,S0000506,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002622,S0000507,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002637,S0000508,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002614,S0000509,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002618,S0000510,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002638,S0000511,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002606,S0000512,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002635,S0000513,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001169,S0000514,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001165,S0000515,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001170,S0000516,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001162,S0000517,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001171,S0000518,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0003472,S0000519,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003462,S0000520,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003465,S0000521,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003463,S0000522,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003478,S0000523,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003459,S0000524,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003464,S0000525,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003461,S0000526,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003460,S0000527,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003473,S0000528,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003475,S0000529,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003468,S0000530,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003474,S0000531,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003477,S0000532,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003471,S0000533,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003466,S0000534,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003476,S0000535,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003467,S0000536,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003817,S0000537,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003830,S0000538,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003827,S0000539,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003833,S0000540,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003819,S0000541,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003823,S0000542,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003829,S0000543,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003825,S0000544,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003836,S0000545,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003839,S0000546,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003821,S0000547,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003822,S0000548,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003838,S0000549,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003818,S0000550,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003834,S0000551,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003835,S0000552,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003816,S0000553,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003832,S0000554,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003826,S0000555,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003813,S0000556,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003820,S0000557,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003842,S0000558,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003841,S0000559,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003831,S0000560,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003851,S0000561,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003860,S0000562,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003872,S0000563,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003857,S0000564,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003844,S0000565,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003867,S0000566,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003871,S0000567,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003854,S0000568,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003873,S0000569,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003856,S0000570,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003870,S0000571,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003866,S0000572,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003868,S0000573,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003849,S0000574,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003853,S0000575,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003863,S0000576,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003855,S0000577,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003864,S0000578,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003852,S0000579,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003869,S0000580,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003862,S0000581,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003859,S0000582,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003848,S0000583,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003845,S0000584,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003846,S0000585,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002899,S0000586,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002904,S0000587,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002897,S0000588,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002900,S0000589,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002907,S0000590,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002908,S0000591,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002902,S0000592,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002898,S0000593,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002906,S0000594,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002901,S0000595,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002909,S0000596,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002910,S0000597,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002905,S0000598,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002462,S0000599,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002459,S0000600,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002442,S0000601,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002454,S0000602,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002433,S0000603,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002446,S0000604,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002450,S0000605,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002447,S0000606,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002440,S0000607,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002461,S0000608,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002436,S0000609,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002444,S0000610,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002458,S0000611,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000661,S0000612,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000672,S0000613,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000670,S0000614,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000664,S0000615,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000645,S0000616,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000667,S0000617,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000658,S0000618,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000650,S0000619,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000294,S0000620,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002770,S0000621,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002772,S0000622,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002762,S0000623,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002747,S0000624,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002743,S0000625,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002746,S0000626,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002745,S0000627,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002756,S0000628,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002778,S0000629,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002771,S0000630,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003419,S0000631,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003420,S0000632,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002914,S0000633,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002919,S0000634,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002917,S0000635,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002923,S0000636,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002924,S0000637,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002925,S0000638,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002916,S0000639,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002922,S0000640,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002918,S0000641,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002921,S0000642,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002915,S0000643,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002920,S0000644,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001999,S0000645,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002025,S0000646,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001992,S0000647,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002032,S0000648,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002018,S0000649,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002023,S0000650,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002026,S0000651,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002037,S0000652,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002013,S0000653,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002019,S0000654,ENVIO,custom,shopify,,14.950000000,14.950000000
+O0002953,S0000655,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002957,S0000656,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002963,S0000657,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002965,S0000658,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002958,S0000659,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002964,S0000660,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002962,S0000661,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002956,S0000662,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002961,S0000663,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002960,S0000664,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002952,S0000665,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003326,S0000666,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003328,S0000667,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003327,S0000668,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001447,S0000669,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001432,S0000670,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001444,S0000671,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001448,S0000672,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001431,S0000673,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001438,S0000674,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001440,S0000675,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001440,S0000676,ENVIO,custom,,,14.950000000,14.950000000
+O0001435,S0000677,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001441,S0000678,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001442,S0000679,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001433,S0000680,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001436,S0000681,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001429,S0000682,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001449,S0000683,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002272,S0000684,SH-NEGADOS,custom,shopify,,0.000000000,0.000000000
+O0002261,S0000685,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002250,S0000686,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002257,S0000687,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002253,S0000688,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002270,S0000689,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002238,S0000690,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002256,S0000691,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002235,S0000692,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002240,S0000693,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000862,S0000694,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000860,S0000695,Negado,custom,shopify,,0.000000000,0.000000000
+O0000863,S0000696,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000859,S0000697,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000845,S0000698,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000861,S0000699,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000857,S0000700,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000844,S0000701,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000856,S0000702,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000850,S0000703,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0003791,S0000704,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003785,S0000705,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003784,S0000706,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003787,S0000707,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003780,S0000708,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003776,S0000709,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003783,S0000710,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003782,S0000711,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003779,S0000712,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003788,S0000713,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003790,S0000714,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003781,S0000715,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003789,S0000716,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003786,S0000717,SH-MAYORISTA,custom,shopify,,14.950000000,14.950000000
+O0003778,S0000718,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003992,S0000719,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003996,S0000720,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003994,S0000721,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003998,S0000722,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003993,S0000723,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003997,S0000724,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003991,S0000725,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003990,S0000726,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003995,S0000727,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003987,S0000728,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003989,S0000729,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003988,S0000730,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003757,S0000731,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003760,S0000732,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003768,S0000733,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003761,S0000734,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003767,S0000735,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003763,S0000736,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003765,S0000737,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003775,S0000738,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003770,S0000739,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003769,S0000740,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003762,S0000741,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003774,S0000742,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003759,S0000743,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003758,S0000744,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003772,S0000745,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003771,S0000746,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003001,S0000747,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002997,S0000748,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002992,S0000749,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002991,S0000750,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002995,S0000751,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002996,S0000752,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003000,S0000753,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002994,S0000754,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002998,S0000755,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002977,S0000756,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002988,S0000757,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002989,S0000758,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002979,S0000759,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002985,S0000760,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002984,S0000761,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002978,S0000762,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002987,S0000763,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002983,S0000764,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001276,S0000765,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001254,S0000766,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001274,S0000767,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001243,S0000768,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001278,S0000769,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001288,S0000770,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001256,S0000771,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001263,S0000772,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001261,S0000773,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001253,S0000774,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001277,S0000775,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001273,S0000776,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001286,S0000777,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001271,S0000778,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002839,S0000779,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002837,S0000780,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002840,S0000781,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002838,S0000782,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002844,S0000783,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002843,S0000784,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002841,S0000785,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003937,S0000786,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003941,S0000787,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003943,S0000788,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003939,S0000789,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003942,S0000790,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003934,S0000791,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003936,S0000792,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003935,S0000793,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003949,S0000794,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003940,S0000795,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003950,S0000796,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003945,S0000797,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003952,S0000798,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003951,S0000799,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003946,S0000800,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001152,S0000801,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0003127,S0000802,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003128,S0000803,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002574,S0000804,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002594,S0000805,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002599,S0000806,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002567,S0000807,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002592,S0000808,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002888,S0000809,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002884,S0000810,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002883,S0000811,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002885,S0000812,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002894,S0000813,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002895,S0000814,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002882,S0000815,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002889,S0000816,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002886,S0000817,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002892,S0000818,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002896,S0000819,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002890,S0000820,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002891,S0000821,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003307,S0000822,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003319,S0000823,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003318,S0000824,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003313,S0000825,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003310,S0000826,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003325,S0000827,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003323,S0000828,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003314,S0000829,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003324,S0000830,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003317,S0000831,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003315,S0000832,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003316,S0000833,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000684,S0000834,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000704,S0000835,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000726,S0000836,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000695,S0000837,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000729,S0000838,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000712,S0000839,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000687,S0000840,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000681,S0000841,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000710,S0000842,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000714,S0000843,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000724,S0000844,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000720,S0000845,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000690,S0000846,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002217,S0000847,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002219,S0000848,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002233,S0000849,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002214,S0000850,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002230,S0000851,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002234,S0000852,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002228,S0000853,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002200,S0000854,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002213,S0000855,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001867,S0000856,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001870,S0000857,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001862,S0000858,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001738,S0000859,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001763,S0000860,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001745,S0000861,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001759,S0000862,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001765,S0000863,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001756,S0000864,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001722,S0000865,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001758,S0000866,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001750,S0000867,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0003628,S0000868,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003627,S0000869,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003629,S0000870,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003219,S0000871,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003220,S0000872,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002495,S0000873,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002501,S0000874,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002504,S0000875,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002467,S0000876,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002486,S0000877,SH-NEGADOS,custom,shopify,,0.000000000,0.000000000
+O0002506,S0000878,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002494,S0000879,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002489,S0000880,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002487,S0000881,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002488,S0000882,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002492,S0000883,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002508,S0000884,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0003893,S0000885,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003896,S0000886,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003876,S0000887,Personalizado,custom,shopify,,0.000000000,0.000000000
+O0003877,S0000888,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003879,S0000889,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003889,S0000890,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003878,S0000891,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003891,S0000892,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003886,S0000893,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003880,S0000894,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003887,S0000895,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003883,S0000896,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003882,S0000897,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003897,S0000898,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003885,S0000899,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003881,S0000900,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003894,S0000901,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003890,S0000902,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003884,S0000903,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003386,S0000904,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003371,S0000905,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003387,S0000906,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003392,S0000907,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003372,S0000908,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003380,S0000909,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003393,S0000910,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003374,S0000911,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003377,S0000912,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003384,S0000913,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003376,S0000914,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003383,S0000915,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003373,S0000916,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003378,S0000917,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003388,S0000918,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003379,S0000919,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003389,S0000920,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003390,S0000921,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003391,S0000922,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003015,S0000923,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003016,S0000924,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003018,S0000925,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003019,S0000926,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003017,S0000927,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003020,S0000928,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000491,S0000929,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000499,S0000930,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000477,S0000931,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000470,S0000932,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000474,S0000933,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000471,S0000934,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000482,S0000935,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000500,S0000936,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000452,S0000937,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000498,S0000938,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000492,S0000939,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000489,S0000940,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002835,S0000941,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002836,S0000942,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002819,S0000943,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002824,S0000944,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002828,S0000945,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002820,S0000946,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002834,S0000947,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002818,S0000948,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002822,S0000949,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002832,S0000950,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002830,S0000951,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002823,S0000952,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003398,S0000953,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003406,S0000954,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003401,S0000955,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003397,S0000956,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003394,S0000957,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003399,S0000958,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003402,S0000959,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003405,S0000960,sh-mayorista,custom,shopify,,0.000000000,0.000000000
+O0003409,S0000961,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003404,S0000962,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003395,S0000963,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003595,S0000964,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003599,S0000965,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003603,S0000966,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003593,S0000967,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003591,S0000968,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003594,S0000969,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003608,S0000970,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003604,S0000971,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003600,S0000972,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003606,S0000973,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003597,S0000974,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003690,S0000975,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003688,S0000976,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003697,S0000977,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003689,S0000978,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003696,S0000979,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003695,S0000980,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003687,S0000981,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003686,S0000982,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003698,S0000983,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003694,S0000984,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003692,S0000985,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003691,S0000986,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003914,S0000987,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003912,S0000988,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003900,S0000989,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003904,S0000990,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003932,S0000991,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003927,S0000992,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003901,S0000993,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003899,S0000994,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003917,S0000995,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003898,S0000996,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003911,S0000997,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003921,S0000998,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003916,S0000999,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003920,S0001000,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003909,S0001001,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003907,S0001002,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003906,S0001003,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003902,S0001004,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003915,S0001005,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003931,S0001006,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003905,S0001007,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003908,S0001008,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003910,S0001009,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002563,S0001010,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002536,S0001011,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002557,S0001012,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002515,S0001013,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002562,S0001014,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002551,S0001015,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002554,S0001016,seg de orden,custom,shopify,,0.000000000,0.000000000
+O0002555,S0001017,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002550,S0001018,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002559,S0001019,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002560,S0001020,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002542,S0001021,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000954,S0001022,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000903,S0001023,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000951,S0001024,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000899,S0001025,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000938,S0001026,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000935,S0001027,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000957,S0001028,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000894,S0001029,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000905,S0001030,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000923,S0001031,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000955,S0001032,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000901,S0001033,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000948,S0001034,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000926,S0001035,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000930,S0001036,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000897,S0001037,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000936,S0001038,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000960,S0001039,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003286,S0001040,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003303,S0001041,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003305,S0001042,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003304,S0001043,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003300,S0001044,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003292,S0001045,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003294,S0001046,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003296,S0001047,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003289,S0001048,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003293,S0001049,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003288,S0001050,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003299,S0001051,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003291,S0001052,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003302,S0001053,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003290,S0001054,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003418,S0001055,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003416,S0001056,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003415,S0001057,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003413,S0001058,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003412,S0001059,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003414,S0001060,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003417,S0001061,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0000531,S0001062,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000565,S0001063,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000564,S0001064,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000557,S0001065,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000552,S0001066,CALIDAD,custom,shopify,,0.000000000,0.000000000
+O0000548,S0001067,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000550,S0001068,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000540,S0001069,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000555,S0001070,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000504,S0001071,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000563,S0001072,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000534,S0001073,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000549,S0001074,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000541,S0001075,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000543,S0001076,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000559,S0001077,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002817,S0001078,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004228,S0001079,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004234,S0001080,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004209,S0001081,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004236,S0001082,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004233,S0001083,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004218,S0001084,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004237,S0001085,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004212,S0001086,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004221,S0001087,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004226,S0001088,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004231,S0001089,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004219,S0001090,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004229,S0001091,Personalizado,custom,shopify,,0.000000000,0.000000000
+O0004222,S0001092,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004214,S0001093,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004225,S0001094,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004223,S0001095,Personalizado,custom,shopify,,14.950000000,14.950000000
+O0004224,S0001096,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004216,S0001097,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004227,S0001098,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004215,S0001099,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004232,S0001100,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004213,S0001101,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004210,S0001102,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000120,S0001103,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000134,S0001104,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000074,S0001105,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000078,S0001106,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000084,S0001107,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000097,S0001108,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000101,S0001109,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000096,S0001110,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000087,S0001111,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000210,S0001112,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000224,S0001113,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000214,S0001114,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000230,S0001115,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000198,S0001116,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000229,S0001117,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000201,S0001118,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000188,S0001119,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000221,S0001120,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000211,S0001121,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000186,S0001122,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000185,S0001123,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000223,S0001124,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000207,S0001125,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000220,S0001126,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000212,S0001127,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000233,S0001128,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000217,S0001129,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003041,S0001130,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003030,S0001131,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003025,S0001132,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003045,S0001133,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003043,S0001134,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003036,S0001135,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003042,S0001136,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003029,S0001137,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003031,S0001138,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003032,S0001139,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003034,S0001140,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003037,S0001141,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003022,S0001142,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003024,S0001143,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003021,S0001144,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003023,S0001145,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003028,S0001146,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003040,S0001147,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003703,S0001148,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003710,S0001149,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003719,S0001150,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003714,S0001151,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003718,S0001152,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003704,S0001153,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003717,S0001154,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003711,S0001155,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003712,S0001156,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003705,S0001157,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003700,S0001158,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003706,S0001159,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003716,S0001160,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003709,S0001161,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003095,S0001162,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003100,S0001163,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003097,S0001164,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003098,S0001165,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003088,S0001166,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003085,S0001167,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003087,S0001168,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003083,S0001169,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003089,S0001170,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003084,S0001171,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003099,S0001172,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003082,S0001173,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003090,S0001174,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003092,S0001175,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003091,S0001176,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003093,S0001177,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003639,S0001178,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003656,S0001179,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003632,S0001180,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003655,S0001181,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003653,S0001182,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003634,S0001183,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003654,S0001184,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003640,S0001185,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003648,S0001186,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003657,S0001187,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003638,S0001188,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003645,S0001189,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003658,S0001190,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003635,S0001191,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003659,S0001192,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003641,S0001193,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003651,S0001194,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003644,S0001195,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003647,S0001196,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003642,S0001197,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003643,S0001198,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003650,S0001199,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003637,S0001200,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003633,S0001201,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003636,S0001202,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003660,S0001203,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003661,S0001204,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003646,S0001205,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003630,S0001206,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003615,S0001207,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003625,S0001208,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003622,S0001209,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003618,S0001210,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003610,S0001211,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003626,S0001212,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003624,S0001213,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003613,S0001214,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003609,S0001215,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003620,S0001216,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003621,S0001217,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003623,S0001218,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003616,S0001219,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003611,S0001220,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0000071,S0001221,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000064,S0001222,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000070,S0001223,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000058,S0001224,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000061,S0001225,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000051,S0001226,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000067,S0001227,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000036,S0001228,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002408,S0001229,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002407,S0001230,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002402,S0001231,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001194,S0001232,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001210,S0001233,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001227,S0001234,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001229,S0001235,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001221,S0001236,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001190,S0001237,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001223,S0001238,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001215,S0001239,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001231,S0001240,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001232,S0001241,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001224,S0001242,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001213,S0001243,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001217,S0001244,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001230,S0001245,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001225,S0001246,SH-NEGADOS,custom,shopify,,0.000000000,0.000000000
+O0001220,S0001247,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001212,S0001248,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001219,S0001249,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0003338,S0001250,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003335,S0001251,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003334,S0001252,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003345,S0001253,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003332,S0001254,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003329,S0001255,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003341,S0001256,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003346,S0001257,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003336,S0001258,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003330,S0001259,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003331,S0001260,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003340,S0001261,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003339,S0001262,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0001331,S0001263,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001289,S0001264,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001329,S0001265,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001290,S0001266,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001310,S0001267,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001312,S0001268,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001326,S0001269,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001332,S0001270,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001330,S0001271,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001419,S0001272,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001422,S0001273,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001408,S0001274,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001404,S0001275,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001423,S0001276,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001405,S0001277,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001411,S0001278,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001402,S0001279,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001424,S0001280,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001407,S0001281,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001401,S0001282,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001399,S0001283,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001412,S0001284,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001400,S0001285,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001417,S0001286,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001426,S0001287,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001415,S0001288,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001420,S0001289,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0003665,S0001290,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003679,S0001291,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003674,S0001292,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003680,S0001293,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003684,S0001294,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003676,S0001295,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003678,S0001296,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003672,S0001297,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003677,S0001298,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003683,S0001299,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003681,S0001300,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003671,S0001301,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003682,S0001302,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003663,S0001303,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003675,S0001304,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003669,S0001305,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003662,S0001306,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003685,S0001307,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003670,S0001308,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003666,S0001309,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003664,S0001310,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004057,S0001311,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004062,S0001312,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004052,S0001313,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004045,S0001314,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004060,S0001315,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004046,S0001316,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004055,S0001317,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004069,S0001318,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004068,S0001319,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004054,S0001320,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004065,S0001321,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004050,S0001322,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004044,S0001323,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004051,S0001324,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004041,S0001325,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004048,S0001326,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004047,S0001327,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004056,S0001328,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004040,S0001329,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004067,S0001330,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004053,S0001331,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004063,S0001332,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004059,S0001333,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004066,S0001334,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004042,S0001335,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004061,S0001336,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004043,S0001337,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003007,S0001338,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003005,S0001339,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003006,S0001340,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003009,S0001341,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003008,S0001342,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003011,S0001343,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003002,S0001344,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003012,S0001345,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003013,S0001346,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003010,S0001347,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001842,S0001348,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001812,S0001349,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001838,S0001350,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001814,S0001351,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001821,S0001352,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001858,S0001353,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001856,S0001354,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001824,S0001355,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001831,S0001356,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001841,S0001357,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001843,S0001358,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001855,S0001359,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003273,S0001360,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003274,S0001361,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003277,S0001362,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003279,S0001363,envio,custom,shopify,,14.950000000,14.950000000
+O0003285,S0001364,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003276,S0001365,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003281,S0001366,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003280,S0001367,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003283,S0001368,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003284,S0001369,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003278,S0001370,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003272,S0001371,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002169,S0001372,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002155,S0001373,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002799,S0001374,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002802,S0001375,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002792,S0001376,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002791,S0001377,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002806,S0001378,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002781,S0001379,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002790,S0001380,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002801,S0001381,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002805,S0001382,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002815,S0001383,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002816,S0001384,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003565,S0001385,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003577,S0001386,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003588,S0001387,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003587,S0001388,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003579,S0001389,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003576,S0001390,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003589,S0001391,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003567,S0001392,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003571,S0001393,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003570,S0001394,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003572,S0001395,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003574,S0001396,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003568,S0001397,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003564,S0001398,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000875,S0001399,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001454,S0001400,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001464,S0001401,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001475,S0001402,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001450,S0001403,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001481,S0001404,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001477,S0001405,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001453,S0001406,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001472,S0001407,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001483,S0001408,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001452,S0001409,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001451,S0001410,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001479,S0001411,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001478,S0001412,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001487,S0001413,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001521,S0001414,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001506,S0001415,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001533,S0001416,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001531,S0001417,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001495,S0001418,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001513,S0001419,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001517,S0001420,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001512,S0001421,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001514,S0001422,SH-NEGADOS,custom,shopify,,0.000000000,0.000000000
+O0001518,S0001423,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001524,S0001424,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002192,S0001425,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0003981,S0001426,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003980,S0001427,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003982,S0001428,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003983,S0001429,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003984,S0001430,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0001677,S0001431,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001695,S0001432,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001696,S0001433,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001673,S0001434,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001707,S0001435,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001715,S0001436,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001710,S0001437,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001675,S0001438,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001719,S0001439,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001693,S0001440,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001692,S0001441,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001702,S0001442,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001706,S0001443,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001711,S0001444,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003454,S0001445,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003457,S0001446,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003456,S0001447,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003446,S0001448,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003440,S0001449,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003445,S0001450,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003455,S0001451,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003442,S0001452,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003439,S0001453,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003451,S0001454,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003452,S0001455,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003441,S0001456,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003444,S0001457,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003450,S0001458,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001398,S0001459,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000963,S0001460,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001005,S0001461,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001011,S0001462,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001008,S0001463,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001017,S0001464,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000978,S0001465,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001009,S0001466,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001012,S0001467,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000965,S0001468,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000979,S0001469,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000991,S0001470,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001000,S0001471,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001018,S0001472,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000987,S0001473,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000968,S0001474,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001002,S0001475,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001015,S0001476,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000993,S0001477,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000980,S0001478,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000982,S0001479,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001006,S0001480,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004258,S0001481,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000342,S0001482,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000334,S0001483,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000332,S0001484,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000376,S0001485,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000377,S0001486,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000373,S0001487,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000362,S0001488,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000383,S0001489,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000371,S0001490,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000351,S0001491,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000343,S0001492,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000345,S0001493,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000350,S0001494,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000365,S0001495,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000368,S0001496,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000359,S0001497,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000357,S0001498,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000374,S0001499,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000335,S0001500,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0003048,S0001501,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003014,S0001502,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002359,S0001503,SH-Partner Brand A,custom,shopify,,14.950000000,14.950000000
+O0002315,S0001504,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002362,S0001505,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002350,S0001506,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002354,S0001507,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002344,S0001508,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002342,S0001509,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002326,S0001510,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002313,S0001511,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002349,S0001512,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002319,S0001513,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0003794,S0001514,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003810,S0001515,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003811,S0001516,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003809,S0001517,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003805,S0001518,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003804,S0001519,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003795,S0001520,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003806,S0001521,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003799,S0001522,Personalizado,custom,shopify,,14.950000000,14.950000000
+O0003796,S0001523,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003807,S0001524,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003800,S0001525,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003793,S0001526,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003803,S0001527,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003798,S0001528,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003792,S0001529,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003967,S0001530,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003961,S0001531,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003974,S0001532,SH-MAYORISTA,custom,shopify,,0.000000000,0.000000000
+O0003955,S0001533,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003966,S0001534,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003957,S0001535,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003959,S0001536,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003965,S0001537,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003958,S0001538,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003979,S0001539,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003977,S0001540,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003953,S0001541,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003969,S0001542,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003963,S0001543,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003960,S0001544,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003972,S0001545,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003986,S0001546,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003985,S0001547,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002130,S0001548,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002131,S0001549,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002123,S0001550,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002099,S0001551,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002106,S0001552,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002129,S0001553,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002115,S0001554,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002145,S0001555,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002151,S0001556,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002100,S0001557,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002136,S0001558,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002127,S0001559,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002138,S0001560,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002137,S0001561,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002102,S0001562,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002126,S0001563,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002133,S0001564,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002125,S0001565,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002113,S0001566,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002149,S0001567,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002143,S0001568,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002935,S0001569,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002929,S0001570,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002931,S0001571,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002930,S0001572,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002936,S0001573,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002927,S0001574,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002928,S0001575,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002933,S0001576,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002809,S0001577,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002813,S0001578,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002810,S0001579,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002808,S0001580,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002811,S0001581,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0000003,S0001582,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000015,S0001583,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002866,S0001584,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002851,S0001585,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002862,S0001586,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002859,S0001587,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002867,S0001588,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002868,S0001589,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002854,S0001590,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002853,S0001591,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002864,S0001592,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002860,S0001593,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002863,S0001594,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002856,S0001595,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002855,S0001596,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002858,S0001597,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002850,S0001598,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002293,S0001599,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002285,S0001600,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002299,S0001601,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002291,S0001602,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002287,S0001603,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002296,S0001604,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002276,S0001605,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002311,S0001606,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002278,S0001607,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002274,S0001608,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002080,S0001609,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002073,S0001610,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002064,S0001611,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002078,S0001612,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002095,S0001613,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002062,S0001614,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002090,S0001615,negados y calidad,custom,shopify,,0.000000000,0.000000000
+O0002097,S0001616,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002098,S0001617,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002077,S0001618,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002094,S0001619,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002070,S0001620,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002091,S0001621,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002050,S0001622,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002057,S0001623,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002085,S0001624,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001145,S0001625,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001146,S0001626,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001124,S0001627,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001122,S0001628,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0001110,S0001629,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001137,S0001630,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003362,S0001631,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003369,S0001632,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003368,S0001633,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003349,S0001634,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003365,S0001635,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003361,S0001636,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003364,S0001637,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003366,S0001638,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003351,S0001639,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003347,S0001640,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003353,S0001641,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003367,S0001642,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003357,S0001643,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003352,S0001644,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003363,S0001645,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003350,S0001646,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0001561,S0001647,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001566,S0001648,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001573,S0001649,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001581,S0001650,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0001565,S0001651,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001563,S0001652,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001582,S0001653,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0001576,S0001654,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0003063,S0001655,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003061,S0001656,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003054,S0001657,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003056,S0001658,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003057,S0001659,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003050,S0001660,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003049,S0001661,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003059,S0001662,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003053,S0001663,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003058,S0001664,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003064,S0001665,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003055,S0001666,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003060,S0001667,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003062,S0001668,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002969,S0001669,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002971,S0001670,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002975,S0001671,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002968,S0001672,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002972,S0001673,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002974,S0001674,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002976,S0001675,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002970,S0001676,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002973,S0001677,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002378,S0001678,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002379,S0001679,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002393,S0001680,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0002377,S0001681,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002396,S0001682,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002394,S0001683,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002395,S0001684,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0004125,S0001685,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0004123,S0001686,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0004124,S0001687,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002846,S0001688,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002847,S0001689,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002849,S0001690,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002848,S0001691,SH-MAYORISTA,custom,shopify,,0.000000000,0.000000000
+O0002845,S0001692,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003195,S0001693,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003190,S0001694,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003200,S0001695,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003191,S0001696,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003192,S0001697,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003196,S0001698,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003198,S0001699,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003193,S0001700,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003201,S0001701,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003203,S0001702,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003194,S0001703,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003202,S0001704,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003720,S0001705,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003734,S0001706,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003731,S0001707,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003724,S0001708,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003729,S0001709,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003721,S0001710,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003737,S0001711,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003727,S0001712,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003722,S0001713,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003736,S0001714,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003723,S0001715,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003726,S0001716,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003725,S0001717,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003732,S0001718,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003738,S0001719,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003733,S0001720,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003728,S0001721,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003244,S0001722,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003232,S0001723,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003238,S0001724,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003250,S0001725,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003230,S0001726,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003226,S0001727,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003225,S0001728,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003233,S0001729,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003231,S0001730,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003243,S0001731,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003246,S0001732,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003248,S0001733,ENVIO,custom,shopify,,14.950000000,14.950000000
+O0003224,S0001734,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003235,S0001735,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003239,S0001736,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003237,S0001737,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003241,S0001738,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0000180,S0001739,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000163,S0001740,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000172,S0001741,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000166,S0001742,SH-NEGADOS,custom,shopify,,0.000000000,0.000000000
+O0000165,S0001743,SH-NEGADOS,custom,shopify,,0.000000000,0.000000000
+O0000171,S0001744,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000155,S0001745,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000183,S0001746,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000178,S0001747,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000140,S0001748,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000152,S0001749,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000181,S0001750,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000159,S0001751,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000573,S0001752,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000592,S0001753,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000611,S0001754,NEGADOS,custom,shopify,,0.000000000,0.000000000
+O0000598,S0001755,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000610,S0001756,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000606,S0001757,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000609,S0001758,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000597,S0001759,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000602,S0001760,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000572,S0001761,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000596,S0001762,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000600,S0001763,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0000575,S0001764,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0000595,S0001765,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0000599,S0001766,Envío Gratis Mayorista,Envío Gratis Mayorista,shopify,,0.000000000,0.000000000
+O0003102,S0001767,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003106,S0001768,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003123,S0001769,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003113,S0001770,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0003121,S0001771,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003111,S0001772,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003103,S0001773,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003110,S0001774,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003105,S0001775,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0003122,S0001776,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002701,S0001777,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002690,S0001778,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002682,S0001779,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002704,S0001780,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002700,S0001781,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002697,S0001782,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002693,S0001783,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002708,S0001784,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002683,S0001785,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002696,S0001786,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002702,S0001787,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002673,S0001788,Envio Gratis Tienda Online,Envio Gratis Tienda Online,shopify,,0.000000000,0.000000000
+O0002874,S0001789,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002879,S0001790,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002871,S0001791,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002869,S0001792,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002875,S0001793,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002877,S0001794,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000
+O0002873,S0001795,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002880,S0001796,Envío Standard,Envío Standard,shopify,,14.950000000,14.950000000
+O0002872,S0001797,Envío Standard,Envío Standard,shopify,,0.000000000,0.000000000

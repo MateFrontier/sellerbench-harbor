@@ -1,0 +1,633 @@
+order_id,refund_id,created_at,note,amount
+O0002483,R0000001,2026-09-19T00:48:49Z,"Finance-approved refund. refund
+subscription canceled",156.880000000
+O0002434,R0000002,2026-09-16T23:34:45Z,"Finance-approved refund. Refund shipping cost , since cx is willing to wait to ship this out of stock package soon.",27.780000000
+O0002513,R0000003,2026-09-16T23:34:42Z,"Finance-approved refund. refund
+enough stock",127.950000000
+O0002482,R0000004,2026-09-16T23:34:39Z,"Finance-approved refund. refund
+financially struggling and cannot afford this anymore.",247.670000000
+O0008205,R0000005,2026-10-20T12:30:17Z,Order canceled,38.430000000
+O0008174,R0000006,2026-10-21T14:11:29Z,"Finance-approved refund. -refund
+-still have enough stock
+Order # QS83666",34.120000000
+O0008232,R0000007,2026-10-21T14:11:19Z,"Finance-approved refund. refund
+change mind",84.920000000
+O0008144,R0000008,2026-10-27T18:36:05Z,"Finance-approved refund. refund
+canceled subscription",85.600000000
+O0008170,R0000009,2026-10-21T14:11:26Z,"Finance-approved refund. -refund
+-canceled subscription
+-QS83662",82.620000000
+O0008176,R0000010,2026-10-21T14:11:21Z,"Finance-approved refund. -refund
+-canceled subscription",46.970000000
+O0008794,R0000011,2026-10-26T22:24:36Z,Finance-approved refund. canceled subscription,47.080000000
+O0008857,R0000012,2026-11-03T15:17:52Z,Finance-approved refund. I just decided to go a different route.,78.300000000
+O0008837,R0000013,2026-10-26T22:24:21Z,"Finance-approved refund. refund - partial
+issue: $5 webteam requested",5.000000000
+O0008831,R0000014,2026-10-26T22:23:59Z,"Finance-approved refund. refund - partial
+issue: $5 webteam requested",5.000000000
+O0008838,R0000015,2026-10-26T22:37:31Z,"Finance-approved refund. refund - partial
+issue: $5 webteam requested",5.000000000
+O0008864,R0000016,2026-10-26T22:24:31Z,"Finance-approved refund. refund - partial
+issue: $5 webteam requested",5.000000000
+O0007965,R0000017,2026-10-19T13:15:01Z,Order canceled,18.350000000
+O0007836,R0000018,2026-10-21T14:11:00Z,Finance-approved refund. partial refund o/s item US-NMP60,40.000000000
+O0007860,R0000019,2026-10-27T21:32:50Z,"Finance-approved refund. -subscription canceled
+Nothin wrong with product nor was it opened, I just don’t need or wish to use it anymore.",44.000000000
+O0008025,R0000020,2026-10-20T23:41:52Z,"Finance-approved refund. canceled order still have enough stock
+refund",92.440000000
+O0008011,R0000021,2026-10-21T14:09:47Z,"Finance-approved refund. subscription canceled
+refund",44.000000000
+O0008027,R0000022,2026-10-21T14:11:32Z,"Finance-approved refund. -refund
+I didn’t renew subscription, I shouldn’t be receiving an order. I don’t know how this happened.",21.560000000
+O0008091,R0000023,2026-10-21T14:10:01Z,Finance-approved refund. QS83581 : The customer called in to cancel this order because his child placed it by mistake. I canceled the order and let him know the refund will take 5–7 business days to process. He agreed.,52.680000000
+O0008918,R0000024,2026-10-27T14:08:10Z,Finance-approved refund. QS84416 – The customer called in saying she didn’t know she was signed up for a subscription. She wants to cancel this order and get a refund.,51.100000000
+O0008876,R0000025,2026-10-29T18:31:30Z,"Finance-approved refund. -still have enough stock
+subscription canceled",318.200000000
+O0008916,R0000026,2026-11-03T15:17:56Z,Finance-approved refund. subscription canceled,89.080000000
+O0008956,R0000027,2026-10-26T22:25:00Z,"Finance-approved refund. refund - partial
+issue: $5 webteam requested",5.000000000
+O0008982,R0000028,2026-10-26T22:25:15Z,"Finance-approved refund. refund - partial
+issue: $5 webteam requested",5.000000000
+O0008872,R0000029,2026-10-26T22:24:51Z,"Finance-approved refund. refund - partial
+issue: $5 webteam requested",5.000000000
+O0009906,R0000030,2026-11-03T15:18:36Z,Finance-approved refund. subscription canceled,43.550000000
+O0009880,R0000031,2026-11-03T15:18:17Z,"Finance-approved refund. Order QS85391: [customer], the mother of account owner [customer], called in. Her card was saved on this account, and she wanted to cancel the subscription. At first she gave me two email addresses that turned out to be wrong ([email] and [email]). The subscription is actually under her son’s email, [email]. When I searched by her son’s name, the subscription came up, and I cancelled it right away. She also asked us to cancel this order and refund it.",46.270000000
+O0009942,R0000032,2026-11-03T15:18:26Z,Finance-approved refund. subscription canceled,22.710000000
+O0009821,R0000033,2026-10-31T17:49:02Z,Order canceled,35.630000000
+O0009789,R0000034,2026-11-02T21:20:10Z,flagged as high risk for fraud,249.500000000
+O0009755,R0000035,2026-11-04T17:15:54Z,Finance-approved refund. subscription canceled,161.140000000
+O0012916,R0000036,2026-11-24T01:22:46Z,order flagged as high risk,66.180000000
+O0012915,R0000037,2026-11-24T01:30:28Z,flagged for risk,54.520000000
+O0012871,R0000038,2026-11-24T16:28:04Z,"Finance-approved refund. refund
+still have enough stocks",44.060000000
+O0012856,R0000039,2026-11-25T20:01:31Z,Finance-approved refund. Partial refund_ Shipping Cost,13.950000000
+O0010489,R0000040,2026-11-18T22:13:16Z,"The chargeback inquiry has been closed. The customer agreed to the refund, and the subscription has been cancelled.",90.360000000
+O0010510,R0000041,2026-11-05T09:55:34Z,Order canceled,35.840000000
+O0004982,R0000042,2026-10-02T17:51:30Z,Finance-approved refund. canceled subscription,46.760000000
+O0004889,R0000043,2026-10-02T17:51:27Z,"Finance-approved refund. REFUND
+canceled subscription",40.010000000
+O0005034,R0000044,2026-10-21T14:11:22Z,"Finance-approved refund. -partial refund
+-item: US-CPD01
+I have tried to like this peptide serum, however, it’s made my skin look VERY old. It’s been just under 1 month and I’m not happy with it",40.800000000
+O0005056,R0000045,2026-10-14T05:32:52Z,"Finance-approved refund. QS80541
+refund
+Reason for this return is I started dutasteride and minoxidil and would like to return this product. I don’t have any use for it and never opened the box or bottle.",157.810000000
+O0004902,R0000046,2026-10-02T17:51:56Z,"Finance-approved refund. The customer called stating she only intended to place a single order last March. However, she has received the GHK-Cu Copper Peptide Neck & Face Serum for three consecutive months. She is requesting a refund for the unwanted recurring orders.",34.760000000
+O0004955,R0000047,2026-11-10T23:02:44Z,"Finance-approved refund. QS80442
+[email]
+Full Refund for RTS item US-NMR20
+$47.20
+
+Base in subscription note , the reason why cx return this package is: “It didn't have the effect I imagined.”",47.200000000
+O0005019,R0000048,2026-09-30T20:43:19Z,"Finance-approved refund. DUPLICATE ORDER
+REFUND
+QS80505",47.080000000
+O0004924,R0000049,2026-09-30T20:43:17Z,"Finance-approved refund. refund
+canceled subscription",56.000000000
+O0000859,R0000050,2026-09-05T05:26:26Z,Order canceled,120.440000000
+O0000864,R0000051,2026-09-16T23:26:13Z,"Finance-approved refund. Hi,
+This has pretty much the same label as the urolithin a product, and that is what I thought I was getting.
+The label does seem purposely deceptive",149.180000000
+O0000846,R0000052,2026-10-05T22:54:19Z,Finance-approved refund. canceled subscription,48.290000000
+O0000808,R0000053,2026-09-09T00:04:04Z,"Finance-approved refund. refund
+At this time, I'd like to cancel my subscription for the spermidine. My physician strictly advised that I do not take this.",16.800000000
+O0000833,R0000054,2026-10-07T16:22:56Z,"Finance-approved refund. refund 
+subscription canceled",47.630000000
+O0000810,R0000055,2026-09-16T23:34:46Z,Finance-approved refund. refund price difference,12.000000000
+O0006886,R0000056,2026-10-11T20:14:19Z,Order canceled,62.130000000
+O0006847,R0000057,2026-10-12T16:34:22Z,"Finance-approved refund. The customer called in to cancel this order. She found a better deal on another platform and has already placed her order there, so she is requesting a full refund for this pending order.",79.240000000
+O0006803,R0000058,2026-10-12T16:34:51Z,"Finance-approved refund. Order # QS82289 Received a voicemail from [customer] on 10/11/2026 ([phone], [email]) about order QS82289 for NMN + Resveratrol Capsules. She asked to postpone the pending order and said she would cancel it otherwise. I called her back and reached her voicemail, so I left a message. I’ve asked shipping to cancel the order, and we will process her refund.",36.750000000
+O0006846,R0000059,2026-11-04T22:12:27Z,"Finance-approved refund. Customer requests a refund under the satisfaction guarantee for Copper Hair Serum Bars (Order QS82332). Customer has scalp eczema, and their dermatologist advised against using copper peptide on the scalp. Customer has stopped using the product.
+refund",51.510000000
+O0007253,R0000060,2026-10-27T01:34:45Z,Finance-approved refund. You reached out to me and suggested that I switch to Urolitian A Pro from the previous rendition of urolitian a. I am reacting negatively to the pro version and would like to know what your return policy is.,76.500000000
+O0007260,R0000061,2026-10-15T17:05:10Z,Finance-approved refund. I did not know this was a subscription. I do not want to continue getting this product. I would like a refund. Please do not ship this and sent me a refund.  I had no idea it was a subscription. Please help!,42.800000000
+O0007272,R0000062,2026-10-18T19:55:45Z,Finance-approved refund. cx request to ship only Fisetin Capsules,21.500000000
+O0007301,R0000063,2026-10-14T15:59:37Z,Order canceled,21.650000000
+O0012999,R0000064,2026-11-30T17:14:08Z,Finance-approved refund [ref]. still have enough stock,164.280000000
+O0000448,R0000065,2026-09-04T16:16:21Z,Finance-approved refund. cx request to cancel subscription same as the order.,88.000000000
+O0000410,R0000066,2026-09-04T22:09:30Z,high- risk flag refund,24.000000000
+O0000446,R0000067,2026-09-09T00:06:14Z,"Finance-approved refund. refund
+canceled subscription",44.780000000
+O0000526,R0000068,2026-09-09T00:07:10Z,Finance-approved refund. Concern: QS76012 – Customer called in saying he accidentally placed the order. He wants to cancel it and do some research first.,26.830000000
+O0000542,R0000069,2026-10-06T19:52:20Z,shipment lost,561.130000000
+O0001893,R0000070,2026-09-14T21:12:12Z,"Finance-approved refund. Cx requested to cancel their subscription and this order as well, so I processed a refund and mentioned that the refund takes 5-7 business days. She agreed.",86.200000000
+O0001924,R0000071,2026-09-14T21:18:54Z,Finance-approved refund. canceled subscription,34.640000000
+O0001944,R0000072,2026-09-12T15:18:07Z,Order canceled,70.280000000
+O0001972,R0000073,2026-09-17T19:35:35Z,Finance-approved refund. out of stock,89.760000000
+O0005204,R0000074,2026-10-01T18:39:38Z,flagged for high risk_cancelled,34.640000000
+O0005103,R0000075,2026-10-02T17:51:29Z,Finance-approved refund. cancelled order as cx request - full refund,76.320000000
+O0005082,R0000076,2026-10-02T17:51:32Z,"Finance-approved refund. refund
+customer requested to cancel she made a new order",66.900000000
+O0005155,R0000077,2026-10-07T16:22:58Z,Finance-approved refund. subscription canceled,17.330000000
+O0005217,R0000078,2026-10-02T17:51:46Z,"Finance-approved refund. The customer requested to cancel this order, saying it was placed by mistake.
+[customer]
+QS80702",67.360000000
+O0005248,R0000079,2026-10-02T17:53:23Z,Finance-approved refund. Pomegranate Extract Capsules 1000mg - Discontinue,47.060000000
+O0005088,R0000080,2026-10-02T17:51:41Z,"Finance-approved refund. Please cancel this order. Did t realize it was hair and scalp. I don’t need it. Please please cancel and refund
+Order # QS80573",65.730000000
+O0005147,R0000081,2026-10-02T17:53:19Z,"Finance-approved refund. refund
+canceled subscription
+Order # QS80632",44.160000000
+O0006272,R0000082,2026-10-08T22:22:19Z,Finance-approved refund. Partial Refund: cannot ship the nasal spray internationally,60.000000000
+O0006327,R0000083,2026-10-08T22:23:46Z,"Finance-approved refund. out of stock Dihydroberberine Capsules
+SKU US-DHB01",62.360000000
+O0006270,R0000084,2026-10-07T20:51:19Z,flagged for high risk of fraud,34.640000000
+O0006350,R0000085,2026-10-08T18:19:35Z,flagged for high risk,147.990000000
+O0006345,R0000086,2026-10-08T16:07:23Z,flagged for high risk,147.990000000
+O0006264,R0000087,2026-10-07T16:23:18Z,"Finance-approved refund. Reason for refund:
+Spoke with the customer. She is requesting to cancel these orders, as they were placed by mistake and charged to the wrong credit card.",40.850000000
+O0006263,R0000088,2026-10-07T16:23:21Z,"Finance-approved refund. Reason for refund:
+Spoke with the customer. She is requesting to cancel these orders, as they were placed by mistake and charged to the wrong credit card.",40.850000000
+O0006299,R0000089,2026-10-08T22:23:40Z,"Finance-approved refund. out of stock Pomegranate Extract Capsules 1000mg
+SKU: US-POM40",53.280000000
+O0006222,R0000090,2026-10-08T22:23:50Z,"Finance-approved refund. out of stock 
+Dihydroberberine Capsules
+SKU US-DHB01",25.170000000
+O0006223,R0000091,2026-10-08T22:23:51Z,"Finance-approved refund. out of stock Dihydroberberine Capsules
+SKU US-DHB01",25.900000000
+O0006292,R0000092,2026-10-08T22:24:00Z,Finance-approved refund. Full Refund: The customer requested to cancel this order because one of the items is out of stock.,164.930000000
+O0013414,R0000093,2026-11-30T17:17:18Z,"Finance-approved refund [ref]. Cancelled Reason
+Other, I found no basis in the literature for your claims about the efficacy of this product.",85.000000000
+O0009070,R0000094,2026-10-26T07:26:44Z,Order canceled,184.890000000
+O0009118,R0000095,2026-10-26T22:39:10Z,"Finance-approved refund. I incorrectly placed an order for NMN 500mg (and signed up for a three-month subscription).  Can you please cancel order #QS84619?  The subscription was cancelled successfully but my account still shows this order as active.  I do not want the 500mg version.
+ 
+I have correctly ordered (and signed up for a 3 month subscription) for NMN 900mg.",101.400000000
+O0009090,R0000096,2026-11-25T20:02:07Z,Finance-approved refund. RTS order,47.950000000
+O0008991,R0000097,2026-10-26T22:25:29Z,"Finance-approved refund. refund - partial
+issue: $5 webteam requested",5.000000000
+O0008996,R0000098,2026-10-26T22:26:05Z,"Finance-approved refund. refund - partial
+issue: $5 webteam requested",5.000000000
+O0009080,R0000099,2026-10-26T22:36:57Z,"Finance-approved refund. refund - partial
+issue: $5 webteam requested",5.000000000
+O0008999,R0000100,2026-10-26T22:36:51Z,"Finance-approved refund. refund - partial
+issue: $5 webteam requested",5.000000000
+O0008992,R0000101,2026-10-26T22:25:42Z,"Finance-approved refund. refund - partial
+issue: $5 webteam requested",5.000000000
+O0009076,R0000102,2026-10-26T22:36:56Z,"Finance-approved refund. refund - partial
+issue: $5 webteam requested",5.000000000
+O0009088,R0000103,2026-10-26T22:37:23Z,"Finance-approved refund. refund - partial
+issue: $5 webteam requested",5.000000000
+O0009081,R0000104,2026-10-26T22:36:58Z,"Finance-approved refund. refund - partial
+issue: $5 webteam requested",5.000000000
+O0009084,R0000105,2026-10-26T16:06:52Z,,0.000000000
+O0009071,R0000106,2026-10-26T16:06:50Z,,0.000000000
+O0010870,R0000107,2026-11-11T21:43:50Z,"Finance-approved refund. refund 
+canceled subscription",44.420000000
+O0010847,R0000108,2026-11-09T23:57:54Z,Finance-approved refund. canceled subscription,44.000000000
+O0010834,R0000109,2026-11-09T23:57:58Z,Finance-approved refund. canceled subscription,33.500000000
+O0010899,R0000110,2026-11-16T15:38:09Z,"Finance-approved refund. refund
+Can you cancel this order and refund my money",44.960000000
+O0011655,R0000111,2026-11-13T16:48:16Z,,0.000000000
+O0012433,R0000112,2026-11-25T20:02:00Z,Finance-approved refund. This product didn't work for me; it had no effect.,46.790000000
+O0012437,R0000113,2026-11-19T22:39:13Z,"Finance-approved refund. I temporarily paused my subscription, however it looks like I got charged for it today. Can I please get that refunded since the subscription is paused until next year?",46.640000000
+O0004162,R0000114,2026-09-27T10:00:33Z,Order canceled,0.000000000
+O0004237,R0000115,2026-10-05T22:54:22Z,Finance-approved refund. Partial Refund:  item out of stock US-GHN50,60.000000000
+O0004171,R0000116,2026-11-16T15:38:14Z,"Finance-approved refund. refund
+I cannot use my supply as they burn my nose!",83.000000000
+O0004139,R0000117,2026-10-07T16:22:19Z,"Finance-approved refund. refund 
+subscription canceled",52.090000000
+O0004102,R0000118,2026-09-28T22:37:45Z,"Finance-approved refund. refund
+canceled subscription",45.860000000
+O0004088,R0000119,2026-10-27T14:08:20Z,"Finance-approved refund. refund
+I purchased ""AHK-CU + GHK-CU Hair Serum Pro"" about a month ago, but I didn't get the intended results. Based on [brand]'s guarantee presented in their website, I would like to request a full refund.",157.810000000
+O0004129,R0000120,2026-10-08T22:24:04Z,Finance-approved refund. Consider this a request to STOP this.  I never intended a subscription.,33.920000000
+O0003727,R0000121,2026-09-24T20:24:05Z,Finance-approved refund. QS79212 – Customer called in to cancel this subscription order because she doesn't want a subscription.,130.900000000
+O0003830,R0000122,2026-10-08T22:23:31Z,Finance-approved refund. Partial Refund: I have purchased a number of items from you and are very happy with them all but your very expensive hair serum has turned my hair blue which I’m obviously very unhappy about.,148.000000000
+O0003861,R0000123,2026-09-24T23:57:10Z,Order canceled,52.450000000
+O0001486,R0000124,2026-09-10T20:47:01Z,Finance-approved refund. out of stock,80.030000000
+O0001481,R0000125,2026-09-10T20:46:31Z,Finance-approved refund. out of stock,45.370000000
+O0001495,R0000126,2026-09-10T20:47:18Z,Finance-approved refund. I've voided the label since the customer requested to cancel.,61.550000000
+O0007399,R0000127,2026-10-19T15:34:33Z,Finance-approved refund. -canceled subscription,43.950000000
+O0007396,R0000128,2026-10-19T15:33:05Z,Finance-approved refund. -canceled subscription,42.220000000
+O0007394,R0000129,2026-10-19T15:34:43Z,Finance-approved refund. -canceled subscription,21.980000000
+O0007362,R0000130,2026-10-21T14:12:32Z,"Finance-approved refund. -full refund
+-canceled subscription",161.140000000
+O0007481,R0000131,2026-10-15T18:15:54Z,Order canceled,0.000000000
+O0007453,R0000132,2026-10-15T18:26:57Z,Order canceled,0.000000000
+O0007503,R0000133,2026-10-21T14:11:05Z,Finance-approved refund. Out of stock,84.400000000
+O0007505,R0000134,2026-10-26T22:47:30Z,Finance-approved refund. Order #QS82991: Customer confirmed by email that they would like a full refund for this order because the Astaxanthin Capsules are out of stock.,122.740000000
+O0007469,R0000135,2026-10-16T20:25:58Z,"Finance-approved refund. QS82955 – The customer called in asking to cancel this order, which had not shipped yet. He wants to cancel because he is waiting for a specific discount from his bank and will place the order again soon.",218.610000000
+O0011803,R0000136,2026-11-16T01:25:00Z,Order canceled,31.800000000
+O0011839,R0000137,2026-11-18T15:49:29Z,Finance-approved refund. canceled subscription,216.430000000
+O0011831,R0000138,2026-11-18T15:47:57Z,Finance-approved refund. canceled subscription,48.000000000
+O0005708,R0000139,2026-10-04T18:45:56Z,Order canceled,158.730000000
+O0005802,R0000140,2026-10-05T23:33:01Z,failed bank card address verification and cvv,32.330000000
+O0005771,R0000141,2026-10-05T23:21:54Z,flagged as high risk for fraud,73.820000000
+O0005765,R0000142,2026-10-05T22:56:29Z,Finance-approved refund. canceled subscription,105.960000000
+O0010763,R0000143,2026-11-07T07:15:34Z,Order canceled,0.000000000
+O0010720,R0000144,2026-11-25T20:01:39Z,"Finance-approved refund. I did not order NMN 900miligrams as automatic re-order, please cancel that subscription.
+This is the second time I have communicated this.",58.640000000
+O0010729,R0000145,2026-11-09T23:58:07Z,"Finance-approved refund. This was a fraud order please do not accept any more orders from my account
+canceled subscription",157.250000000
+O0014116,R0000146,2026-11-29T00:57:03Z,Order canceled,138.500000000
+O0014240,R0000147,2026-11-29T17:02:33Z,Order canceled,27.290000000
+O0014191,R0000148,2026-11-30T17:17:36Z,Finance-approved refund [ref]. canceled subscription,46.290000000
+O0003571,R0000149,2026-09-24T20:25:37Z,Finance-approved refund. The customer saw no results or improvement from the product and is requesting a refund for this order. We have also canceled her subscription.,84.800000000
+O0003611,R0000150,2026-09-23T21:48:30Z,order flagged for high risk - shipment cancelled,152.910000000
+O0003651,R0000151,2026-09-24T20:25:41Z,"Finance-approved refund. refund
+change mind",40.000000000
+O0003563,R0000152,2026-09-24T20:14:49Z,Finance-approved refund. canceled subscription,47.690000000
+O0002044,R0000153,2026-09-24T20:25:40Z,"Finance-approved refund. Order #QS77530 – The customer requested a replacement for this order because she said she received the wrong product. She wants the Urolithin A Pro, but it's still out of stock, so we will process a refund instead. The customer agreed.",72.720000000
+O0002100,R0000154,2026-09-14T21:18:50Z,Finance-approved refund. customer requested to cancel,87.870000000
+O0001986,R0000155,2026-09-13T02:40:22Z,Order canceled,58.490000000
+O0001995,R0000156,2026-09-14T21:18:52Z,Finance-approved refund. cancel order as per customer requested,85.650000000
+O0001994,R0000157,2026-09-14T21:19:29Z,"Finance-approved refund. canceled subscription
+refund",46.750000000
+O0002047,R0000158,2026-09-22T20:08:33Z,"Finance-approved refund. full refund
+Hello, 
+I would like to return the products for a full refund it has given us a reaction.",130.030000000
+O0003040,R0000159,2026-09-20T00:03:43Z,Order canceled,20.200000000
+O0003000,R0000160,2026-09-19T16:22:11Z,Order canceled,134.550000000
+O0002935,R0000161,2026-09-22T20:09:28Z,Finance-approved refund. canceled subscription,25.460000000
+O0001766,R0000162,2026-09-11T17:41:00Z,suspicious ordering pattern,375.000000000
+O0001769,R0000163,2026-09-11T17:42:18Z,suspicious ordering pattern / non-responsive customer,375.000000000
+O0001849,R0000164,2026-09-15T18:40:18Z,suspicious/risk order,17.420000000
+O0001777,R0000165,2026-09-16T23:33:56Z,Finance-approved refund. Sorry but I did not authorize this. This makes my scalp super itchy.,46.640000000
+O0004455,R0000166,2026-10-19T15:33:43Z,"Finance-approved refund. Customer reported a skin breakout following use of the serum, applied as a pea-sized amount twice daily. Customer had previously experienced a breakout on the chin from the GHK-Cu cream and reported the serum produced a similar result. Customer attributed the reaction to her own sensitivity to topical oils rather than to the batch.",76.800000000
+O0004533,R0000167,2026-09-30T19:22:47Z,"Finance-approved refund. refund
+canceled subscription",59.920000000
+O0004618,R0000168,2026-09-30T19:23:00Z,"Finance-approved refund. refund
+Good morning, I received a tracking number but I have not placed an order for hair & Scalp serum. Can you please help me cancel any orders under my name.  I appreciate it.",52.750000000
+O0006531,R0000169,2026-10-12T16:33:56Z,"Finance-approved refund. Order # QS82015
+I meant to skip this shipment because I still have some of my previous supply left.  refund",113.620000000
+O0006610,R0000170,2026-10-12T16:33:49Z,"Finance-approved refund. Order #QS82096: The customer called to cancel her recent order because she is not ready to purchase it yet. I let her know the refund will take 5–7 business days to process, and she agreed.",75.520000000
+O0004766,R0000171,2026-09-29T11:56:11Z,Order canceled,45.440000000
+O0004760,R0000172,2026-10-27T00:44:16Z,"Finance-approved refund. QS80246
+$201.87
+RTS items, cx return this order:
+Return reason: Other
+Note: No longer needed",201.870000000
+O0004761,R0000173,2026-10-19T15:32:54Z,Finance-approved refund. I tried it and I do not like it .,49.680000000
+O0004808,R0000174,2026-10-26T22:51:39Z,"Finance-approved refund. I used the product exactly as directed, but unfortunately, I have not noticed any significant results. Additionally, the serum caused irritation to my scalp, which ultimately led me to discontinue use.",126.690000000
+O0004711,R0000175,2026-09-30T19:22:42Z,Finance-approved refund. Order # QS80198: The customer has multiple subscriptions. He requested that we cancel this shipment and his subscription as well.,121.620000000
+O0005413,R0000176,2026-10-02T06:39:28Z,Order canceled,38.600000000
+O0005309,R0000177,2026-11-10T23:02:56Z,Finance-approved refund. RTS item Tiktok order,32.330000000
+O0005412,R0000178,2026-10-02T06:34:27Z,Order canceled,38.600000000
+O0005383,R0000179,2026-10-02T17:53:59Z,Finance-approved refund. canceled subscription,25.560000000
+O0005392,R0000180,2026-10-02T17:54:04Z,"Finance-approved refund. Please cancel order qs80876. I will be away and cannot receive order
+Order # QS80876
+refund",88.840000000
+O0005319,R0000181,2026-10-03T20:57:52Z,flagged high risk for fraud,17.120000000
+O0003268,R0000182,2026-09-28T18:04:35Z,"Finance-approved refund. The customer insisted on applying the Buy 2, Get 1 Free promotion to this order.",17.680000000
+O0003267,R0000183,2026-09-21T18:59:00Z,flagged for high risk of fraud,20.000000000
+O0003327,R0000184,2026-09-22T01:49:37Z,flagged for high risk of fraud,20.000000000
+O0001207,R0000185,2026-09-07T15:45:44Z,Order canceled,54.560000000
+O0001061,R0000186,2026-09-07T00:55:26Z,Order canceled,68.860000000
+O0001096,R0000187,2026-09-09T00:06:59Z,Finance-approved refund. out of stock,40.500000000
+O0001171,R0000188,2026-09-07T22:33:04Z,high fraud risk,152.910000000
+O0001164,R0000189,2026-09-07T22:35:51Z,refunded for high risk,152.910000000
+O0001168,R0000190,2026-09-07T22:21:02Z,suspected fraudulent order,34.800000000
+O0001185,R0000191,2026-09-08T23:48:37Z,"Finance-approved refund. partial refund
+I request immediate action from your company:
+Either ship all three lotions and refund me for the full price of the third",108.000000000
+O0001173,R0000192,2026-09-07T22:43:49Z,refunded for high fraud risk,152.910000000
+O0008290,R0000193,2026-10-27T18:36:18Z,"Finance-approved refund. refund
+canceled order- customer change mind",92.290000000
+O0008342,R0000194,2026-10-26T22:41:10Z,Finance-approved refund. -canceled subscription,48.620000000
+O0008394,R0000195,2026-10-27T21:33:03Z,"Finance-approved refund. QS83889: The customer received the wrong item (fulfilled by Amazon) and sent a photo as proof. I offered a replacement, but the customer declined because he will be out of town soon. He requested a full refund for this order.",156.880000000
+O0008318,R0000196,2026-10-26T23:00:54Z,Finance-approved refund. duplicate subscription customer requested to cancel,70.470000000
+O0011964,R0000197,2026-11-18T15:48:36Z,Finance-approved refund. I would like to return my product.  The GHK-CU face  cream.  I do not understand why it now comes from Amazon   Please cancel my subscription and tell me how to send back the one I just received.,42.540000000
+O0011972,R0000198,2026-11-18T15:48:41Z,"Finance-approved refund. canceled subscription
+I want to CANCEL this subscription. No more mailings.  Stop",43.660000000
+O0011979,R0000199,2026-11-18T15:49:13Z,"Finance-approved refund. the frequency was too often, and she and her husband weren’t using it fast enough. She may restart the subscription once she uses up what she has.",140.580000000
+O0011997,R0000200,2026-11-18T15:48:58Z,"Finance-approved refund. Please cancel all future orders! You are supposed to send only every 90 days but have decided to do more.
+Cancel ALL subscriptions.
+I will refuse any more that are sent to me!",130.770000000
+O0011993,R0000201,2026-11-19T22:39:19Z,Finance-approved refund. I would like to return the GHK-Cu AHK-Cu Hair & Scalp Serum you just shipped me. It was delivered today on November 17. This product does not work. And I did not sign up for a subscription. I’m not sure how you keep charging my card and sending me products every three months.,158.360000000
+O0011998,R0000202,2026-11-18T15:49:26Z,"Finance-approved refund. Please cancel all future orders! You are supposed to send only every 90 days but have decided to do more.
+Cancel ALL subscriptions.
+I will refuse any more that are sent to me!",201.880000000
+O0011985,R0000203,2026-11-18T15:48:45Z,Finance-approved refund. canceled subscription,44.240000000
+O0012046,R0000204,2026-11-18T15:48:23Z,Finance-approved refund. requested to cancel this order,43.720000000
+O0013507,R0000205,2026-11-26T03:10:35Z,Order canceled,74.500000000
+O0012654,R0000206,2026-11-19T17:13:43Z,Order canceled,0.000000000
+O0012542,R0000207,2026-11-19T02:40:26Z,Order canceled,0.000000000
+O0012609,R0000208,2026-11-20T17:36:38Z,"Finance-approved refund. canceled subscription
+refund
+Id like to cancel the order that was just placed. Dont need it.",46.750000000
+O0012622,R0000209,2026-11-20T17:36:40Z,"Finance-approved refund. canceled subscription
+refund
+Can you cancel my order? It was made in error.",43.300000000
+O0003423,R0000210,2026-09-22T06:13:52Z,Order canceled,55.380000000
+O0003417,R0000211,2026-11-10T23:02:14Z,"Finance-approved refund. QS78902
+$47.91
+Return reason: Other·Note: No longer needed",47.910000000
+O0003378,R0000212,2026-10-19T15:33:47Z,Finance-approved refund. canceled subscription,51.800000000
+O0003407,R0000213,2026-09-22T20:09:38Z,Finance-approved refund. canceled subscription,48.120000000
+O0003377,R0000214,2026-09-22T20:09:47Z,Finance-approved refund. canceled subscription,113.620000000
+O0010273,R0000215,2026-11-12T21:24:14Z,Finance-approved refund. I would like to return the face serum I received yesterday. Both opened have decided it not for me Im too old and wrinkly for this product. I have discussed with my dermatologist.,64.870000000
+O0009601,R0000216,2026-11-03T15:18:25Z,Finance-approved refund. -subscription canceled,47.960000000
+O0009604,R0000217,2026-11-04T22:12:22Z,"Finance-approved refund. [QS85109]: The customer canceled her hair serum subscription and requested a refund for her most recent order. She will keep the product and will not receive any future shipments or charges.
+Reason for Refund:
+* Product fit: The customer said the serum she received isn’t what she needs. She specifically wanted a version that contains AHK-Cu.
+* Pricing: The customer noted that the version she wants is available, but it’s very expensive.",48.010000000
+O0009636,R0000218,2026-11-03T15:18:03Z,"Finance-approved refund. Order QS85141 ($80.00) was a recurring subscription charge (NMN Powder and NAD + Resveratrol Capsules). The customer called twice and left voicemails asking to cancel and get a refund. She thought she had already canceled, no longer wants the product and has switched to another company.",80.000000000
+O0009592,R0000219,2026-11-03T15:18:05Z,Finance-approved refund. The Dihydroberberine Capsules are out of stock. The customer chose to cancel the whole order and asked for a full refund.The order was canceled before shipping.,60.280000000
+O0009581,R0000220,2026-11-04T17:16:01Z,Finance-approved refund. QS85086,47.630000000
+O0005567,R0000221,2026-11-03T15:18:16Z,"Finance-approved refund. refund
+subscription cacneled",48.070000000
+O0005570,R0000222,2026-10-07T16:21:56Z,"Finance-approved refund. customer message:
+I didn't  sign up for a subscription.  Please cancel this order. I hate the hair serum and don't use it.",90.740000000
+O0005638,R0000223,2026-10-08T22:23:36Z,"Finance-approved refund. -QS81121
+I do not like your product",47.910000000
+O0005510,R0000224,2026-10-08T18:11:15Z,"Finance-approved refund. [customer]
+refund
+He's saying he never meant to place this order — he thinks it's an unintended recharge tied to something from July, most likely a subscription he didn't realize was active.
+Due to the order amount, we requested a delivery refusal so the package returns to our warehouse",375.000000000
+O0005568,R0000225,2026-10-19T15:34:26Z,Finance-approved refund. -canceled subscription,79.630000000
+O0005503,R0000226,2026-10-05T22:57:00Z,Finance-approved refund. canceled subscription,59.250000000
+O0004310,R0000227,2026-09-30T19:22:26Z,"Finance-approved refund. refund
+canceled subscription",43.500000000
+O0004301,R0000228,2026-09-30T19:22:29Z,"Finance-approved refund. refund
+canceled subscription
+QS79787",42.040000000
+O0004288,R0000229,2026-09-28T22:37:38Z,"Finance-approved refund. Cancelled Reason
+I no longer use the product",44.170000000
+O0013299,R0000230,2026-11-24T19:17:27Z,flagged for card and shipping risk,185.020000000
+O0013264,R0000231,2026-11-25T20:01:53Z,"Finance-approved refund. Requesting a full refund for order QS88816 ([customer]). The customer canceled his subscription right after being charged, since he already has 2 unused bottles and no longer lives at the shipping address. The order is fulfilled by Amazon and had already shipped, so it couldn't be canceled. Thank you!",47.080000000
+O0013247,R0000232,2026-11-25T20:01:25Z,"Finance-approved refund. Requesting a full refund for order QS88800 ([customer], [email]), $47.63.
+
+Reason: The customer emailed to cancel his subscription and then canceled it in the app, but was still charged for this order. His subscription is now confirmed canceled. The order is fulfilled by Amazon and already shipped, so it couldn't be canceled.",0.000000000
+O0013271,R0000233,2026-11-24T16:28:11Z,"Finance-approved refund. Requesting a full refund for order QS88824 ([customer], [email]), $33.76.
+
+Reason: The customer says the order was placed by accident while browsing Facebook, and he doesn't want the product. The order is fulfilled by Amazon and can't be canceled, so it may still be delivered.
+
+Thank you!
+[agent]",33.760000000
+O0009300,R0000234,2026-10-28T22:11:22Z,Finance-approved refund. subscription canceled,40.000000000
+O0009326,R0000235,2026-10-28T22:11:20Z,"Finance-approved refund. subscription canceled
+refund",46.920000000
+O0009391,R0000236,2026-11-19T22:39:21Z,Finance-approved refund. Price diff. cx requested,125.760000000
+O0007591,R0000237,2026-11-10T23:02:48Z,"Finance-approved refund. Requesting a full refund for order QS83076 ([customer], [email]).
+The order (1x AHK-Cu + GHK-Cu Hair Serum Pro) shipped on October 16, 2026 via Amazon Logistics and was returned to sender. The customer canceled their subscription (#[id]) on October 16, 2026, at 12:10 AM ET, the same day the order shipped. Since the subscription is canceled, we’re refunding this order instead of reshipping it.",157.400000000
+O0007557,R0000238,2026-10-21T14:11:11Z,"Finance-approved refund. Hello, can you please send a return label for the order #QS83043  I can not use the product because allergic reaction",47.040000000
+O0007608,R0000239,2026-11-17T23:38:55Z,Finance-approved refund. -requested to return,74.620000000
+O0007537,R0000240,2026-11-11T19:59:21Z,Order canceled,25.130000000
+O0007536,R0000241,2026-10-19T15:34:18Z,"Finance-approved refund. refund
+-canceled subscription",169.600000000
+O0007602,R0000242,2026-10-16T21:53:30Z,flagged for risk of fraud - shipment cancelled,152.910000000
+O0010970,R0000243,2026-11-10T20:14:27Z,Finance-approved refund. canceled subscription,318.940000000
+O0011028,R0000244,2026-11-09T16:09:52Z,Order canceled,7.960000000
+O0011059,R0000245,2026-11-09T23:39:56Z,flagged for high risk,282.480000000
+O0010979,R0000246,2026-11-09T23:57:53Z,Finance-approved refund. canceled subscription,40.800000000
+O0010941,R0000247,2026-11-12T21:24:19Z,"Finance-approved refund. -refund the 1 bottle price customer insisted to avaial the 3rd bottle for free
+-partial refund",40.800000000
+O0012326,R0000248,2026-11-17T15:10:19Z,Order canceled,0.000000000
+O0012311,R0000249,2026-11-18T15:48:18Z,"Finance-approved refund. Requesting a full refund for order QS87855 ([customer], [email]), $84.80.
+
+Reason: The customer called right after being charged for her GHK-Cu Lotion subscription order and asked to cancel before it ships. Her subscription has been canceled.
+
+Thank you!
+[agent]",84.800000000
+O0012287,R0000250,2026-11-18T15:47:44Z,Finance-approved refund. -canceled subscription,156.840000000
+O0001364,R0000251,2026-09-10T20:46:27Z,Finance-approved refund. out of stock,36.750000000
+O0001310,R0000252,2026-09-09T00:07:39Z,"Finance-approved refund. QS76796 – Customer had a concern about this order, as the Buy 2, Get 1 Free promo didn't apply. I explained the reasons to her:
+
+First, she placed the orders at subscription pricing.
+
+Second, she added the BACK30 discount code.
+
+However, to make it fair, I let her know we will refund the amount she paid for the Liposomal Spermidine Capsules, SKU US-LS101, which was the lowest-priced item among the 3 she checked out with.  - Partial Refund",30.320000000
+O0001427,R0000253,2026-09-08T20:41:03Z,Order canceled,105.110000000
+O0002778,R0000254,2026-09-24T20:08:54Z,Finance-approved refund. canceled subscription,29.450000000
+O0002882,R0000255,2026-10-26T22:38:00Z,"Finance-approved refund. refund
+Please cancel . PEA Pro has done nothing for me. No changes in energy. Please refund my order and let me know if you need the bottles returned.
+Thank you,",77.540000000
+O0002807,R0000256,2026-09-22T20:09:43Z,Finance-approved refund. Discontinue Product,57.600000000
+O0000339,R0000257,2026-09-09T00:04:32Z,"Finance-approved refund. I received the below item and it is not for me, as it is too strong for my sensitive scalp.",153.430000000
+O0003970,R0000258,2026-09-25T17:19:21Z,flagged for high risk,21.350000000
+O0004028,R0000259,2026-09-28T18:04:59Z,"Finance-approved refund. refund
+I just placed this order and could I actually cancel it? I found a different product I’d like to try.",63.400000000
+O0004047,R0000260,2026-10-07T16:23:19Z,"Finance-approved refund. Product: Lotion (bought on a buy 2, get 1 free deal)
+Lot #: DK25-GHK50-6 (all 3 bottles)
+Expiration: 2 bottles expire 09/2028. 1 bottle (the opened one) expired 09/20/2026.
+Concerns:
+The lotion doesn't moisturize and leaves a white cast that's hard to rub in.
+Cx request for a full refund",216.750000000
+O0004064,R0000261,2026-10-05T22:56:40Z,"Finance-approved refund. refund : QS79550
+reason: 
+Hi, I would like to return my product. It has caused me to break out.",85.400000000
+O0011366,R0000262,2026-11-11T14:08:10Z,Order canceled,113.130000000
+O0011275,R0000263,2026-11-24T16:27:55Z,"Finance-approved refund. I would like to cancel and return my order. After more research I learned this type of supplement affects homeostasis, which I am not interested in.  
+I have received the package and it is unopened. Can I please return and receive a refund?",64.920000000
+O0008447,R0000264,2026-10-28T21:18:22Z,Finance-approved refund. I received the skin cream today. Unfortunately I cannot tolerate the smell and it left an uncomfortable cooling sensation on my skin.,28.140000000
+O0008461,R0000265,2026-10-23T21:46:00Z,Canceled subscription.,59.500000000
+O0008459,R0000266,2026-10-27T21:32:52Z,"Finance-approved refund. SHIPPING COST 
+PARTIAL REFUND",5.990000000
+O0008572,R0000267,2026-10-26T22:37:36Z,"Finance-approved refund. refund - partial
+issue: $5 webteam requested",5.000000000
+O0008565,R0000268,2026-10-26T22:37:35Z,"Finance-approved refund. refund - partial
+issue: $5 webteam requested",5.000000000
+O0007182,R0000269,2026-11-10T23:02:33Z,"Finance-approved refund. QS82667
+RTS Item: GHK-Cu Copper Peptide Face & Neck Serum
+SKU US-CPD01",33.990000000
+O0007203,R0000270,2026-10-18T19:55:57Z,Finance-approved refund. cx request to cancel this order,79.500000000
+O0007208,R0000271,2026-10-15T17:05:14Z,"Finance-approved refund. refund
+change mind
+I made this in error. Please cancel and do not charge this. Thanks.",23.120000000
+O0007175,R0000272,2026-10-21T14:10:18Z,Finance-approved refund. I don’t like the way it makes my hair feel.,38.150000000
+O0007089,R0000273,2026-10-15T17:05:12Z,"Finance-approved refund. canceled order done- as per customer requested
+refund",94.830000000
+O0007115,R0000274,2026-10-28T21:18:19Z,Finance-approved refund. subscription canceled,51.090000000
+O0005857,R0000275,2026-10-08T22:23:15Z,Finance-approved refund. Subscription cancelled — customer was unaware the item was enrolled in a recurring subscription.,161.770000000
+O0005877,R0000276,2026-10-05T22:57:37Z,Finance-approved refund. QS81360: The customer called in to ask for a refund for this order. She wasn't aware that she had ordered it through a subscription.,42.800000000
+O0005910,R0000277,2026-10-08T22:23:09Z,"Finance-approved refund. QS81392 – $142.89. The customer called in to request a full refund for this order. She said she didn't know she was on a subscription, and it doesn't fit her budget right now. She is willing to return the items.",142.890000000
+O0012716,R0000278,2026-11-23T17:25:54Z,Finance-approved refund. Cancel the order and I will order 3 bottles myself.  Thanks,116.430000000
+O0012756,R0000279,2026-11-30T17:15:52Z,Finance-approved refund [ref]. I stopped using the product as it doesn't fit to my hair. And I forgot to cancel my Subscription so I just received my next product.,163.170000000
+O0012774,R0000280,2026-11-24T16:27:59Z,Finance-approved refund. I just received an email about more hair serum and face lotion shipping I do not want to be in a subscription I am still trying the first order. How can this be cancelled and refunded,121.520000000
+O0012731,R0000281,2026-11-24T16:27:50Z,"Finance-approved refund. reason: Please cancel this. I do like the product, but do not like how I don't get a reminder email before you lrocess my order. 
+I'd like this order refunded and to cancel the entire subscription.",95.150000000
+O0012790,R0000282,2026-11-24T16:28:02Z,"Finance-approved refund. partial refund
+shipping cost",13.690000000
+O0001623,R0000283,2026-09-14T21:03:39Z,"Finance-approved refund. canceled subscription
+refund",17.320000000
+O0001683,R0000284,2026-09-10T13:51:50Z,Order canceled,48.150000000
+O0001718,R0000285,2026-09-11T02:16:49Z,Order canceled,54.670000000
+O0001658,R0000286,2026-11-10T23:02:40Z,"Finance-approved refund. Reason: Customer has been receiving a 90-day supply every month and already has several unused boxes. They also reported not feeling the product’s effects. Customer’s subscription has been canceled,",61.460000000
+O0001656,R0000287,2026-09-14T21:05:39Z,Finance-approved refund. canceled subscription,46.640000000
+O0001682,R0000288,2026-09-10T13:51:24Z,Order canceled,54.560000000
+O0009461,R0000289,2026-10-29T05:16:03Z,Order canceled,169.950000000
+O0009433,R0000290,2026-10-29T16:57:49Z,"Finance-approved refund. Customer [customer]  left a voicemail saying she did not authorize the subscription charge, doesn’t remember signing up for a subscription, and doesn’t want the product. She asked for everything to be canceled.",129.000000000
+O0009414,R0000291,2026-11-19T22:39:16Z,"Finance-approved refund. canceled subscription
+ 
+The package is unopened.
+I can open it up to get that number, but didn't want to open in in case it voided the refund.",90.950000000
+O0009438,R0000292,2026-11-03T15:18:08Z,Finance-approved refund. subscription canceled,48.070000000
+O0009511,R0000293,2026-11-18T15:48:50Z,"Finance-approved refund. refund
+Lot: DK26-PL103-06
+How do I get a refund under your 30 day guarantee program? Order # QS85016. Unfortunately my stomach won't tolerate the product so I had to discontinue use.",33.150000000
+O0012180,R0000294,2026-11-18T06:45:29Z,Finance-approved refund. I’d like to cancel my recent order. My order number is QS87720. I didn’t realise the shipping cost was so expensive.,142.470000000
+O0012146,R0000295,2026-11-27T21:18:54Z,Finance-approved refund [ref]. The stuff burns my head on top of. I never ordered a subscription so please cancel my order.,159.840000000
+O0012140,R0000296,2026-11-17T23:45:01Z,Finance-approved refund. canceled subscription item: GHK-Cu Copper Peptide Hair & Scalp Serum,47.920000000
+O0012123,R0000297,2026-11-18T15:48:01Z,Finance-approved refund. -still have enough stock,56.000000000
+O0012211,R0000298,2026-11-16T19:21:58Z,Order canceled,70.000000000
+O0012177,R0000299,2026-11-16T19:27:49Z,Order canceled,95.260000000
+O0002717,R0000300,2026-09-18T21:29:58Z,flagged for high risk,12.890000000
+O0002634,R0000301,2026-09-19T00:48:29Z,Finance-approved refund. canceled subscription,22.000000000
+O0002670,R0000302,2026-09-19T00:49:04Z,Finance-approved refund. cancel subscription and order,162.430000000
+O0002625,R0000303,2026-09-22T20:08:48Z,"Finance-approved refund. refund
+canceled subscription",64.490000000
+O0002747,R0000304,2026-09-17T22:44:44Z,Order canceled,64.060000000
+O0002711,R0000305,2026-09-17T21:41:19Z,Order canceled,67.630000000
+O0010332,R0000306,2026-11-04T04:41:51Z,Order canceled,46.030000000
+O0010309,R0000307,2026-11-04T22:12:26Z,Finance-approved refund. cancel order change mind,61.150000000
+O0009202,R0000308,2026-11-04T22:12:23Z,Finance-approved refund. a replacement due to shipping address cannot be fulfilled since this item is o/s,24.000000000
+O0009258,R0000309,2026-10-28T19:32:10Z,flagged for risk by shopify,815.850000000
+O0009229,R0000310,2026-10-28T21:18:23Z,Finance-approved refund. out of stock,30.230000000
+O0009160,R0000311,2026-11-02T18:19:33Z,"Finance-approved refund. The customer wants to cancel his subscription but couldn’t do it himself. When I checked, the subscription is under [email], and he can’t access that email because his actual email is [email]. We canceled the subscription for him.
+
+He wants to return his last shipment, order QS84662 (Oct 26), because he didn’t know he was on a subscription. I told him we can only refund that last order. QS68885 (Jul 26) is past our 30-day money-back guarantee, so it can’t be refunded. He understood and agreed.",163.540000000
+O0006059,R0000312,2026-11-18T15:49:06Z,"Finance-approved refund. Hello. I've been using the [brand] ghkcu scalp serum for about four months the now but I haven't seen positive results. I would like to return my unopened product and get a refund. 
+ 
+Okay thank you. I have four boxes of unopened product.",46.830000000
+O0006148,R0000313,2026-10-12T16:34:03Z,"Finance-approved refund. QS81631 – The customer called about this order. He said the product irritated his scalp, causing mild inflammation and itching, so he wants a refund.
+
+GHK-Cu + AHK-Cu Shampoo
+AHK-CU + GHK-CU Hair Serum Pro",174.930000000
+O0006025,R0000314,2026-10-13T17:51:37Z,Order canceled,0.000000000
+O0006109,R0000315,2026-10-06T19:26:15Z,high risk for fraud,34.640000000
+O0006110,R0000316,2026-10-06T09:44:38Z,Order canceled,51.750000000
+O0006688,R0000317,2026-10-21T14:09:36Z,"Finance-approved refund. refund
+canceled subscription",160.950000000
+O0006706,R0000318,2026-11-10T23:02:37Z,"Finance-approved refund. Reason: Customer has been receiving a 90-day supply every month and already has several unused boxes. They also reported not feeling the product’s effects. Customer’s subscription has been canceled,",61.740000000
+O0006681,R0000319,2026-10-15T17:05:11Z,Finance-approved refund. Huperzine-A Tablets - Discontinue,36.640000000
+O0006720,R0000320,2026-11-17T23:11:37Z,"Finance-approved refund. Requesting a full refund for order QS82206 ([customer], [email]).
+
+The October subscription order (1x GHK-Cu Copper Peptide Face & Neck Serum) shipped on October 13, 2026 via USPS and was returned to sender. We emailed the customer to choose between a reship to her PO Box or a refund, and she requested a refund. Her subscription has also been canceled, so there are no future charges.
+
+Thank you!
+[agent]",44.170000000
+O0006757,R0000321,2026-10-10T18:23:12Z,Order canceled,60.180000000
+O0006690,R0000322,2026-10-14T16:42:51Z,"Finance-approved refund. Order # QS82177
+refund 
+Please cancel this order thank you",160.770000000
+O0003051,R0000323,2026-09-22T20:08:44Z,"Finance-approved refund. refund
+please refund me, i only wanted to purchase the item without having a subcription",46.640000000
+O0003141,R0000324,2026-09-20T16:10:24Z,Order canceled,55.560000000
+O0003148,R0000325,2026-10-08T22:22:28Z,Finance-approved refund. QS78633 – The customer called in to request a refund for the Syn-Ake Peptide Face Cream (SKU: US-SYF50). He is hesitant to use it because the ingredients don't include copper peptide.,70.000000000
+O0003052,R0000326,2026-09-22T20:08:38Z,"Finance-approved refund. refund
+please refund me, i only wanted to purchase the item without having a subcription",46.640000000
+O0003072,R0000327,2026-09-22T20:09:41Z,"Finance-approved refund. partial refund
+shipping cost",5.280000000
+O0000725,R0000328,2026-09-22T20:08:19Z,"Finance-approved refund. QS76211 — For this order, we processed a replacement last 9/15/26 due to a color change. The customer received the same brownish-green color of our GHK-Cu Copper Peptide Neck & Face Serum and is not confident using it, even though I already discussed with her the reason and that it's completely normal. Since we cannot process any further replacement for this order, the customer agreed to a refund.",34.960000000
+O0000747,R0000329,2026-09-14T21:19:25Z,"Finance-approved refund. As a courtesy, since we would like to keep this customer, instead of a free bottle of NAD+ Resveratrol Capsules, he would like at least a 20% refund from this order.",23.600000000
+O0000688,R0000330,2026-09-07T21:49:33Z,"refunded for suspected fraud - unfortunately, order was shipped FBA - email blocked from checking out in the future",44.150000000
+O0000626,R0000331,2026-09-07T21:35:25Z,Cancelled for Fraud,166.460000000
+O0000712,R0000332,2026-09-09T00:06:22Z,Finance-approved refund. canceled subscription,43.500000000
+O0000675,R0000333,2026-09-09T00:06:51Z,Finance-approved refund. out of stock,42.440000000
+O0000690,R0000334,2026-09-08T23:26:24Z,Finance-approved refund. canceled doesnt like Precursor,74.220000000
+O0000751,R0000335,2026-09-08T23:44:10Z,Finance-approved refund. -change mind,91.950000000
+O0013084,R0000336,2026-11-24T16:27:42Z,"Finance-approved refund. Requesting a full refund for order QS88636 ([customer], [email]), $155.76. The customer called to cancel because he already had a similar product on hand. The order was canceled before shipping. Thank you!",155.760000000
+O0013162,R0000337,2026-11-25T20:01:45Z,Finance-approved refund. canceled subscription,51.720000000
+O0013142,R0000338,2026-11-24T16:27:37Z,"Finance-approved refund. The customer called about a month and a half ago to cancel her subscription and was told it was canceled, but she was charged again for these orders. Her subscription is now confirmed canceled.
+Thank you! [agent]",84.800000000
+O0014045,R0000339,2026-11-29T18:35:28Z,Order canceled,27.770000000
+O0013948,R0000340,2026-12-01T20:21:47Z,Order canceled,0.000000000
+O0013988,R0000341,2026-11-30T17:17:41Z,Finance-approved refund [ref]. Hello I would like to return an item that was just delivered.  Before you sent the reminder you took payment before I could cancel. Package is unopened. Please advise. Thank you!,42.540000000
+O0014047,R0000342,2026-11-28T17:08:12Z,Order canceled,27.920000000
+O0013956,R0000343,2026-11-28T04:39:39Z,Order canceled,90.950000000
+O0008677,R0000344,2026-10-26T22:37:33Z,"Finance-approved refund. refund - partial
+issue: $5 webteam requested",5.000000000
+O0008616,R0000345,2026-11-24T16:27:36Z,"Finance-approved refund. The customer called about a month and a half ago to cancel her subscription and was told it was canceled, but she was charged again for these orders. Her subscription is now confirmed canceled.
+
+Thank you!
+[agent]",84.800000000
+O0008662,R0000346,2026-10-26T22:37:40Z,"Finance-approved refund. refund - partial
+issue: $5 webteam requested",5.000000000
+O0008706,R0000347,2026-10-26T22:23:19Z,"Finance-approved refund. refund - partial
+issue: $5 webteam requested",5.000000000
+O0008590,R0000348,2026-10-26T22:37:39Z,"Finance-approved refund. refund - partial
+issue: $5 webteam requested",5.000000000
+O0008704,R0000349,2026-10-26T22:21:40Z,"Finance-approved refund. refund - partial
+issue: $5 webteam requested",5.000000000
+O0011436,R0000350,2026-11-18T15:49:02Z,"Finance-approved refund. refund
+Can you please cancel the below order?
+I was happy to proceed until I noticed the delivery charge.",180.930000000
+O0011526,R0000351,2026-11-16T15:38:01Z,Finance-approved refund. canceled subscription,44.160000000
+O0002303,R0000352,2026-09-17T19:34:32Z,"Finance-approved refund. Cancelled Reason
+I no longer use the product",47.200000000
+O0002406,R0000353,2026-09-15T20:14:51Z,Order canceled,59.350000000
+O0002358,R0000354,2026-09-15T21:53:24Z,refunded for high risk,21.350000000
+O0002323,R0000355,2026-09-16T23:34:16Z,Finance-approved refund. canceled subscription,159.470000000
+O0002259,R0000356,2026-09-16T23:34:28Z,"Finance-approved refund. refund
+duplicate subscription",107.130000000
+O0002352,R0000357,2026-09-19T00:48:55Z,"Finance-approved refund. Cancelled Reason
+I no longer use the product",22.060000000
+O0010580,R0000358,2026-11-12T21:24:07Z,Finance-approved refund. Hello. I've been using the [brand] ghkcu scalp serum for about four months the now but I haven't seen positive results. I would like to return my unopened product and get a refund.,46.830000000
+O0010688,R0000359,2026-11-11T20:12:30Z,Order canceled,41.130000000
+O0010582,R0000360,2026-11-09T16:22:45Z,"Finance-approved refund. still have enough stock
+cancel subscription
+refund",91.560000000
+O0011134,R0000361,2026-11-12T21:24:16Z,"Finance-approved refund. canceled subscription
+refund",17.200000000
+O0011171,R0000362,2026-11-10T23:02:28Z,"Finance-approved refund. Requesting a full refund for order QS86700.
+
+Customer: [customer] ([company])
+Email: [email]
+Product: NMN ([brand] subscription)
+Reason: Customer requested cancellation. They had been receiving a 90-day supply every month and already have several unused boxes. They also reported not feeling the product’s effects. The November subscription order and the subscription have both been canceled.
+Shipping: The order was marked shipped on November 10, but the shipping department has confirmed the shipment was canceled.",61.740000000
+O0011198,R0000363,2026-11-16T15:38:22Z,Finance-approved refund. I used it once yesterday and again this morning and am horrified that the product has turned my blonde hair blue.  I would like to return it.,113.620000000
+O0006437,R0000364,2026-11-10T23:02:54Z,Finance-approved refund. Return item Tiktok order,53.560000000
+O0006401,R0000365,2026-10-12T16:33:41Z,"Finance-approved refund. refund
+canceled susbcription",46.290000000
+O0006427,R0000366,2026-10-08T18:25:22Z,flagged for high risk,34.640000000
+O0006426,R0000367,2026-10-12T16:33:42Z,"Finance-approved refund. refund
+Could you please cancel this order? I ordered the wrong item. Thank you.",39.990000000
+O0006366,R0000368,2026-10-08T18:20:30Z,flagged for high risk,221.970000000
+O0006429,R0000369,2026-10-08T18:27:29Z,flagged for high risk,34.640000000
+O0006372,R0000370,2026-10-08T22:23:55Z,"Finance-approved refund. Restricted International Shipping for GHK-CU Nasal Spray
+SKU: US-GHN50",118.330000000
+O0000955,R0000371,2026-10-07T16:21:54Z,Finance-approved refund. canceled subscription,47.960000000
+O0000976,R0000372,2026-11-18T15:49:10Z,"Finance-approved refund. Hello. I've been using the [brand] ghkcu scalp serum for about four months the now but I haven't seen positive results. I would like to return my unopened product and get a refund. 
+ 
+Okay thank you. I have four boxes of unopened product.",46.830000000
+O0001023,R0000373,2026-10-15T17:05:13Z,"Finance-approved refund. refund
+doesn't want the replacement",183.920000000
+O0000924,R0000374,2026-10-08T22:23:24Z,"Finance-approved refund. Partial Refund:  Hello. I need to return an item from order QS76410. It is the AHK-CU + GHK-CU Hair Serum Pro. Unfortunately, my scalp became very itchy and red after using it.  Would you please tell me what I need to do in order to return it and receive a refund? Thank you so much!",185.000000000
+O0000969,R0000375,2026-09-22T20:08:24Z,"Finance-approved refund. Cancelled Reason
+I didn't see the intended results",43.870000000
+O0014330,R0000376,2026-11-30T02:20:50Z,Order canceled,38.960000000
+O0014697,R0000377,2026-12-01T19:27:53Z,flagged for fraud risk by shopify,0.000000000
+O0014381,R0000378,2026-11-30T17:17:28Z,"Finance-approved refund [ref]. Partial refund: $35.06
+2x Berberine Capsules (US-BBC10): $16.50 × 2 = $33.00 Massachusetts tax (6.25%): $2.06 Total refund: $35.06
+
+Requesting a partial refund for order QS89951 ([customer], [email]), $35.06 ($33.00 for 2x Berberine Capsules plus $2.06 tax). The customer canceled the Berberine Capsules from his subscription, so they won't ship with this order.",35.060000000
+O0007773,R0000379,2026-10-21T14:11:06Z,Finance-approved refund. out of stock,42.430000000
+O0007706,R0000380,2026-11-10T23:02:51Z,"Finance-approved refund. Requesting a full refund for order QS83193 ([customer], [email]).
+The subscription order (2x GHK-Cu Copper Peptide Hair & Scalp Serum) shipped on October 19, 2026 via USPS and was returned to sender. We emailed the customer to choose a reship or a refund, and he asked for a refund because he’s relocating. His subscription has been canceled to avoid shipping to the wrong address, and he’ll contact us once he has his new address.",92.400000000
+O0000003,R0000381,2026-09-01T00:49:41Z,Order canceled,55.420000000
+O0000129,R0000382,2026-09-07T21:55:11Z,"suspected fraud, unfortunately order was shipped FBA, subscription cancelled, email blocked",44.470000000
+O0000177,R0000383,2026-09-07T22:04:27Z,customer unresponsive - shipping risk,490.540000000
+O0000175,R0000384,2026-09-02T16:32:48Z,Finance-approved refund. canceled subscription customer requested,86.700000000
+O0000010,R0000385,2026-09-03T19:52:51Z,too many fraud flags,61.600000000
+O0000183,R0000386,2026-09-30T20:43:18Z,"Finance-approved refund. refund
+received the Precursor customer doesn't like it",74.330000000
+O0000112,R0000387,2026-09-01T16:31:20Z,Finance-approved refund. requested to cancel subscription,95.420000000
+O0000013,R0000388,2026-09-08T23:25:52Z,Finance-approved refund. Out of Stock,35.950000000
+O0000060,R0000389,2026-09-01T16:31:16Z,Finance-approved refund. requested to cancel subscription,92.980000000
+O0002246,R0000390,2026-09-19T00:49:19Z,Finance-approved refund. duplicate order,91.900000000
+O0002226,R0000391,2026-09-24T20:09:03Z,"Finance-approved refund. refund
+I really like the concept of spray but the color stains my nails when I massage it in.",93.280000000
+O0002189,R0000392,2026-09-15T01:10:35Z,flagged for high risk,66.700000000
+O0002176,R0000393,2026-09-14T21:19:30Z,"Finance-approved refund. full refund
+still have enough stock",82.200000000
+O0002216,R0000394,2026-09-14T21:19:07Z,"Finance-approved refund. Customer called in asking for a refund of the 40% off she was promised via email. We had offered her 40% off since she purchased 12 bottles for clinic purposes, as a one-time courtesy. However, the 40% discount failed to apply to her order, so please refund the amount of $144.00.",144.000000000
+O0002188,R0000395,2026-09-15T01:13:08Z,flagged for high risk ,66.700000000
+O0002187,R0000396,2026-09-15T01:15:45Z,refunded for high risk,66.700000000
+O0002174,R0000397,2026-09-17T19:35:46Z,"Finance-approved refund. Order # QS77661-WH - Talked to customer about this replacement. I informed him that replacement bottles are securely packed together in one box for protection, even without the individual product box. Our shipping team just let us know they're out of boxes for the Urolithin A Pro Capsules right now, as this item is being discontinued and we're working through remaining stock.
+
+Customer requested cancellation of the subscription and a full refund for this order.",91.590000000
+O0002186,R0000398,2026-09-15T01:17:10Z,flagged for high risk,66.700000000
+O0007021,R0000399,2026-10-12T16:34:16Z,"Finance-approved refund. QS82507 - please refund the shipping cost 
+$5.93",5.930000000
+O0007045,R0000400,2026-10-21T14:11:05Z,Finance-approved refund. out of stock,73.760000000
+O0006935,R0000401,2026-10-14T05:35:42Z,"Finance-approved refund. Order # QS82420
+Please cancel my subscription and send me confirmation. I’m not seeing any results.",47.630000000
+O0010051,R0000402,2026-11-03T15:18:39Z,"Finance-approved refund. -refund
+subscription canceled",163.170000000
+O0010148,R0000403,2026-11-03T15:18:29Z,Finance-approved refund. QS85665: The customer called asking for a full refund on this order. He said he placed it by mistake and wants to order a different item.,72.560000000
+O0010147,R0000404,2026-11-11T21:42:32Z,"Finance-approved refund. Requesting a full refund for order QS85664 ([customer], [email]).
+* Order: 3x GHK-Cu Copper Peptide Hair & Scalp Serum, plus 1 free Spermidine Supplement Tablets ($126.65)
+* Reason: Customer received hair shampoo instead of the serum ordered. Cx declined a replacement, and canceled their subscription. They’re traveling and couldn’t send a photo of the item received; we’ll follow up for it in about 2 weeks. Customer is keeping the shampoo, no return needed.
+* Important: Customer has an open dispute with Citi and said they will cancel it once they receive the refund confirmation email. Please process this as soon as possible.",126.650000000

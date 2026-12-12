@@ -1,0 +1,1 @@
+event,timestamp,id,delivery_id,recipient_key,customer_id,user_id,journey_id,trigger_event_id,campaign_id,action_id,parent_action_id,subject

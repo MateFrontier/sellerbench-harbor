@@ -1,0 +1,4 @@
+event,timestamp,event_id,delivery_id,customer_id,user_id,journey_id,trigger_event_id,recipient_key,campaign_id,action_id,parent_action_id,subject
+Email Marked as Spam,2026-11-02T12:42:58.428Z,9c567def9a328dbf,b171ba9838d3aa06,,fda846275d527128,2cfb2ef466fdc82b,,75cbf7105e5c9382,125,1131,,Re: @creator_5743 x Checkmate | Creator Partnership Opportunity
+Email Marked as Spam,2026-11-02T12:42:59.688Z,67ca0bea824280bc,36dede375973a2c7,,fda846275d527128,2cfb2ef466fdc82b,,75cbf7105e5c9382,125,1127,,@creator_5743 x Checkmate | Creator Partnership Opportunity
+Email Marked as Spam,2026-11-02T12:43:00.730Z,db1e31b2213de11f,83f304adf6c04e60,,fda846275d527128,2cfb2ef466fdc82b,,75cbf7105e5c9382,125,1129,,Re: @creator_5743 x Checkmate | Creator Partnership Opportunity
