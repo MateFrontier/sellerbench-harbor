@@ -90,6 +90,7 @@
       "credits_issued_after_14_days": 12,
       "credit_pct_of_amount_paid": 68.14
     },
+    "readings": [],
     "question_excerpt": "I need a returns scorecard: the store credit our returns portal issued on one week of orders.\n\nTake every order created from 16 to 22 August 2026 (UTC dates), as the records stand in this export, and count the store credit the portal issued against them, whether the item came back by post or to a store and however the customer had paid. Leave out credit our team gave by refunding an order straight to store credit out...",
     "privacy": {
       "files": 11,
@@ -220,6 +221,7 @@
       "sales_tax_other_states": 50.52,
       "sales_tax_total": 12408.18
     },
+    "readings": [],
     "question_excerpt": "I'm filing our sales tax returns for the third quarter of 2026. For the orders placed from July 1 through September 30 (Eastern time), how much sales tax did we charge customers in each state, as things stand today, so after taking off any tax we have refunded since?\n\nCount every sales tax on an order (state, county, city and transit district taxes, and any tax on shipping) under the state it was charged for. Leave o...",
     "privacy": {
       "files": 11,
@@ -300,6 +302,17 @@
       "not_sent_complete_by_aug_31": 698.5,
       "sent_complete_by_aug_31_in_one_parcel": 10032.5
     },
+    "readings": [
+      {
+        "name": "gift_card_reversals_as_refunds",
+        "reason": "Orders #318367 and #326795 each carry a $20 gift-card reversal that can defensibly be read as money paid back, excluding both orders across orders, sent_complete_within_2_business_days, and sent_complete_by_aug_31_in_one_parcel together.",
+        "fields": {
+          "orders": 10741,
+          "sent_complete_within_2_business_days": 8960,
+          "sent_complete_by_aug_31_in_one_parcel": 10029
+        }
+      }
+    ],
     "question_excerpt": "I run operations and I'm reviewing how we did at getting July's orders out of the door.\n\nTake every order placed in July 2026, US Mountain time as observed in Denver, whatever channel it came through, but leave out orders that were cancelled and orders on which we paid any money back. Goods are the physical products on an order; the shipping-protection add-on is not one.\n\nAn order counts as sent complete on the day t...",
     "privacy": {
       "files": 9,
@@ -420,6 +433,7 @@
       "total_units": 6536,
       "total_value": 326348.12
     },
+    "readings": [],
     "question_excerpt": "Our UNWRAP sale ran from Thursday 5 November to Sunday 8 November 2026 (Eastern time). For the sale review I need units and merchandise value for five of our product types, and for the sale as a whole.\n\nCount every order placed in those four days, whatever the channel, as customers checked out: each order's items and prices at checkout. Orders cancelled or refunded since stay in, and nothing done to an order after ch...",
     "privacy": {
       "files": 11,
@@ -540,6 +554,16 @@
       "merchandise_sales_row_usd": 43818.41,
       "taxes_and_duties_row_usd": 7606.91
     },
+    "readings": [
+      {
+        "name": "order_date_by_created_at",
+        "reason": "Q3 UTC order window and daily FX rate lookup taken from orders.created_at rather than orders.processed_at, moving late-synced TikTok Shop UK order #263746 (processed_at 2026-09-30 23:09:43 UTC, created_at 2026-10-01 00:09:56 UTC) out of Q3 and using created_at UTC dates for GBP-to-USD conversion.",
+        "fields": {
+          "orders_uk": 1712,
+          "merchandise_sales_uk_usd": 97443.76
+        }
+      }
+    ],
     "question_excerpt": "We're putting together our international sales for the third quarter of 2026. For orders placed from 1 July to 30 September 2026 (UTC) with a delivery address outside the United States, I need the number of orders, the merchandise sales, and the VAT, GST, duties and import taxes we charged: for the United Kingdom, Australia and Canada separately, and for all other countries together.\n\nTake every order as it was charg...",
     "privacy": {
       "files": 12,
@@ -650,6 +674,7 @@
       "wi_tax": 582.73,
       "md_tax": 523.76
     },
+    "readings": [],
     "question_excerpt": "I'm filing our October 2026 sales tax returns in ten states and need the tax we owe in each.\n\nTake every order placed in October 2026, US Central time, from every channel and of every kind, except TikTok Shop orders: TikTok collects and pays the tax on those itself. A state's figure is the tax on orders shipped to that state: everything each customer was charged as tax, on the goods and on shipping, including on anyt...",
     "privacy": {
       "files": 11,
@@ -745,6 +770,17 @@
       "shipping": 5780.0,
       "gift_cards_sold": 0.0
     },
+    "readings": [
+      {
+        "name": "order_date_by_created_at",
+        "reason": "October order window cut on orders.created_at rather than orders.processed_at, moving late-synced Faire wholesale order #32J6XCAK8G ($567.00, placed 2026-10-29 23:53 EDT on Faire, store record created 2026-11-02) out of October across orders, gross_sales, and net_sales together.",
+        "fields": {
+          "orders": 1142,
+          "gross_sales": 95826.3,
+          "net_sales": 86514.99
+        }
+      }
+    ],
     "question_excerpt": "I'm closing October 2026 and need our month-end sales summary, in US dollars, with October taken in US Eastern time.\n\nTake the orders placed in October that customers paid for, leaving out cancelled and test orders. Count products only, not gift cards, package protection or tips. Give me how many of those orders there were; gross sales at full price, before any discount, for the products customers paid for on them; t...",
     "privacy": {
       "files": 11,
@@ -835,6 +871,16 @@
       "shipping": 7513.64,
       "gift_cards_sold": 0.0
     },
+    "readings": [
+      {
+        "name": "open_return_request_not_returned",
+        "reason": "Order #72851 was refunded in full ($61.99, including $49.99 product) the day after delivery with no line removed while return_status remained RETURN_REQUESTED; counting it as money back with no product returned moves returns (-$49.99) and net_sales (+$49.99) together.",
+        "fields": {
+          "returns": 364.87,
+          "net_sales": 32180.84
+        }
+      }
+    ],
     "question_excerpt": "I'm closing the books on October 2026 and need the month's sales summary for the store. Work in US Pacific time and in US dollars.\n\nCover the orders placed in October that customers paid for. Leave out test orders and any order that has been cancelled. Count products only, not gift cards, package protection or tips.\n\nPlease give me:\n\n- gross sales at full price;\n- the discounts on those products;\n- returns: the money...",
     "privacy": {
       "files": 11,
@@ -910,6 +956,33 @@
       "fully_sent_by_october_31": 4253,
       "not_fully_sent_at_dec_1_noon_utc": 35
     },
+    "readings": [
+      {
+        "name": "order_date_by_created_at",
+        "reason": "Order placement date and 2-business-day SLA clock taken from orders.created_at (when synced into the store's fulfillment system) rather than orders.processed_at (when submitted on Faire), moving four lagged Faire wholesale orders (#M762UTA3MZ, #9JA89FG9DB, #9MBD8SQ98K, #U6JPKNJB2F).",
+        "fields": {
+          "taken_within_2_business_days": 3137,
+          "fully_sent_by_october_31": 4254
+        }
+      },
+      {
+        "name": "unscanned_confirmed_labels_without_replacement_unsent",
+        "reason": "Paid orders QS83082 and QS84023 carry only a UPS CONFIRMED label never scanned in 6+ weeks with no replacement tracking number in the order note and no refund; treating those two uncollected labels as unsent moves fully_sent_by_october_31 (-2) and not_fully_sent_at_dec_1_noon_utc (+2) together.",
+        "fields": {
+          "fully_sent_by_october_31": 4251,
+          "not_fully_sent_at_dec_1_noon_utc": 37
+        }
+      },
+      {
+        "name": "order_date_by_created_at_and_unscanned_confirmed_labels_unsent",
+        "reason": "Combined reading: orders dated by orders.created_at (#M762UTA3MZ, #9JA89FG9DB, #9MBD8SQ98K, #U6JPKNJB2F) together with uncollected UPS CONFIRMED labels without replacement notes (QS83082, QS84023) treated as unsent.",
+        "fields": {
+          "taken_within_2_business_days": 3137,
+          "fully_sent_by_october_31": 4252,
+          "not_fully_sent_at_dec_1_noon_utc": 37
+        }
+      }
+    ],
     "question_excerpt": "I'm reviewing how quickly we got October's orders out the door. Use US Pacific time for every date and day, since that's the time our store runs on.\n\nLook at the paid orders placed in October 2026 that needed shipping: every order a customer paid something for, whichever channel it came in through. Leave out cancelled orders, test orders and $0 orders.\n\nOf those orders, I'd like three counts:\n\n1. How many had a parce...",
     "privacy": {
       "files": 11,
@@ -990,6 +1063,7 @@
       "new_customer_product_sales": 60330.23,
       "returning_customer_product_sales": 29094.29
     },
+    "readings": [],
     "question_excerpt": "I'm putting together our new-versus-returning customer numbers for October 2026. Take the orders placed in October 2026, US Central time, that customers paid for. How many customers placed their first paid order with us in October, and how many had already paid for an earlier order, placed before October? And what were product sales (products only, not gift cards, package protection or tips; after discounts, before t...",
     "privacy": {
       "files": 11,
@@ -1075,6 +1149,26 @@
       "orders_with_money_back": 195,
       "for_products_returned_or_never_sent": 18968.89
     },
+    "readings": [
+      {
+        "name": "shop_cash_counted_as_credit",
+        "reason": "Order #345177968's split refund returned $30.00 to shop_cash (against checkout Shop Cash capture T0000865) and $210.73 to shopify_payments; because the prompt does not state how to classify Shop Cash, grouping shop_cash under store/platform credit moves $30.00 from to_original_payment_method to as_store_credit_or_gift_card.",
+        "fields": {
+          "to_original_payment_method": 20843.35,
+          "as_store_credit_or_gift_card": 30.0
+        }
+      },
+      {
+        "name": "shop_cash_excluded_as_non_money",
+        "reason": "Treating Shop Cash as non-money platform promotional credit (matching r106's explicit rule that Shop Cash spent or refunded is not money) excludes #345177968's $30.00 shop_cash refund leg from money_back_total, to_original_payment_method, and for_products_returned_or_never_sent together (orders_with_money_back stays 195 via its $210.73 card leg).",
+        "fields": {
+          "money_back_total": 20843.35,
+          "to_original_payment_method": 20843.35,
+          "as_store_credit_or_gift_card": 0.0,
+          "for_products_returned_or_never_sent": 18938.89
+        }
+      }
+    ],
     "question_excerpt": "I'm closing out October and need a clear picture of the money we gave back to customers. Please work in Arizona time (we're on Mountain Standard Time all year, with no daylight saving) and in US dollars to the cent, taking everything as it stands in this export.\n\nHow much money actually went back to customers in October 2026 on refunds? Count it on the day it went back, whatever month the order was placed in, and spl...",
     "privacy": {
       "files": 11,
@@ -1165,6 +1259,7 @@
       "refunds_paid_back": 14044.61,
       "net_collected": 398617.2
     },
+    "readings": [],
     "question_excerpt": "I'm closing the books for October 2026 and need to know how much money we actually collected from customers that month, counted in the month the money was collected, not the month the order was placed. Work in US Eastern time and US dollars, to the cent.\n\nBreak the money collected into what came in through our card processor (Shopify Payments), what came in through other payment providers, and what our team recorded ...",
     "privacy": {
       "files": 5,
@@ -1260,6 +1355,7 @@
       "people_marked_spam": 1,
       "emails_bounced": 454
     },
+    "readings": [],
     "question_excerpt": "For our Customer.io campaign 125, take every email it sent in October 2026, US Eastern time, using the time this export gives each email's sent event. As things stand in this export, how many of those emails were sent, how many were delivered, how many were opened, how many had a link clicked, how many people unsubscribed after receiving one, how many people marked one as spam, and how many of the emails bounced? An ...",
     "privacy": {
       "files": 14,
@@ -1350,6 +1446,7 @@
       "shoppers_marked_spam": 1,
       "addresses_bounced": 13
     },
+    "readings": [],
     "question_excerpt": "Mate emails shoppers who browsed or left checkout at Brand A with an offer on the brand's behalf. For October 2026, US Eastern time, counting each thing in the month it happened (by the time this export gives it) and as things stand in this export: how many of these emails Mate sent for the brand, how many different shoppers they went to, how many different shoppers clicked through from one of them, how many differen...",
     "privacy": {
       "files": 15,
@@ -1385,6 +1482,7 @@
       "sales_sun_care": 7880.25,
       "sales_kits": 5961.6
     },
+    "readings": [],
     "question_excerpt": "Quick one for the sale debrief. Our Memorial Day Sale ran from May 20, 2026 through May 26, 2026 (Eastern time). For the orders placed during the sale that customers paid for, how many units of each product type did we sell, and what were the product sales of each type?\n\nCount products as sold (before any returns), and only items customers paid for; leave out cancelled orders, test orders, gift cards and package prot...",
     "privacy": {
       "files": 11,
@@ -1414,6 +1512,7 @@
       "refunds": 3113.26,
       "chargebacks": 1234.11
     },
+    "readings": [],
     "question_excerpt": "I'm tying out our card processor's deposits for July 2026 against the bank statement. Take every payout that actually landed in our bank account during July 2026 (Eastern time) and break it down for me. A payout the bank rejected never landed; its money counts in whichever later payout delivered it.\n\nCard sales are the full amounts charged to customers' cards, before fees. Split them by the day the order was placed (...",
     "privacy": {
       "files": 14,
@@ -1444,6 +1543,7 @@
       "refunded_before_dispute": 2,
       "refunded_before_dispute_cost": 284.66
     },
+    "readings": [],
     "question_excerpt": "Chargebacks are on the board agenda. These records were exported at 15:06 UTC on December 2, 2026; treat that moment as now.\n\nTake every dispute a customer's bank opened against one of our card charges from July 1, 2026 through September 30, 2026 (Eastern time). When a dispute opens, the processor takes the disputed amount out of our balance and charges us a dispute fee; if we win, the disputed amount comes back but ...",
     "privacy": {
       "files": 14,
@@ -1484,6 +1584,7 @@
       "t6_already_refunded": 0.0,
       "t6_refund_due_now": 0.0
     },
+    "readings": [],
     "question_excerpt": "You're clearing this morning's support queue. These records were exported at 03:46 UTC on December 1, 2026; treat that moment as now. Look each customer's order up in the store's records and answer the questions for each ticket.\n\nOur policies:\n- A parcel has left our warehouse with a carrier once a carrier has taken it. A parcel counts as taken at its first tracking event (in transit or delivered). Tracking does not ...",
     "privacy": {
       "files": 11,

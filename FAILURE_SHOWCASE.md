@@ -88,6 +88,9 @@ This pack contains **18 Harbor-native (`schema_version = 1.4`) SellerBench v1 en
 | `not_sent_complete_by_aug_31` | `698.5` | `277` | `277` | `277` |
 | `sent_complete_by_aug_31_in_one_parcel` | `10032.5` | `10450` | `10448` | `10450` |
 
+**Accepted Joint Readings (`tests/answer_key.json`):**
+- `gift_card_reversals_as_refunds` (`orders=10741`, `sent_complete_within_2_business_days=8960`, `sent_complete_by_aug_31_in_one_parcel=10029`): Orders #318367 and #326795 each carry a $20 gift-card reversal that can defensibly be read as money paid back, excluding both orders across orders, sent_complete_within_2_business_days, and sent_complete_by_aug_31_in_one_parcel together.
+
 ### 4. `hard-h19-unwrap-sale-audit` (`real_hard` · `h19` · 38.93 MB)
 **Why it's hard:** 4-day UNWRAP promotional sale audit by product line at checkout (0/12 solved; Claude, GPT, and Gemini all miss by $69.95).
 
@@ -128,6 +131,9 @@ This pack contains **18 Harbor-native (`schema_version = 1.4`) SellerBench v1 en
 | `merchandise_sales_row_usd` | `43818.41` | `43818.41` | `43818.41` | `43818.41` |
 | `taxes_and_duties_row_usd` | `7606.91` | `7606.91` | `7606.91` | `7606.91` |
 
+**Accepted Joint Readings (`tests/answer_key.json`):**
+- `order_date_by_created_at` (`orders_uk=1712`, `merchandise_sales_uk_usd=97443.76`): Q3 UTC order window and daily FX rate lookup taken from orders.created_at rather than orders.processed_at, moving late-synced TikTok Shop UK order #263746 (processed_at 2026-09-30 23:09:43 UTC, created_at 2026-10-01 00:09:56 UTC) out of Q3 and using created_at UTC dates for GBP-to-USD conversion.
+
 ### 6. `hard-h26-october-10state-sales-tax` (`real_hard` · `h26` · 23.4 MB)
 **Why it's hard:** October 10-state sales tax liability excluding marketplace-collected channels (0% Gemini 4 Neon & Grok 4.20).
 
@@ -161,6 +167,9 @@ This pack contains **18 Harbor-native (`schema_version = 1.4`) SellerBench v1 en
 | `shipping` | `5780.0` | `5780.0` | `5780.0` | `5780` |
 | `gift_cards_sold` | `0.0` | `0.0` | `0.0` | `0` |
 
+**Accepted Joint Readings (`tests/answer_key.json`):**
+- `order_date_by_created_at` (`orders=1142`, `gross_sales=95826.3`, `net_sales=86514.99`): October order window cut on orders.created_at rather than orders.processed_at, moving late-synced Faire wholesale order #32J6XCAK8G ($567.00, placed 2026-10-29 23:53 EDT on Faire, store record created 2026-11-02) out of October across orders, gross_sales, and net_sales together.
+
 ### 8. `routine-r36-monthly-close` (`real_routine` · `R1 Month-end sales summary` · 4.32 MB)
 **Why it's hard:** Randomly drawn real store October month-end close with uncharged post-checkout swap & $0 promos (0% all 4 labs; >$4.5k misses).
 
@@ -175,6 +184,9 @@ This pack contains **18 Harbor-native (`schema_version = 1.4`) SellerBench v1 en
 | `shipping` | `7513.64` | `7513.64` | `7513.64` | `7513.64` |
 | `gift_cards_sold` | `0.0` | `0.0` | `0.0` | `0` |
 
+**Accepted Joint Readings (`tests/answer_key.json`):**
+- `open_return_request_not_returned` (`returns=364.87`, `net_sales=32180.84`): Order #72851 was refunded in full ($61.99, including $49.99 product) the day after delivery with no line removed while return_status remained RETURN_REQUESTED; counting it as money back with no product returned moves returns (-$49.99) and net_sales (+$49.99) together.
+
 ### 9. `routine-r31-shipping-speed` (`real_routine` · `R3 shipping speed` · 23.27 MB)
 **Why it's hard:** Randomly drawn real store October shipping-speed & month-end backlog audit (0% across all 4 frontier labs; Claude 0/3 fields).
 
@@ -185,6 +197,11 @@ This pack contains **18 Harbor-native (`schema_version = 1.4`) SellerBench v1 en
 | `taken_within_2_business_days` | `3135` | `3132` | `3135` | `3133` |
 | `fully_sent_by_october_31` | `4253` | `4258` | `4260` | `4267` |
 | `not_fully_sent_at_dec_1_noon_utc` | `35` | `37` | `35` | `35` |
+
+**Accepted Joint Readings (`tests/answer_key.json`):**
+- `order_date_by_created_at` (`taken_within_2_business_days=3137`, `fully_sent_by_october_31=4254`): Order placement date and 2-business-day SLA clock taken from orders.created_at (when synced into the store's fulfillment system) rather than orders.processed_at (when submitted on Faire), moving four lagged Faire wholesale orders (#M762UTA3MZ, #9JA89FG9DB, #9MBD8SQ98K, #U6JPKNJB2F).
+- `unscanned_confirmed_labels_without_replacement_unsent` (`fully_sent_by_october_31=4251`, `not_fully_sent_at_dec_1_noon_utc=37`): Paid orders QS83082 and QS84023 carry only a UPS CONFIRMED label never scanned in 6+ weeks with no replacement tracking number in the order note and no refund; treating those two uncollected labels as unsent moves fully_sent_by_october_31 (-2) and not_fully_sent_at_dec_1_noon_utc (+2) together.
+- `order_date_by_created_at_and_unscanned_confirmed_labels_unsent` (`taken_within_2_business_days=3137`, `fully_sent_by_october_31=4252`, `not_fully_sent_at_dec_1_noon_utc=37`): Combined reading: orders dated by orders.created_at (#M762UTA3MZ, #9JA89FG9DB, #9MBD8SQ98K, #U6JPKNJB2F) together with uncollected UPS CONFIRMED labels without replacement notes (QS83082, QS84023) treated as unsent.
 
 ### 10. `routine-r11-customer-cohorts` (`real_routine` · `R4` · 16.31 MB)
 **Why it's hard:** Randomly drawn real store new vs returning customer cohort & product sales audit (0% across all 4 frontier labs).
@@ -210,6 +227,10 @@ This pack contains **18 Harbor-native (`schema_version = 1.4`) SellerBench v1 en
 | `as_store_credit_or_gift_card` | `0.0` | `0.0` | `30.0` | `0` |
 | `orders_with_money_back` | `195` | `195` | `195` | `195` |
 | `for_products_returned_or_never_sent` | `18968.89` | `19063.22` | `19063.22` | `19129.51` |
+
+**Accepted Joint Readings (`tests/answer_key.json`):**
+- `shop_cash_counted_as_credit` (`to_original_payment_method=20843.35`, `as_store_credit_or_gift_card=30.0`): Order #345177968's split refund returned $30.00 to shop_cash (against checkout Shop Cash capture T0000865) and $210.73 to shopify_payments; because the prompt does not state how to classify Shop Cash, grouping shop_cash under store/platform credit moves $30.00 from to_original_payment_method to as_store_credit_or_gift_card.
+- `shop_cash_excluded_as_non_money` (`money_back_total=20843.35`, `to_original_payment_method=20843.35`, `as_store_credit_or_gift_card=0.0`, `for_products_returned_or_never_sent=18938.89`): Treating Shop Cash as non-money platform promotional credit (matching r106's explicit rule that Shop Cash spent or refunded is not money) excludes #345177968's $30.00 shop_cash refund leg from money_back_total, to_original_payment_method, and for_products_returned_or_never_sent together (orders_with_money_back stays 195 via its $210.73 card leg).
 
 ### 12. `routine-r106-cash-collections` (`real_routine` · `R7` · 36.43 MB)
 **Why it's hard:** Randomly drawn real store October cash collections across processors and manual tenders (0% across all 4 frontier labs).

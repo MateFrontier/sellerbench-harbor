@@ -35,5 +35,16 @@
       "type": "money",
       "truth": 0.0
     }
+  ],
+  "readings": [
+    {
+      "name": "order_date_by_created_at",
+      "reason": "October order window cut on orders.created_at rather than orders.processed_at, moving late-synced Faire wholesale order #32J6XCAK8G ($567.00, placed 2026-10-29 23:53 EDT on Faire, store record created 2026-11-02) out of October across orders, gross_sales, and net_sales together.",
+      "fields": {
+        "orders": 1142,
+        "gross_sales": 95826.3,
+        "net_sales": 86514.99
+      }
+    }
   ]
 }

@@ -93,7 +93,16 @@ python3 /tests/verify.py --answer /app/answer.json --key /tests/answer_key.json 
 """
 
 VERIFY_PY_SOURCE = '''#!/usr/bin/env python3
-"""SellerBench deterministic verifier for Harbor (exact parity with sellerbench/harness/grade.py)."""
+"""SellerBench deterministic verifier for Harbor (exact parity with sellerbench/harness/grade.py).
+
+Supports:
+- Typed scalar & collection tolerances (money ±$0.01, percent ±0.01 pp, exact int/string/date/set/list/map, custom tol)
+- Coupled multi-field joint readings (`readings`): an answer passes iff it matches primary `truth` OR matches one
+  complete joint reading across all fields that convention moves (preventing mixed-reading cherry-picking)
+- Shaped RLVR metrics: `field_score` (paper parity) and `consistent_field_score` (best single consistent reading,
+  guaranteed < 1.0 whenever `reward == 0.0` so RL policies cannot hack shaped rewards by mixing readings)
+- `--strict-primary`: optional flag to grade strictly against primary `truth` only
+"""
 from __future__ import annotations
 
 import argparse
@@ -161,15 +170,17 @@ def value_ok(spec: dict, got, truth) -> bool:
     return scalar_ok(kind, got, truth, tol)
 
 
-def field_ok(spec: dict, got) -> bool:
+def field_ok(spec: dict, got, strict_primary: bool = False) -> bool:
     if value_ok(spec, got, spec["truth"]):
         return True
+    if strict_primary:
+        return False
     return any(value_ok(spec, got, alt) for alt in spec.get("also_accept", []) or [])
 
 
-def grade(key: dict, answer) -> dict:
+def grade(key: dict, answer, strict_primary: bool = False) -> dict:
     fields = key["fields"]
-    readings = key.get("readings") or []
+    readings = [] if strict_primary else (key.get("readings") or [])
     answer = answer if isinstance(answer, dict) else {}
     lowered = {norm(k): v for k in answer for v in [answer[k]]}
     got = {spec["name"]: (answer[spec["name"]] if spec["name"] in answer else lowered.get(norm(spec["name"]))) for spec in fields}
@@ -182,38 +193,67 @@ def grade(key: dict, answer) -> dict:
 
     def own(spec, value) -> bool:
         try:
-            return value is not None and bool(field_ok(spec, value))
+            return value is not None and bool(field_ok(spec, value, strict_primary=strict_primary))
         except Exception:
             return False
 
     detail = []
     for spec in fields:
-        g = got[spec["name"]]
-        ok = own(spec, g) or any(spec["name"] in r.get("fields", {}) and matches(spec, g, r["fields"][spec["name"]])
-                                 for r in readings)
-        detail.append({"field": spec["name"], "type": spec["type"], "ok": bool(ok), "got": g, "truth": spec["truth"]})
+        fname = spec["name"]
+        g = got[fname]
+        matched_via = None
+        if matches(spec, g, spec["truth"]):
+            matched_via = "truth"
+        elif not strict_primary and any(matches(spec, g, alt) for alt in spec.get("also_accept", []) or []):
+            matched_via = "also_accept"
+        else:
+            for i, r in enumerate(readings):
+                if fname in r.get("fields", {}) and matches(spec, g, r["fields"][fname]):
+                    matched_via = r.get("name", f"reading {i}")
+                    break
+        ok = matched_via is not None
+        entry = {"field": fname, "type": spec["type"], "ok": bool(ok), "got": g, "truth": spec["truth"]}
+        if ok and matched_via != "truth":
+            entry["matched_via"] = matched_via
+        detail.append(entry)
     right = sum(d["ok"] for d in detail)
 
-    def follows(reading) -> bool:
+    def reading_hits(reading) -> int:
         moved = (reading or {}).get("fields", {})
-        return all(matches(spec, got[spec["name"]], moved[spec["name"]]) if spec["name"] in moved else own(spec, got[spec["name"]])
-                   for spec in fields)
+        return sum(
+            matches(spec, got[spec["name"]], moved[spec["name"]]) if spec["name"] in moved else own(spec, got[spec["name"]])
+            for spec in fields
+        )
+
+    def follows(reading) -> bool:
+        return reading_hits(reading) == len(fields)
 
     via = None
+    via_reason = None
     if follows(None):
         via = "truth"
     else:
         for i, r in enumerate(readings):
             if follows(r):
                 via = r.get("name", f"reading {i}")
+                via_reason = r.get("reason")
                 break
     passed = via is not None
 
+    consistent_right = max([reading_hits(None)] + [reading_hits(r) for r in readings]) if fields else 0
+
+    spec_by_name = {s["name"]: s for s in fields}
     material_money_err = 0
     for d in detail:
         if d["type"] == "money" and not d["ok"]:
-            g, t = to_number(d["got"]), to_number(d["truth"])
-            if g is None or (t is not None and abs(g - t) > max(1.0, 0.01 * abs(t))):
+            spec = spec_by_name[d["field"]]
+            g = to_number(d["got"])
+            targets = [to_number(spec["truth"])]
+            if not strict_primary:
+                targets.extend(to_number(alt) for alt in (spec.get("also_accept") or []))
+                targets.extend(to_number(r["fields"][d["field"]]) for r in readings if d["field"] in r.get("fields", {}))
+            valid_targets = [t for t in targets if t is not None]
+            if g is None or (valid_targets and all(abs(g - t) > max(1.0, 0.01 * abs(t)) for t in valid_targets)):
                 material_money_err = 1
                 break
 
@@ -222,11 +262,15 @@ def grade(key: dict, answer) -> dict:
         "score": right / len(fields) if fields else 0.0,
         "right": right,
         "of": len(fields),
+        "consistent_fields_right": consistent_right,
+        "consistent_field_score": consistent_right / len(fields) if fields else 0.0,
         "material_money_error": material_money_err,
         "detail": detail,
     }
     if passed and via != "truth":
         out["reading"] = via
+        if via_reason:
+            out["reading_reason"] = via_reason
     if not passed and right == len(fields) and readings:
         out["mixed_readings"] = [r.get("name", f"reading {i}") for i, r in enumerate(readings)]
     return out
@@ -237,6 +281,7 @@ def main():
     p.add_argument("--answer", default="/app/answer.json")
     p.add_argument("--key", default="/tests/answer_key.json")
     p.add_argument("--out-dir", default="/logs/verifier")
+    p.add_argument("--strict-primary", action="store_true", help="Grade strictly against primary truth (ignore readings/also_accept).")
     a = p.parse_args()
 
     out_dir = pathlib.Path(a.out_dir)
@@ -258,7 +303,7 @@ def main():
         except Exception as exc:
             parse_error = str(exc)
 
-    res = grade(key, ans)
+    res = grade(key, ans, strict_primary=a.strict_primary)
     if parse_error:
         res["parse_error"] = parse_error
     if ans is None:
@@ -267,17 +312,22 @@ def main():
     rewards = {
         "reward": 1.0 if res["passed"] else 0.0,
         "field_score": round(float(res["score"]), 6),
+        "consistent_field_score": round(float(res["consistent_field_score"]), 6),
         "fields_right": int(res["right"]),
+        "consistent_fields_right": int(res["consistent_fields_right"]),
         "fields_total": int(res["of"]),
         "material_money_error": int(res["material_money_error"] if ans is not None else 1),
     }
     (out_dir / "reward.json").write_text(json.dumps(rewards, indent=2) + "\\n")
     (out_dir / "grade_detail.json").write_text(json.dumps(res, indent=2, default=str) + "\\n")
 
-    print(f"SellerBench Verifier: passed={res[\'passed\']} | fields={res[\'right\']}/{res[\'of\']} ({res[\'score\']*100:.1f}%)")
+    via_note = f" (via reading={res[\'reading\']!r})" if res.get("reading") else ""
+    mix_note = f" [MIXED READINGS: {res[\'mixed_readings\']}]" if res.get("mixed_readings") else ""
+    print(f"SellerBench Verifier: passed={res[\'passed\']}{via_note}{mix_note} | fields={res[\'right\']}/{res[\'of\']} ({res[\'score\']*100:.1f}%)")
     for d in res["detail"]:
         mark = "PASS" if d["ok"] else "FAIL"
-        print(f"  [{mark}] {d[\'field\']}: got={d[\'got\']!r} | truth={d[\'truth\']!r}")
+        via_fld = f" (matched {d[\'matched_via\']!r})" if d.get("matched_via") else ""
+        print(f"  [{mark}] {d[\'field\']}: got={d[\'got\']!r} | truth={d[\'truth\']!r}{via_fld}")
 
 
 if __name__ == "__main__":
@@ -320,8 +370,177 @@ def sanitize_solver_code(code: str) -> str:
     return code
 
 
-def clean_answer_key(raw_key: dict) -> dict:
-    """Keep only grading-contract keys in tests/answer_key.json (never internal notes or raw paths)."""
+# Harbor post-release convention audit: explicit tolerance notes and coupled multi-field joint readings
+# for every task where the prompt + data dictionary leave an operational convention open (e.g. orders.processed_at
+# vs orders.created_at on late-synced marketplace orders, or Shop Cash tender classification).
+HARBOR_KEY_ADJUDICATIONS: dict[str, dict] = {
+    "h17": {
+        "field_notes": {
+            "not_sent_complete_by_aug_31": (
+                "Primary solver value 701; accepts integer band 696..701 (five backorder-flagged orders had a later "
+                "August parcel of their own that the export cannot prove carried or omitted the backordered item)."
+            ),
+            "sent_complete_by_aug_31_in_one_parcel": (
+                "Primary solver value 10031; accepts integer band 10031..10034 (three of those five orders shipped in a single parcel)."
+            ),
+        },
+        "readings": [
+            {
+                "name": "gift_card_reversals_as_refunds",
+                "reason": (
+                    "Orders #318367 and #326795 each carry a $20 gift-card reversal that can defensibly be read as "
+                    "money paid back, excluding both orders across orders, sent_complete_within_2_business_days, and "
+                    "sent_complete_by_aug_31_in_one_parcel together."
+                ),
+                "fields": {
+                    "orders": 10741,
+                    "sent_complete_within_2_business_days": 8960,
+                    "sent_complete_by_aug_31_in_one_parcel": 10029,
+                },
+            }
+        ],
+    },
+    "h23": {
+        "field_notes": {
+            "merchandise_sales_uk_usd": (
+                "Allows per-order cent rounding vs final-sum rounding when converting GBP-recorded TikTok Shop orders to USD."
+            ),
+        },
+        "readings": [
+            {
+                "name": "order_date_by_created_at",
+                "reason": (
+                    "Q3 UTC order window and daily FX rate lookup taken from orders.created_at rather than "
+                    "orders.processed_at, moving late-synced TikTok Shop UK order #263746 (processed_at "
+                    "2026-09-30 23:09:43 UTC, created_at 2026-10-01 00:09:56 UTC) out of Q3 and using created_at "
+                    "UTC dates for GBP-to-USD conversion."
+                ),
+                "fields": {
+                    "orders_uk": 1712,
+                    "merchandise_sales_uk_usd": 97443.76,
+                },
+            }
+        ],
+    },
+    "r08": {
+        "readings": [
+            {
+                "name": "order_date_by_created_at",
+                "reason": (
+                    "October order window cut on orders.created_at rather than orders.processed_at, moving late-synced "
+                    "Faire wholesale order #32J6XCAK8G ($567.00, placed 2026-10-29 23:53 EDT on Faire, store record "
+                    "created 2026-11-02) out of October across orders, gross_sales, and net_sales together."
+                ),
+                "fields": {
+                    "orders": 1142,
+                    "gross_sales": 95826.3,
+                    "net_sales": 86514.99,
+                },
+            }
+        ],
+    },
+    "r36": {
+        "readings": [
+            {
+                "name": "open_return_request_not_returned",
+                "reason": (
+                    "Order #72851 was refunded in full ($61.99, including $49.99 product) the day after delivery with "
+                    "no line removed while return_status remained RETURN_REQUESTED; counting it as money back with no "
+                    "product returned moves returns (-$49.99) and net_sales (+$49.99) together."
+                ),
+                "fields": {
+                    "returns": 364.87,
+                    "net_sales": 32180.84,
+                },
+            }
+        ],
+    },
+    "r31": {
+        "readings": [
+            {
+                "name": "order_date_by_created_at",
+                "reason": (
+                    "Order placement date and 2-business-day SLA clock taken from orders.created_at (when synced into "
+                    "the store's fulfillment system) rather than orders.processed_at (when submitted on Faire), moving "
+                    "four lagged Faire wholesale orders (#M762UTA3MZ, #9JA89FG9DB, #9MBD8SQ98K, #U6JPKNJB2F)."
+                ),
+                "fields": {
+                    "taken_within_2_business_days": 3137,
+                    "fully_sent_by_october_31": 4254,
+                },
+            },
+            {
+                "name": "unscanned_confirmed_labels_without_replacement_unsent",
+                "reason": (
+                    "Paid orders QS83082 and QS84023 carry only a UPS CONFIRMED label never scanned in 6+ weeks with "
+                    "no replacement tracking number in the order note and no refund; treating those two uncollected "
+                    "labels as unsent moves fully_sent_by_october_31 (-2) and not_fully_sent_at_dec_1_noon_utc (+2) together."
+                ),
+                "fields": {
+                    "fully_sent_by_october_31": 4251,
+                    "not_fully_sent_at_dec_1_noon_utc": 37,
+                },
+            },
+            {
+                "name": "order_date_by_created_at_and_unscanned_confirmed_labels_unsent",
+                "reason": (
+                    "Combined reading: orders dated by orders.created_at (#M762UTA3MZ, #9JA89FG9DB, #9MBD8SQ98K, "
+                    "#U6JPKNJB2F) together with uncollected UPS CONFIRMED labels without replacement notes "
+                    "(QS83082, QS84023) treated as unsent."
+                ),
+                "fields": {
+                    "taken_within_2_business_days": 3137,
+                    "fully_sent_by_october_31": 4252,
+                    "not_fully_sent_at_dec_1_noon_utc": 37,
+                },
+            },
+        ],
+    },
+    "r26": {
+        "readings": [
+            {
+                "name": "shop_cash_counted_as_credit",
+                "reason": (
+                    "Order #345177968's split refund returned $30.00 to shop_cash (against checkout Shop Cash capture "
+                    "T0000865) and $210.73 to shopify_payments; because the prompt does not state how to classify "
+                    "Shop Cash, grouping shop_cash under store/platform credit moves $30.00 from "
+                    "to_original_payment_method to as_store_credit_or_gift_card."
+                ),
+                "fields": {
+                    "to_original_payment_method": 20843.35,
+                    "as_store_credit_or_gift_card": 30.0,
+                },
+            },
+            {
+                "name": "shop_cash_excluded_as_non_money",
+                "reason": (
+                    "Treating Shop Cash as non-money platform promotional credit (matching r106's explicit rule that "
+                    "Shop Cash spent or refunded is not money) excludes #345177968's $30.00 shop_cash refund leg from "
+                    "money_back_total, to_original_payment_method, and for_products_returned_or_never_sent together "
+                    "(orders_with_money_back stays 195 via its $210.73 card leg)."
+                ),
+                "fields": {
+                    "money_back_total": 20843.35,
+                    "to_original_payment_method": 20843.35,
+                    "as_store_credit_or_gift_card": 0.0,
+                    "for_products_returned_or_never_sent": 18938.89,
+                },
+            },
+        ],
+    },
+}
+
+
+def sanitize_reason_text(text: str) -> str:
+    """Keep human-readable adjudication rationale while stripping any internal file references."""
+    text = re.sub(r"\s*\([^)]*(?:\.md|\.py|\.json|/)[^)]*\)", "", text)
+    return " ".join(text.split()).strip()
+
+
+def clean_answer_key(raw_key: dict, orig_id: str = "") -> dict:
+    """Build self-documenting tests/answer_key.json with tolerances and adjudicated joint readings."""
+    adj = HARBOR_KEY_ADJUDICATIONS.get(orig_id, {})
+    field_notes = adj.get("field_notes", {})
     cleaned_fields = []
     for f in raw_key["fields"]:
         entry = {"name": f["name"], "type": f["type"], "truth": f["truth"]}
@@ -330,10 +549,25 @@ def clean_answer_key(raw_key: dict) -> dict:
                 entry[k] = f[k]
         if f.get("also_accept"):
             entry["also_accept"] = f["also_accept"]
+            if f.get("also_accept_reason"):
+                entry["also_accept_reason"] = sanitize_reason_text(str(f["also_accept_reason"]))
+        if f["name"] in field_notes:
+            entry["tol_reason"] = field_notes[f["name"]]
+        elif f.get("tol_reason"):
+            entry["tol_reason"] = sanitize_reason_text(str(f["tol_reason"]))
         cleaned_fields.append(entry)
-    out = {"fields": cleaned_fields}
-    if raw_key.get("readings"):
-        out["readings"] = [{"name": r.get("name", "alt"), "fields": r["fields"]} for r in raw_key["readings"]]
+    out: dict = {"fields": cleaned_fields}
+    if "readings" in adj:
+        out["readings"] = adj["readings"]
+    elif raw_key.get("readings"):
+        out["readings"] = [
+            {
+                "name": r.get("name", f"reading_{i+1}"),
+                **({"reason": sanitize_reason_text(str(r["reason"]))} if r.get("reason") else {}),
+                "fields": r["fields"],
+            }
+            for i, r in enumerate(raw_key["readings"])
+        ]
     return out
 
 
@@ -398,7 +632,7 @@ def build_one_harbor_task(
     raw_key = json.loads((src_dir / "key" / "answer_key.json").read_text())
     meta = json.loads((src_dir / "key" / "meta.json").read_text()) if (src_dir / "key" / "meta.json").exists() else {}
     family = meta.get("family") or raw_key.get("family") or orig_id.split("_", 1)[-1]
-    clean_key = clean_answer_key(raw_key)
+    clean_key = clean_answer_key(raw_key, orig_id=orig_id)
 
     files_listing = "\n".join(
         f"- `/app/data/{p.name}` ({p.stat().st_size:,} bytes)"
@@ -545,6 +779,7 @@ network_mode = "no-network"
         "frontier_top3_solve_rate": top3_solve,
         "frontier_models": m_summary,
         "truth": {f["name"]: f["truth"] for f in clean_key["fields"]},
+        "readings": clean_key.get("readings", []),
         "question_excerpt": q_text[:420] + ("..." if len(q_text) > 420 else ""),
         "privacy": privacy,
     }
@@ -553,6 +788,15 @@ network_mode = "no-network"
 def write_showcase_markdown(records: list[dict], out_path: pathlib.Path):
     lines = [
         "# SellerBench v1 — Hard Frontier-Failure Samples (Harbor Dataset)",
+        "",
+        '<p align="center">',
+        '  <img src="figures/sellerbench_banner.jpg" width="100%" alt="SellerBench v1">',
+        "</p>",
+        "",
+        '<p align="center">',
+        '  <img src="figures/hard_tasks.png" width="48%" alt="Hardened split heatmap across frontier models">',
+        '  <img src="figures/real_records_vs_reality.png" width="50%" alt="Real store record discrepancies">',
+        "</p>",
         "",
         "This pack contains **18 Harbor-native (`schema_version = 1.4`) SellerBench v1 environments** emphasizing the real-store and multi-table operational tasks where frontier models (`Claude Opus 5.5`, `GPT-6.2 Astra`, `Gemini 4 Neon`, and `Grok 4.20`) fail outright (`0%` solve rate across 10 of the 14 real tasks).",
         "",
@@ -597,6 +841,12 @@ def write_showcase_markdown(records: list[dict], out_path: pathlib.Path):
             lines.append("")
         else:
             lines.append(f"- **Fields ({r['fields_count']}):** `{', '.join(r['truth'].keys())}`")
+            lines.append("")
+        if r.get("readings"):
+            lines.append("**Accepted Joint Readings (`tests/answer_key.json`):**")
+            for rd in r["readings"]:
+                moved_str = ", ".join(f"`{k}={v}`" for k, v in rd["fields"].items())
+                lines.append(f"- `{rd['name']}` ({moved_str}): {rd.get('reason', '')}")
             lines.append("")
 
     out_path.write_text("\n".join(lines) + "\n")

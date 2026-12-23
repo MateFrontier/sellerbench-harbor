@@ -15,5 +15,32 @@
       "type": "int",
       "truth": 35
     }
+  ],
+  "readings": [
+    {
+      "name": "order_date_by_created_at",
+      "reason": "Order placement date and 2-business-day SLA clock taken from orders.created_at (when synced into the store's fulfillment system) rather than orders.processed_at (when submitted on Faire), moving four lagged Faire wholesale orders (#M762UTA3MZ, #9JA89FG9DB, #9MBD8SQ98K, #U6JPKNJB2F).",
+      "fields": {
+        "taken_within_2_business_days": 3137,
+        "fully_sent_by_october_31": 4254
+      }
+    },
+    {
+      "name": "unscanned_confirmed_labels_without_replacement_unsent",
+      "reason": "Paid orders QS83082 and QS84023 carry only a UPS CONFIRMED label never scanned in 6+ weeks with no replacement tracking number in the order note and no refund; treating those two uncollected labels as unsent moves fully_sent_by_october_31 (-2) and not_fully_sent_at_dec_1_noon_utc (+2) together.",
+      "fields": {
+        "fully_sent_by_october_31": 4251,
+        "not_fully_sent_at_dec_1_noon_utc": 37
+      }
+    },
+    {
+      "name": "order_date_by_created_at_and_unscanned_confirmed_labels_unsent",
+      "reason": "Combined reading: orders dated by orders.created_at (#M762UTA3MZ, #9JA89FG9DB, #9MBD8SQ98K, #U6JPKNJB2F) together with uncollected UPS CONFIRMED labels without replacement notes (QS83082, QS84023) treated as unsent.",
+      "fields": {
+        "taken_within_2_business_days": 3137,
+        "fully_sent_by_october_31": 4252,
+        "not_fully_sent_at_dec_1_noon_utc": 37
+      }
+    }
   ]
 }

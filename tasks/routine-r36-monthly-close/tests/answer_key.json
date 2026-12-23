@@ -33,7 +33,8 @@
   ],
   "readings": [
     {
-      "name": "reading 1",
+      "name": "open_return_request_not_returned",
+      "reason": "Order #72851 was refunded in full ($61.99, including $49.99 product) the day after delivery with no line removed while return_status remained RETURN_REQUESTED; counting it as money back with no product returned moves returns (-$49.99) and net_sales (+$49.99) together.",
       "fields": {
         "returns": 364.87,
         "net_sales": 32180.84

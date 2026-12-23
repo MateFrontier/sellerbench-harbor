@@ -14,18 +14,21 @@
       "name": "not_sent_complete_by_aug_31",
       "type": "number",
       "truth": 698.5,
-      "tol": 2.5
+      "tol": 2.5,
+      "tol_reason": "Primary solver value 701; accepts integer band 696..701 (five backorder-flagged orders had a later August parcel of their own that the export cannot prove carried or omitted the backordered item)."
     },
     {
       "name": "sent_complete_by_aug_31_in_one_parcel",
       "type": "number",
       "truth": 10032.5,
-      "tol": 1.5
+      "tol": 1.5,
+      "tol_reason": "Primary solver value 10031; accepts integer band 10031..10034 (three of those five orders shipped in a single parcel)."
     }
   ],
   "readings": [
     {
-      "name": "reading 1",
+      "name": "gift_card_reversals_as_refunds",
+      "reason": "Orders #318367 and #326795 each carry a $20 gift-card reversal that can defensibly be read as money paid back, excluding both orders across orders, sent_complete_within_2_business_days, and sent_complete_by_aug_31_in_one_parcel together.",
       "fields": {
         "orders": 10741,
         "sent_complete_within_2_business_days": 8960,

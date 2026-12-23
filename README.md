@@ -102,16 +102,25 @@ tasks/<task-name>/
 ```
 
 Every trial writes rich numeric rewards to `/logs/verifier/reward.json` (parsed natively into Harbor's `VerifierResult.rewards`):
-- `reward`: `1.0` iff **every** field passes within SellerBench tolerances, else `0.0`.
-- `field_score`: `0.0`–`1.0` share of fields right (dense shaped reward for GRPO / RLVR).
-- `fields_right`, `fields_total`, and `material_money_error` (`1` if any money field misses by `>1%` and `>$1.00`, else `0`).
+- `reward`: `1.0` iff **every** field matches primary `truth` **or** follows one complete adjudicated joint reading (`readings`), else `0.0`.
+- `consistent_field_score`: `0.0`–`1.0` share of fields matching the single best consistent reading (`< 1.0` whenever `reward == 0.0`, preventing RL policies from gaming shaped rewards by mixing incompatible conventions).
+- `field_score`: `0.0`–`1.0` share of fields matching any accepted value (exact SellerBench paper field-accuracy metric).
+- `fields_right`, `consistent_fields_right`, `fields_total`, and `material_money_error` (`1` if any failing money field misses every accepted reading by `>1%` and `>$1.00`, else `0`).
+
+### Verifier Design & Coupled Joint Readings (`tests/verify.py`)
+
+Real-store exports contain two fundamentally different sources of disagreement:
+1. **Record-vs-reality discrepancies (graded strictly):** Cases where platform status columns say something the underlying ledger disproves — e.g. a `$0` replacement draft marked `PAID` via a hand-typed `manual` entry (`h06`, `h19`, `r11`), a `CONFIRMED` label printed before a full cancellation refund and never scanned (`r31`), or an order marked `RETURNED` at the moment of an in-transit refund before carrier delivery (`r26`). Here the exported records settle what actually happened, and only the ground-truth value passes.
+2. **Unstated operational conventions (accepted as atomic joint `readings`):** Cases where a natural-language operator prompt leaves an accounting convention implicit — e.g. dating late-synced Faire or TikTok Shop orders by `orders.created_at` (when synced into the store's fulfillment system) vs `orders.processed_at` (when submitted on the marketplace) in `r31`, `r08`, and `h23`, or classifying a `shop_cash` refund under promotional credit vs original payment method in `r26`.
+
+Where a convention moves multiple fields together, `tests/answer_key.json` lists an explicit entry in `readings` (`name`, `reason`, and coupled `fields`). `verify.py` accepts a reading **only as an atomic vector**: all fields moved by that convention must take that reading's values simultaneously (partial/mixed answers fail with `mixed_readings` in `grade_detail.json` and `consistent_field_score < 1.0`). Pass `--strict-primary` to `verify.py` to grade strictly against primary `truth` only.
 
 ---
 
 ## Quick Start with Harbor
 
 ```bash
-# 1. Run the 38-check schema, privacy, and oracle test suite
+# 1. Run the 39-check schema, privacy, oracle, and joint-reading verifier test suite
 .venv/bin/pytest -v
 
 # 2. Run the Harbor reference oracle across all 18 tasks via Docker

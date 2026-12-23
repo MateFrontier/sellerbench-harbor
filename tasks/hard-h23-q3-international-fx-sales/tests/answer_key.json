@@ -9,7 +9,8 @@
       "name": "merchandise_sales_uk_usd",
       "type": "money",
       "truth": 97477.7,
-      "tol": 0.15
+      "tol": 0.15,
+      "tol_reason": "Allows per-order cent rounding vs final-sum rounding when converting GBP-recorded TikTok Shop orders to USD."
     },
     {
       "name": "taxes_and_duties_uk_usd",
@@ -60,6 +61,16 @@
       "name": "taxes_and_duties_row_usd",
       "type": "money",
       "truth": 7606.91
+    }
+  ],
+  "readings": [
+    {
+      "name": "order_date_by_created_at",
+      "reason": "Q3 UTC order window and daily FX rate lookup taken from orders.created_at rather than orders.processed_at, moving late-synced TikTok Shop UK order #263746 (processed_at 2026-09-30 23:09:43 UTC, created_at 2026-10-01 00:09:56 UTC) out of Q3 and using created_at UTC dates for GBP-to-USD conversion.",
+      "fields": {
+        "orders_uk": 1712,
+        "merchandise_sales_uk_usd": 97443.76
+      }
     }
   ]
 }

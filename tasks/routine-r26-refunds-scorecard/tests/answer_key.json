@@ -25,5 +25,25 @@
       "type": "money",
       "truth": 18968.89
     }
+  ],
+  "readings": [
+    {
+      "name": "shop_cash_counted_as_credit",
+      "reason": "Order #345177968's split refund returned $30.00 to shop_cash (against checkout Shop Cash capture T0000865) and $210.73 to shopify_payments; because the prompt does not state how to classify Shop Cash, grouping shop_cash under store/platform credit moves $30.00 from to_original_payment_method to as_store_credit_or_gift_card.",
+      "fields": {
+        "to_original_payment_method": 20843.35,
+        "as_store_credit_or_gift_card": 30.0
+      }
+    },
+    {
+      "name": "shop_cash_excluded_as_non_money",
+      "reason": "Treating Shop Cash as non-money platform promotional credit (matching r106's explicit rule that Shop Cash spent or refunded is not money) excludes #345177968's $30.00 shop_cash refund leg from money_back_total, to_original_payment_method, and for_products_returned_or_never_sent together (orders_with_money_back stays 195 via its $210.73 card leg).",
+      "fields": {
+        "money_back_total": 20843.35,
+        "to_original_payment_method": 20843.35,
+        "as_store_credit_or_gift_card": 0.0,
+        "for_products_returned_or_never_sent": 18938.89
+      }
+    }
   ]
 }

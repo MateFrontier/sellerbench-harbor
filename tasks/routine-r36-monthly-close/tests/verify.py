@@ -1,5 +1,14 @@
 #!/usr/bin/env python3
-"""SellerBench deterministic verifier for Harbor (exact parity with sellerbench/harness/grade.py)."""
+"""SellerBench deterministic verifier for Harbor (exact parity with sellerbench/harness/grade.py).
+
+Supports:
+- Typed scalar & collection tolerances (money ±$0.01, percent ±0.01 pp, exact int/string/date/set/list/map, custom tol)
+- Coupled multi-field joint readings (`readings`): an answer passes iff it matches primary `truth` OR matches one
+  complete joint reading across all fields that convention moves (preventing mixed-reading cherry-picking)
+- Shaped RLVR metrics: `field_score` (paper parity) and `consistent_field_score` (best single consistent reading,
+  guaranteed < 1.0 whenever `reward == 0.0` so RL policies cannot hack shaped rewards by mixing readings)
+- `--strict-primary`: optional flag to grade strictly against primary `truth` only
+"""
 from __future__ import annotations
 
 import argparse
@@ -67,15 +76,17 @@ def value_ok(spec: dict, got, truth) -> bool:
     return scalar_ok(kind, got, truth, tol)
 
 
-def field_ok(spec: dict, got) -> bool:
+def field_ok(spec: dict, got, strict_primary: bool = False) -> bool:
     if value_ok(spec, got, spec["truth"]):
         return True
+    if strict_primary:
+        return False
     return any(value_ok(spec, got, alt) for alt in spec.get("also_accept", []) or [])
 
 
-def grade(key: dict, answer) -> dict:
+def grade(key: dict, answer, strict_primary: bool = False) -> dict:
     fields = key["fields"]
-    readings = key.get("readings") or []
+    readings = [] if strict_primary else (key.get("readings") or [])
     answer = answer if isinstance(answer, dict) else {}
     lowered = {norm(k): v for k in answer for v in [answer[k]]}
     got = {spec["name"]: (answer[spec["name"]] if spec["name"] in answer else lowered.get(norm(spec["name"]))) for spec in fields}
@@ -88,38 +99,67 @@ def grade(key: dict, answer) -> dict:
 
     def own(spec, value) -> bool:
         try:
-            return value is not None and bool(field_ok(spec, value))
+            return value is not None and bool(field_ok(spec, value, strict_primary=strict_primary))
         except Exception:
             return False
 
     detail = []
     for spec in fields:
-        g = got[spec["name"]]
-        ok = own(spec, g) or any(spec["name"] in r.get("fields", {}) and matches(spec, g, r["fields"][spec["name"]])
-                                 for r in readings)
-        detail.append({"field": spec["name"], "type": spec["type"], "ok": bool(ok), "got": g, "truth": spec["truth"]})
+        fname = spec["name"]
+        g = got[fname]
+        matched_via = None
+        if matches(spec, g, spec["truth"]):
+            matched_via = "truth"
+        elif not strict_primary and any(matches(spec, g, alt) for alt in spec.get("also_accept", []) or []):
+            matched_via = "also_accept"
+        else:
+            for i, r in enumerate(readings):
+                if fname in r.get("fields", {}) and matches(spec, g, r["fields"][fname]):
+                    matched_via = r.get("name", f"reading {i}")
+                    break
+        ok = matched_via is not None
+        entry = {"field": fname, "type": spec["type"], "ok": bool(ok), "got": g, "truth": spec["truth"]}
+        if ok and matched_via != "truth":
+            entry["matched_via"] = matched_via
+        detail.append(entry)
     right = sum(d["ok"] for d in detail)
 
-    def follows(reading) -> bool:
+    def reading_hits(reading) -> int:
         moved = (reading or {}).get("fields", {})
-        return all(matches(spec, got[spec["name"]], moved[spec["name"]]) if spec["name"] in moved else own(spec, got[spec["name"]])
-                   for spec in fields)
+        return sum(
+            matches(spec, got[spec["name"]], moved[spec["name"]]) if spec["name"] in moved else own(spec, got[spec["name"]])
+            for spec in fields
+        )
+
+    def follows(reading) -> bool:
+        return reading_hits(reading) == len(fields)
 
     via = None
+    via_reason = None
     if follows(None):
         via = "truth"
     else:
         for i, r in enumerate(readings):
             if follows(r):
                 via = r.get("name", f"reading {i}")
+                via_reason = r.get("reason")
                 break
     passed = via is not None
 
+    consistent_right = max([reading_hits(None)] + [reading_hits(r) for r in readings]) if fields else 0
+
+    spec_by_name = {s["name"]: s for s in fields}
     material_money_err = 0
     for d in detail:
         if d["type"] == "money" and not d["ok"]:
-            g, t = to_number(d["got"]), to_number(d["truth"])
-            if g is None or (t is not None and abs(g - t) > max(1.0, 0.01 * abs(t))):
+            spec = spec_by_name[d["field"]]
+            g = to_number(d["got"])
+            targets = [to_number(spec["truth"])]
+            if not strict_primary:
+                targets.extend(to_number(alt) for alt in (spec.get("also_accept") or []))
+                targets.extend(to_number(r["fields"][d["field"]]) for r in readings if d["field"] in r.get("fields", {}))
+            valid_targets = [t for t in targets if t is not None]
+            if g is None or (valid_targets and all(abs(g - t) > max(1.0, 0.01 * abs(t)) for t in valid_targets)):
                 material_money_err = 1
                 break
 
@@ -128,11 +168,15 @@ def grade(key: dict, answer) -> dict:
         "score": right / len(fields) if fields else 0.0,
         "right": right,
         "of": len(fields),
+        "consistent_fields_right": consistent_right,
+        "consistent_field_score": consistent_right / len(fields) if fields else 0.0,
         "material_money_error": material_money_err,
         "detail": detail,
     }
     if passed and via != "truth":
         out["reading"] = via
+        if via_reason:
+            out["reading_reason"] = via_reason
     if not passed and right == len(fields) and readings:
         out["mixed_readings"] = [r.get("name", f"reading {i}") for i, r in enumerate(readings)]
     return out
@@ -143,6 +187,7 @@ def main():
     p.add_argument("--answer", default="/app/answer.json")
     p.add_argument("--key", default="/tests/answer_key.json")
     p.add_argument("--out-dir", default="/logs/verifier")
+    p.add_argument("--strict-primary", action="store_true", help="Grade strictly against primary truth (ignore readings/also_accept).")
     a = p.parse_args()
 
     out_dir = pathlib.Path(a.out_dir)
@@ -164,7 +209,7 @@ def main():
         except Exception as exc:
             parse_error = str(exc)
 
-    res = grade(key, ans)
+    res = grade(key, ans, strict_primary=a.strict_primary)
     if parse_error:
         res["parse_error"] = parse_error
     if ans is None:
@@ -173,17 +218,22 @@ def main():
     rewards = {
         "reward": 1.0 if res["passed"] else 0.0,
         "field_score": round(float(res["score"]), 6),
+        "consistent_field_score": round(float(res["consistent_field_score"]), 6),
         "fields_right": int(res["right"]),
+        "consistent_fields_right": int(res["consistent_fields_right"]),
         "fields_total": int(res["of"]),
         "material_money_error": int(res["material_money_error"] if ans is not None else 1),
     }
     (out_dir / "reward.json").write_text(json.dumps(rewards, indent=2) + "\n")
     (out_dir / "grade_detail.json").write_text(json.dumps(res, indent=2, default=str) + "\n")
 
-    print(f"SellerBench Verifier: passed={res['passed']} | fields={res['right']}/{res['of']} ({res['score']*100:.1f}%)")
+    via_note = f" (via reading={res['reading']!r})" if res.get("reading") else ""
+    mix_note = f" [MIXED READINGS: {res['mixed_readings']}]" if res.get("mixed_readings") else ""
+    print(f"SellerBench Verifier: passed={res['passed']}{via_note}{mix_note} | fields={res['right']}/{res['of']} ({res['score']*100:.1f}%)")
     for d in res["detail"]:
         mark = "PASS" if d["ok"] else "FAIL"
-        print(f"  [{mark}] {d['field']}: got={d['got']!r} | truth={d['truth']!r}")
+        via_fld = f" (matched {d['matched_via']!r})" if d.get("matched_via") else ""
+        print(f"  [{mark}] {d['field']}: got={d['got']!r} | truth={d['truth']!r}{via_fld}")
 
 
 if __name__ == "__main__":
