@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://labs.usemate.ai/sellerbench"><img src="https://img.shields.io/badge/Leaderboard-labs.usemate.ai-05070b?style=for-the-badge&labelColor=05070b&color=2e94d6" alt="Leaderboard"></a>
+  <a href="https://labs.mate.co/sellerbench"><img src="https://img.shields.io/badge/Leaderboard-labs.mate.co-05070b?style=for-the-badge&labelColor=05070b&color=2e94d6" alt="Leaderboard"></a>
   <a href="https://github.com/MateFrontier/sellerbench/blob/main/paper/SellerBench_v1.pdf"><img src="https://img.shields.io/badge/Paper-SellerBench_v1.pdf-05070b?style=for-the-badge&labelColor=05070b&color=f47230" alt="Paper PDF"></a>
   <a href="https://github.com/harbor-framework/harbor"><img src="https://img.shields.io/badge/Framework-Harbor_v1.4-05070b?style=for-the-badge&labelColor=05070b&color=105864" alt="Harbor v1.4"></a>
   <a href="FAILURE_SHOWCASE.md"><img src="https://img.shields.io/badge/Showcase-18_Hard_Failures-05070b?style=for-the-badge&labelColor=05070b&color=f3bf9f" alt="18 Hard Failures"></a>
